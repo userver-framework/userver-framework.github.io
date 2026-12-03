@@ -1,0 +1,57 @@
+<map id="ugrpc::client::BaseError" name="ugrpc::client::BaseError">
+<area shape="rect" id="Node000001" title="Base exception for all the client errors." alt="" coords="157,665,315,692"/>
+<area shape="rect" id="Node000003" href="$d3/d28/classugrpc_1_1client_1_1RpcError.html" title="Error during an RPC." alt="" coords="363,665,515,692"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="329,676,365,677,361,680,332,681"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,665,109,692"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="123,676,158,677,154,680,126,681"/>
+<area shape="rect" id="Node000004" href="$dc/d2a/classgrpc__protovalidate_1_1client_1_1BaseError.html" title="Base grpc_protovalidate error." alt="" coords="597,105,725,148"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="449,650,649,150,653,147,454,652"/>
+<area shape="rect" id="Node000009" href="$d4/d7d/classugrpc_1_1client_1_1ErrorWithStatus.html" title="Error with grpc::Status details." alt="" coords="583,591,739,633"/>
+<area shape="poly" id="edge8_Node000003_Node000009" title=" " alt="" coords="500,658,590,633,585,635,502,663"/>
+<area shape="rect" id="Node000026" href="$d8/ddb/classugrpc_1_1client_1_1RpcCancelledError.html" title="RPC failed due to task cancellation." alt="" coords="570,657,752,700"/>
+<area shape="poly" id="edge25_Node000003_Node000026" title=" " alt="" coords="530,676,572,678,567,680,532,681"/>
+<area shape="rect" id="Node000027" href="$db/d86/classugrpc_1_1client_1_1RpcInterruptedError.html" title="RPC failed without a gRPC status because it was interrupted at the transport level (cancelled via Try..." alt="" coords="568,724,754,767"/>
+<area shape="poly" id="edge26_Node000003_Node000027" title=" " alt="" coords="500,694,590,723,585,724,501,700"/>
+<area shape="rect" id="Node000028" href="$d5/da8/classugrpc_1_1client_1_1RpcSerializationError.html" title="Request serialization failed before the RPC was started." alt="" coords="563,791,759,833"/>
+<area shape="poly" id="edge27_Node000003_Node000028" title=" " alt="" coords="465,700,511,739,565,776,590,790,585,790,562,781,507,743,465,706"/>
+<area shape="rect" id="Node000005" href="$d7/d26/classgrpc__protovalidate_1_1client_1_1MessageError.html" title="Base grpc_protovalidate error with buf::validate::ValidationResult." alt="" coords="841,39,990,81"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="739,104,843,78,839,81,742,108"/>
+<area shape="rect" id="Node000008" href="$d3/dd6/classgrpc__protovalidate_1_1client_1_1ValidatorError.html" title="RPC failed due to validator internal errors. In most cases the reason this exception is thrown is pro..." alt="" coords="843,105,989,148"/>
+<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="739,124,844,125,840,128,741,129"/>
+<area shape="rect" id="Node000006" href="$d2/d06/classgrpc__protovalidate_1_1client_1_1RequestError.html" title="RPC failed due to violations in the request protovalidate constraints." alt="" coords="1078,5,1223,48"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="1004,45,1080,36,1075,38,1007,50"/>
+<area shape="rect" id="Node000007" href="$d6/db8/classgrpc__protovalidate_1_1client_1_1ResponseError.html" title="RPC failed due to violations in the response protovalidate constraints." alt="" coords="1073,72,1228,115"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="1005,70,1075,81,1070,83,1006,75"/>
+<area shape="rect" id="Node000010" href="$d3/d0b/classugrpc_1_1client_1_1AbortedError.html" title=" " alt="" coords="829,172,1002,199"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="662,574,671,498,694,399,713,347,737,296,767,249,805,209,831,195,827,199,808,213,771,253,741,299,718,349,699,401,676,499,667,576"/>
+<area shape="rect" id="Node000011" href="$dc/d5f/classugrpc_1_1client_1_1AlreadyExistsError.html" title=" " alt="" coords="825,223,1006,265"/>
+<area shape="poly" id="edge10_Node000009_Node000011" title=" " alt="" coords="665,574,679,511,705,430,724,388,746,347,773,309,805,275,827,263,823,267,808,279,777,312,751,350,729,391,710,432,685,512,670,577"/>
+<area shape="rect" id="Node000012" href="$d3/dc0/classugrpc_1_1client_1_1CancelledError.html" title="Concrete errors for all the error codes." alt="" coords="837,289,995,332"/>
+<area shape="poly" id="edge11_Node000009_Node000012" title=" " alt="" coords="670,574,687,523,715,460,754,397,778,368,805,342,839,325,834,328,808,346,782,371,758,400,720,463,692,525,674,577"/>
+<area shape="rect" id="Node000013" href="$d6/d3e/classugrpc_1_1client_1_1DataLossError.html" title=" " alt="" coords="824,356,1008,383"/>
+<area shape="poly" id="edge12_Node000009_Node000013" title=" " alt="" coords="674,575,694,533,722,483,759,434,805,392,830,382,826,385,808,397,763,437,727,486,698,535,678,578"/>
+<area shape="rect" id="Node000014" href="$d2/dc6/classugrpc_1_1client_1_1DeadlineExceededError.html" title=" " alt="" coords="811,407,1020,449"/>
+<area shape="poly" id="edge13_Node000009_Node000014" title=" " alt="" coords="685,576,736,517,769,486,805,459,831,448,827,451,808,464,772,490,740,520,688,580"/>
+<area shape="rect" id="Node000015" href="$d3/d87/classugrpc_1_1client_1_1FailedPreconditionError.html" title=" " alt="" coords="812,473,1020,516"/>
+<area shape="poly" id="edge14_Node000009_Node000015" title=" " alt="" coords="706,580,753,552,806,526,838,515,834,518,808,530,756,556,709,584"/>
+<area shape="rect" id="Node000016" href="$d9/d4d/classugrpc_1_1client_1_1InternalError.html" title=" " alt="" coords="830,540,1002,567"/>
+<area shape="poly" id="edge15_Node000009_Node000016" title=" " alt="" coords="753,588,857,566,852,568,755,593"/>
+<area shape="rect" id="Node000017" href="$d4/dc9/classugrpc_1_1client_1_1InvalidArgumentError.html" title=" " alt="" coords="819,591,1013,633"/>
+<area shape="poly" id="edge16_Node000009_Node000017" title=" " alt="" coords="753,609,821,611,816,613,755,615"/>
+<area shape="rect" id="Node000018" href="$d9/dc2/classugrpc_1_1client_1_1NotFoundError.html" title=" " alt="" coords="823,657,1008,684"/>
+<area shape="poly" id="edge17_Node000009_Node000018" title=" " alt="" coords="753,631,857,656,852,657,754,636"/>
+<area shape="rect" id="Node000019" href="$dd/d53/classugrpc_1_1client_1_1OutOfRangeError.html" title=" " alt="" coords="829,708,1002,751"/>
+<area shape="poly" id="edge18_Node000009_Node000019" title=" " alt="" coords="751,638,760,643,775,656,785,669,794,682,808,694,832,707,826,708,805,698,790,685,780,672,771,660,757,647,751,643"/>
+<area shape="rect" id="Node000020" href="$d1/d8a/classugrpc_1_1client_1_1PermissionDeniedError.html" title=" " alt="" coords="833,775,998,817"/>
+<area shape="poly" id="edge19_Node000009_Node000020" title=" " alt="" coords="752,637,761,643,773,659,780,674,785,704,790,733,797,747,808,761,835,779,830,779,805,765,792,750,785,735,780,705,775,675,769,661,757,647,752,642"/>
+<area shape="rect" id="Node000021" href="$d8/db2/classugrpc_1_1client_1_1ResourceExhaustedError.html" title=" " alt="" coords="807,841,1025,884"/>
+<area shape="poly" id="edge20_Node000009_Node000021" title=" " alt="" coords="752,636,761,644,777,667,785,691,785,738,785,783,793,805,809,828,823,841,818,840,805,831,788,808,780,784,780,738,780,692,772,670,757,647,751,641"/>
+<area shape="rect" id="Node000022" href="$d4/da1/classugrpc_1_1client_1_1UnauthenticatedError.html" title=" " alt="" coords="818,908,1014,951"/>
+<area shape="poly" id="edge21_Node000009_Node000022" title=" " alt="" coords="752,636,761,644,781,676,789,708,789,740,785,772,780,802,780,833,788,863,809,894,823,908,817,907,805,898,783,866,775,834,775,802,779,771,784,740,784,709,776,678,757,647,751,641"/>
+<area shape="rect" id="Node000023" href="$de/df2/classugrpc_1_1client_1_1UnavailableError.html" title=" " alt="" coords="832,975,1000,1017"/>
+<area shape="poly" id="edge22_Node000009_Node000023" title=" " alt="" coords="752,635,761,644,776,664,786,685,794,726,792,766,785,805,777,844,775,883,784,922,794,941,809,961,834,982,829,981,805,965,790,944,779,923,770,883,772,843,779,804,787,765,789,726,781,687,771,667,757,647,751,641"/>
+<area shape="rect" id="Node000024" href="$da/dc4/classugrpc_1_1client_1_1UnimplementedError.html" title=" " alt="" coords="820,1041,1012,1084"/>
+<area shape="poly" id="edge23_Node000009_Node000024" title=" " alt="" coords="752,635,761,644,778,669,790,694,796,719,799,743,795,791,784,839,774,886,770,932,773,956,780,980,791,1003,809,1028,822,1042,817,1040,805,1031,787,1006,775,981,768,957,765,933,769,885,779,837,790,790,794,743,791,720,785,696,774,672,757,647,751,641"/>
+<area shape="rect" id="Node000025" href="$dc/d6c/classugrpc_1_1client_1_1UnknownError.html" title=" " alt="" coords="824,1108,1008,1135"/>
+<area shape="poly" id="edge24_Node000009_Node000025" title=" " alt="" coords="752,635,761,644,781,673,794,703,801,732,803,761,796,818,782,874,769,929,763,984,766,1011,774,1039,788,1066,809,1094,826,1110,821,1109,805,1098,783,1069,769,1041,761,1012,758,984,763,928,777,873,791,817,798,761,796,733,789,705,776,676,757,647,751,641"/>
+</map>

@@ -1,0 +1,85 @@
+<map id="userver/server/http/http_response.hpp" name="userver/server/http/http_response.hpp">
+<area shape="rect" id="Node000001" title="HTTP Response data." alt="" coords="2917,5,3050,48"/>
+<area shape="rect" id="Node000002" href="$de/d82/digest_2auth__checker__base_8hpp.html" title="Base class for digest authentication checkers. Implements a digest&#45;authentication logic." alt="" coords="2724,293,2896,352"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="2973,61,2936,149,2911,199,2882,247,2841,295,2839,290,2877,244,2906,196,2931,147,2968,64"/>
+<area shape="rect" id="Node000004" href="$db/df0/standalone__checker_8hpp.html" title="Class for digest authentication checker. Implements a stand&#45;alone digest&#45;authentication logic." alt="" coords="2855,400,3013,459"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="2983,62,2974,192,2954,352,2943,402,2940,398,2949,352,2969,191,2979,66"/>
+<area shape="rect" id="Node000005" href="$d4/df6/http__handler__base_8hpp.html" title="Base class for all the Userver HTTP Handlers." alt="" coords="1470,301,1627,344"/>
+<area shape="poly" id="edge6_Node000001_Node000005" title=" " alt="" coords="2899,29,2618,39,2433,48,2236,64,2042,86,1864,116,1785,134,1716,155,1657,179,1612,205,1590,226,1574,252,1555,303,1551,299,1569,249,1586,222,1608,201,1655,174,1714,150,1784,129,1863,111,2041,80,2235,58,2432,43,2618,34,2904,28"/>
+<area shape="rect" id="Node000026" href="$d2/d45/http__request_8hpp.html" title="HTTP Request data." alt="" coords="2377,104,2507,147"/>
+<area shape="poly" id="edge27_Node000001_Node000026" title=" " alt="" coords="2900,43,2508,115,2507,110,2905,42"/>
+<area shape="rect" id="Node000037" href="$d8/d76/http__response__body__stream_8hpp.html" title="Streaming HTTP response body writer that is passed to server::handlers::HttpHandlerBase::HandleStream..." alt="" coords="3071,96,3213,155"/>
+<area shape="poly" id="edge46_Node000001_Node000037" title=" " alt="" coords="3031,54,3097,96,3092,95,3030,59"/>
+<area shape="rect" id="Node000003" href="$dd/d80/digest_2auth__checker__factory_8hpp.html" title="Reusable factories for server&#45;side HTTP Digest authentication." alt="" coords="2732,507,2904,565"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="2813,365,2819,508,2815,504,2810,369"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="2856,360,2903,400,2898,399,2855,365"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="2894,468,2851,509,2849,504,2889,470"/>
+<area shape="rect" id="Node000006" href="$dc/d2e/easy_8cpp_source.html" title=" " alt="" coords="5,400,135,459"/>
+<area shape="poly" id="edge7_Node000005_Node000006" title=" " alt="" coords="1452,329,739,361,364,382,228,393,148,403,137,405,133,401,147,397,228,387,364,377,738,356,1456,326"/>
+<area shape="rect" id="Node000007" href="$d6/d0d/dns__client__control_8hpp.html" title="Handlers that controls the DNS client." alt="" coords="159,408,317,451"/>
+<area shape="poly" id="edge8_Node000005_Node000007" title=" " alt="" coords="1452,328,880,354,561,376,429,389,329,403,299,410,296,405,328,397,429,383,561,370,880,349,1457,326"/>
+<area shape="rect" id="Node000008" href="$d6/dc0/dynamic__debug__log_8hpp.html" title="HTTP Handler to show/hide logs at the specific file:line." alt="" coords="341,408,506,451"/>
+<area shape="poly" id="edge9_Node000005_Node000008" title=" " alt="" coords="1452,325,1280,331,1046,342,783,365,649,382,519,403,487,410,485,405,517,397,648,376,782,359,1046,337,1280,325,1458,324"/>
+<area shape="rect" id="Node000009" href="$d5/d4d/http__handler__flatbuf__base_8hpp.html" title="Convenient base for handlers that accept requests with body in Flatbuffer format and respond with bod..." alt="" coords="530,400,687,459"/>
+<area shape="poly" id="edge10_Node000005_Node000009" title=" " alt="" coords="1452,326,1308,335,1119,347,910,369,700,403,688,405,687,400,699,397,909,364,1119,342,1308,329,1457,326"/>
+<area shape="rect" id="Node000010" href="$d1/d58/http__handler__json__base_8hpp.html" title="Convenient base for handlers that accept requests with body in JSON format and respond with body in J..." alt="" coords="711,408,898,451"/>
+<area shape="poly" id="edge11_Node000005_Node000010" title=" " alt="" coords="1452,332,1207,358,1059,378,911,403,878,410,876,405,909,397,1058,373,1207,353,1457,330"/>
+<area shape="rect" id="Node000015" href="$dd/db6/http__handler__static_8hpp.html" title="Handler that returns HTTP 200 if file exist and returns file data with mapped content/type." alt="" coords="922,408,1082,451"/>
+<area shape="poly" id="edge16_Node000005_Node000015" title=" " alt="" coords="1452,337,1286,365,1095,403,1067,410,1065,405,1093,397,1285,359,1457,336"/>
+<area shape="rect" id="Node000016" href="$d7/db3/implicit__options_8hpp.html" title="A &quot;magical&quot; handler that will respond to OPTIONS HTTP method for any other handler that cannot handle..." alt="" coords="1106,408,1263,451"/>
+<area shape="poly" id="edge17_Node000005_Node000016" title=" " alt="" coords="1460,348,1276,403,1251,410,1250,405,1275,397,1455,349"/>
+<area shape="rect" id="Node000017" href="$d5/d86/jemalloc_8hpp.html" title="Handler that controls the jemalloc allocator." alt="" coords="1287,408,1445,451"/>
+<area shape="poly" id="edge18_Node000005_Node000017" title=" " alt="" coords="1502,351,1403,410,1401,405,1497,353"/>
+<area shape="rect" id="Node000018" href="$d0/d01/log__level_8hpp.html" title="Handler that controls logging levels of all the loggers." alt="" coords="1469,408,1626,451"/>
+<area shape="poly" id="edge19_Node000005_Node000018" title=" " alt="" coords="1550,358,1550,409,1546,406,1546,362"/>
+<area shape="rect" id="Node000019" href="$d7/d72/on__log__rotate_8hpp.html" title="Handler that controls logging levels of all the loggers." alt="" coords="1650,408,1807,451"/>
+<area shape="poly" id="edge20_Node000005_Node000019" title=" " alt="" coords="1598,350,1696,408,1691,407,1597,355"/>
+<area shape="rect" id="Node000020" href="$d8/d39/ping_8hpp.html" title="Ping handler implementation with warmup." alt="" coords="1831,408,1989,451"/>
+<area shape="poly" id="edge21_Node000005_Node000020" title=" " alt="" coords="1639,346,1820,397,1847,408,1842,407,1819,403,1638,351"/>
+<area shape="rect" id="Node000021" href="$dc/d19/restart_8hpp.html" title="Handler that stops the service. It is expected that an external system (e.g. systemd or supervisord) ..." alt="" coords="2013,408,2170,451"/>
+<area shape="poly" id="edge22_Node000005_Node000021" title=" " alt="" coords="1643,333,1811,359,2001,397,2031,407,2026,407,2000,403,1810,365,1643,339"/>
+<area shape="rect" id="Node000022" href="$de/d18/server__monitor_8hpp.html" title="Handler that returns statistics data." alt="" coords="2194,408,2351,451"/>
+<area shape="poly" id="edge23_Node000005_Node000022" title=" " alt="" coords="1642,335,1752,349,1873,361,1968,368,2062,377,2183,397,2214,408,2209,407,2181,403,2062,382,1967,373,1873,367,1751,355,1642,340"/>
+<area shape="rect" id="Node000023" href="$d4/d64/websocket__handler_8hpp.html" title="Base class for WebSocket handler." alt="" coords="2568,408,2729,451"/>
+<area shape="poly" id="edge24_Node000005_Node000023" title=" " alt="" coords="1643,336,1752,349,1874,359,1978,363,2155,363,2240,364,2331,368,2435,379,2556,397,2590,408,2585,407,2555,403,2434,384,2331,374,2240,369,2155,368,1978,368,1874,364,1751,355,1643,341"/>
+<area shape="rect" id="Node000024" href="$d8/d82/core_2include_2userver_2server_2server_8hpp.html" title="Main HTTP server instance." alt="" coords="2375,416,2544,443"/>
+<area shape="poly" id="edge25_Node000005_Node000024" title=" " alt="" coords="1643,336,1752,349,1924,362,2059,366,2193,373,2271,382,2364,397,2425,416,2420,415,2363,403,2271,388,2192,379,2058,371,1924,368,1751,355,1643,341"/>
+<area shape="rect" id="Node000011" href="$d6/da5/dump__coroutines_8hpp.html" title="Handler that returns detailed alive coroutines information." alt="" coords="726,515,883,557"/>
+<area shape="poly" id="edge12_Node000010_Node000011" title=" " alt="" coords="806,464,807,516,803,513,803,468"/>
+<area shape="rect" id="Node000012" href="$d7/d79/inspect__requests_8hpp.html" title="Handler that returns information about all in&#45;flight requests." alt="" coords="907,515,1065,557"/>
+<area shape="poly" id="edge13_Node000010_Node000012" title=" " alt="" coords="854,456,953,514,948,514,853,461"/>
+<area shape="rect" id="Node000013" href="$d6/d43/tests__control_8hpp.html" title="Handler that allows you to control the behavior of server from tests, and functional tests with tests..." alt="" coords="545,515,702,557"/>
+<area shape="poly" id="edge14_Node000010_Node000013" title=" " alt="" coords="758,458,660,517,658,512,753,460"/>
+<area shape="rect" id="Node000014" href="$db/d29/grpc-reflection_2functional__tests_2golden__path_2main_8cpp_source.html" title=" " alt="" coords="544,613,703,688"/>
+<area shape="poly" id="edge15_Node000013_Node000014" title=" " alt="" coords="625,571,625,615,621,611,622,575"/>
+<area shape="rect" id="Node000025" href="$d3/ddd/core_2include_2userver_2server_2component_8hpp.html" title="Component that listens for incoming requests, manages incoming connections and passes the requests to..." alt="" coords="2361,523,2558,549"/>
+<area shape="poly" id="edge26_Node000024_Node000025" title=" " alt="" coords="2461,456,2461,524,2457,521,2457,460"/>
+<area shape="poly" id="edge34_Node000026_Node000002" title=" " alt="" coords="2522,127,2615,134,2715,147,2803,168,2836,183,2859,201,2868,224,2865,249,2854,273,2838,295,2835,291,2849,270,2860,247,2863,225,2855,204,2833,188,2801,173,2714,152,2614,139,2522,132"/>
+<area shape="poly" id="edge35_Node000026_Node000004" title=" " alt="" coords="2523,128,2618,136,2724,150,2818,171,2855,184,2881,201,2900,222,2915,247,2933,301,2939,355,2938,401,2934,398,2934,356,2928,302,2910,249,2896,225,2878,205,2853,189,2817,176,2723,155,2618,141,2523,133"/>
+<area shape="poly" id="edge38_Node000026_Node000005" title=" " alt="" coords="2359,129,2283,138,2190,150,2092,172,1998,205,1982,215,1971,226,1960,237,1943,248,1884,267,1802,285,1628,313,1627,308,1801,279,1883,261,1941,243,1957,233,1967,222,1979,211,1996,200,2090,167,2189,145,2282,132,2364,128"/>
+<area shape="rect" id="Node000027" href="$d9/d66/easy_8hpp.html" title="Headers of an library for easy prototyping." alt="" coords="1622,211,1742,237"/>
+<area shape="poly" id="edge28_Node000026_Node000027" title=" " alt="" coords="2359,133,2094,159,1928,179,1761,205,1728,213,1726,207,1760,200,1927,174,2093,154,2364,132"/>
+<area shape="rect" id="Node000028" href="$da/dff/auth__checker__base_8hpp.html" title="Base class for HTTP handler authentication checkers." alt="" coords="2462,203,2654,245"/>
+<area shape="poly" id="edge30_Node000026_Node000028" title=" " alt="" coords="2479,154,2536,203,2530,201,2478,159"/>
+<area shape="rect" id="Node000030" href="$df/dd5/handler__base_8hpp.html" title="Base class for the request handlers." alt="" coords="1773,203,1930,245"/>
+<area shape="poly" id="edge36_Node000026_Node000030" title=" " alt="" coords="2359,139,2174,169,1952,205,1931,209,1930,204,1951,200,2173,163,2364,138"/>
+<area shape="rect" id="Node000031" href="$df/d48/http__request__builder_8hpp.html" title="HTTP Request Builder." alt="" coords="2679,203,2845,245"/>
+<area shape="poly" id="edge39_Node000026_Node000031" title=" " alt="" coords="2522,148,2696,202,2691,202,2522,153"/>
+<area shape="rect" id="Node000032" href="$de/db2/http__middleware__base_8hpp.html" title="Base classes for implementing custom middlewares." alt="" coords="2009,203,2190,245"/>
+<area shape="poly" id="edge40_Node000026_Node000032" title=" " alt="" coords="2364,148,2174,205,2172,199,2359,150"/>
+<area shape="rect" id="Node000036" href="$dd/d42/connection_8hpp.html" title="Main class for Websocket connection." alt="" coords="2214,211,2438,237"/>
+<area shape="poly" id="edge44_Node000026_Node000036" title=" " alt="" coords="2408,155,2342,213,2340,208,2403,158"/>
+<area shape="poly" id="edge29_Node000027_Node000006" title=" " alt="" coords="1604,228,1362,243,999,271,792,294,576,322,359,359,148,403,137,405,133,401,147,397,358,353,576,317,791,288,999,266,1361,237,1609,227"/>
+<area shape="poly" id="edge33_Node000028_Node000002" title=" " alt="" coords="2626,249,2738,293,2732,293,2626,254"/>
+<area shape="rect" id="Node000029" href="$db/ddd/auth__checker__factory_8hpp.html" title="Authorization factory registration and base classes." alt="" coords="2492,301,2694,344"/>
+<area shape="poly" id="edge31_Node000028_Node000029" title=" " alt="" coords="2572,258,2588,302,2583,300,2569,262"/>
+<area shape="poly" id="edge32_Node000029_Node000003" title=" " alt="" coords="2666,348,2707,370,2744,398,2766,424,2785,452,2810,508,2805,505,2780,455,2762,427,2740,402,2704,374,2665,353"/>
+<area shape="poly" id="edge37_Node000030_Node000005" title=" " alt="" coords="1775,250,1614,303,1613,298,1770,251"/>
+<area shape="rect" id="Node000033" href="$d8/d2f/cors_8hpp.html" title="CORS (Cross&#45;Origin Resource Sharing) middleware." alt="" coords="2009,301,2190,344"/>
+<area shape="poly" id="edge41_Node000032_Node000033" title=" " alt="" coords="2101,259,2101,303,2097,299,2098,263"/>
+<area shape="rect" id="Node000034" href="$d8/d9b/headers__propagator_8hpp.html" title="HTTP middleware that propagates request headers." alt="" coords="2214,301,2395,344"/>
+<area shape="poly" id="edge42_Node000032_Node000034" title=" " alt="" coords="2157,250,2263,301,2258,300,2157,255"/>
+<area shape="rect" id="Node000035" href="$df/dd5/middlewares_8hpp.html" title="Testsuite HTTP middleware for exception handling." alt="" coords="1764,309,1984,336"/>
+<area shape="poly" id="edge43_Node000032_Node000035" title=" " alt="" coords="2040,251,1904,311,1903,306,2035,253"/>
+<area shape="poly" id="edge45_Node000036_Node000023" title=" " alt="" coords="2353,245,2481,350,2538,381,2596,408,2590,407,2536,385,2478,354,2351,250"/>
+</map>

@@ -1,0 +1,174 @@
+<map id="userver/formats/yaml_fwd.hpp" name="userver/formats/yaml_fwd.hpp">
+<area shape="rect" id="Node000001" title="Forward declarations of formats::yaml types, formats::parse::To and formats::serialize::To." alt="" coords="2393,5,2537,48"/>
+<area shape="rect" id="Node000002" href="$d5/d90/yaml__config_2schema_8hpp.html" title="JSON Schema&#45;like type definition." alt="" coords="2396,96,2534,139"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="2466,61,2467,97,2463,94,2463,66"/>
+<area shape="rect" id="Node000003" href="$df/d56/caching__component__base_8hpp.html" title="Base class for caching components." alt="" coords="3009,195,3161,237"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="2549,129,3011,202,3006,203,2549,134"/>
+<area shape="rect" id="Node000007" href="$d9/daf/lru__cache__component__base_8hpp.html" title="Base class for LRU and Expirable LRU cache components." alt="" coords="2148,195,2312,237"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="2403,144,2281,197,2279,192,2398,146"/>
+<area shape="rect" id="Node000008" href="$df/d88/static__config__validator_8hpp.html" title="Static component configuration validation helpers." alt="" coords="1123,195,1302,237"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="2378,127,1303,210,1302,205,2382,123"/>
+<area shape="rect" id="Node000023" href="$d5/d4d/http__handler__flatbuf__base_8hpp.html" title="Convenient base for handlers that accept requests with body in Flatbuffer format and respond with bod..." alt="" coords="2386,187,2544,245"/>
+<area shape="poly" id="edge29_Node000002_Node000023" title=" " alt="" coords="2466,152,2467,188,2463,185,2463,156"/>
+<area shape="rect" id="Node000024" href="$d8/d2f/cors_8hpp.html" title="CORS (Cross&#45;Origin Resource Sharing) middleware." alt="" coords="2258,293,2440,336"/>
+<area shape="poly" id="edge30_Node000002_Node000024" title=" " alt="" coords="2415,146,2394,167,2376,188,2364,214,2356,243,2351,294,2346,291,2351,242,2359,213,2372,185,2390,164,2410,149"/>
+<area shape="rect" id="Node000025" href="$de/db2/http__middleware__base_8hpp.html" title="Base classes for implementing custom middlewares." alt="" coords="2568,195,2749,237"/>
+<area shape="poly" id="edge31_Node000002_Node000025" title=" " alt="" coords="2520,143,2619,194,2614,194,2520,149"/>
+<area shape="rect" id="Node000028" href="$dc/d5f/merge__schemas_8hpp.html" title="Merge parent and child components schemas of static configs." alt="" coords="3426,195,3573,237"/>
+<area shape="poly" id="edge35_Node000002_Node000028" title=" " alt="" coords="2549,124,3428,207,3423,208,2549,129"/>
+<area shape="rect" id="Node000004" href="$dd/d6c/base__mongo__cache_8hpp.html" title="Base class for all caches polling mongo collection" alt="" coords="3269,293,3404,336"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="3153,241,3286,293,3280,293,3153,246"/>
+<area shape="rect" id="Node000005" href="$dc/df7/base__postgres__cache_8hpp.html" title="Caching component for PostgreSQL. See Caching Component for PostgreSQL." alt="" coords="3100,293,3246,336"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="3114,246,3157,294,3152,292,3113,251"/>
+<area shape="rect" id="Node000006" href="$db/df3/core_2include_2userver_2dynamic__config_2updater_2component_8hpp.html" title="Component that does a periodic update of runtime configs." alt="" coords="2915,293,3076,336"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="3058,247,3016,295,3013,291,3053,250"/>
+<area shape="rect" id="Node000009" href="$de/d52/core_2include_2userver_2components_2component__list_8hpp.html" title="A list to keep a unique list of components to start with components::Run(), utils::DaemonMain() or co..." alt="" coords="764,293,904,336"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="1115,243,906,298,903,293,1119,240"/>
+<area shape="rect" id="Node000010" href="$d1/d1a/core_2include_2userver_2clients_2http_2component__list_8hpp.html" title="Returns list of components required to use HTTP client." alt="" coords="378,392,517,435"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="747,334,644,358,530,387,506,394,503,389,528,381,643,352,751,331"/>
+<area shape="rect" id="Node000012" href="$d1/d1c/common__component__list_8hpp.html" title="Returns the most common list of components with runtime config updates and HTTP client." alt="" coords="804,392,1000,435"/>
+<area shape="poly" id="edge11_Node000009_Node000012" title=" " alt="" coords="858,346,890,392,885,391,857,351"/>
+<area shape="rect" id="Node000013" href="$dc/dec/common__server__component__list_8hpp.html" title="Returns the most common list of components to start a fully functional server." alt="" coords="1024,384,1213,443"/>
+<area shape="poly" id="edge12_Node000009_Node000013" title=" " alt="" coords="909,339,1036,383,1031,384,910,344"/>
+<area shape="rect" id="Node000014" href="$d9/d9e/minimal__component__list_8hpp.html" title="Returns a list of components to do basic logging, component initialization and configuration." alt="" coords="1236,392,1427,435"/>
+<area shape="poly" id="edge13_Node000009_Node000014" title=" " alt="" coords="919,326,1063,350,1225,381,1259,391,1254,392,1224,387,1062,355,920,331"/>
+<area shape="rect" id="Node000015" href="$db/dbf/minimal__server__component__list_8hpp.html" title="Returns a list of components to start a basic HTTP server." alt="" coords="643,499,828,557"/>
+<area shape="poly" id="edge14_Node000009_Node000015" title=" " alt="" coords="786,344,766,365,751,385,740,414,735,444,734,500,729,497,730,443,735,412,746,383,762,361,782,347"/>
+<area shape="rect" id="Node000017" href="$da/d51/run_8hpp.html" title="Functions to start a service or tool with the specified config and components::ComponentList." alt="" coords="1451,392,1590,435"/>
+<area shape="poly" id="edge17_Node000009_Node000017" title=" " alt="" coords="919,317,1155,337,1297,355,1439,381,1468,391,1463,392,1438,387,1296,360,1154,342,920,322"/>
+<area shape="rect" id="Node000018" href="$d7/de0/daemon__run_8hpp.html" title="Functions to start a daemon with specified components list." alt="" coords="1042,507,1184,549"/>
+<area shape="poly" id="edge28_Node000009_Node000018" title=" " alt="" coords="810,347,797,372,788,396,786,420,795,441,810,454,833,467,897,488,971,504,1044,517,1038,519,970,509,896,493,831,472,807,459,791,444,781,421,783,395,792,370,806,351"/>
+<area shape="rect" id="Node000019" href="$d3/d53/core_2include_2userver_2dynamic__config_2updater_2component__list_8hpp.html" title="Returns list of components required to update configs in runtime." alt="" coords="170,392,355,435"/>
+<area shape="poly" id="edge22_Node000009_Node000019" title=" " alt="" coords="747,327,572,351,367,387,336,394,332,389,366,381,571,346,751,324"/>
+<area shape="rect" id="Node000020" href="$d9/d66/easy_8hpp.html" title="Headers of an library for easy prototyping." alt="" coords="1614,400,1734,427"/>
+<area shape="poly" id="edge23_Node000009_Node000020" title=" " alt="" coords="918,313,1052,316,1223,326,1413,347,1509,362,1603,381,1650,399,1644,399,1601,387,1508,367,1413,352,1223,332,1052,322,920,318"/>
+<area shape="rect" id="Node000021" href="$d7/d07/grpc_2include_2userver_2ugrpc_2client_2component__list_8hpp.html" title="Two common component lists for grpc&#45;client (default and minimal)." alt="" coords="541,392,679,435"/>
+<area shape="poly" id="edge25_Node000009_Node000021" title=" " alt="" coords="770,344,660,394,657,389,774,341"/>
+<area shape="rect" id="Node000022" href="$d6/df1/grpc_2include_2userver_2ugrpc_2server_2component__list_8hpp.html" title="Two common component lists for grpc&#45;server (default and minimal)." alt="" coords="5,392,146,435"/>
+<area shape="poly" id="edge26_Node000009_Node000022" title=" " alt="" coords="747,320,632,327,483,338,320,358,157,387,132,393,128,390,156,381,319,352,483,333,631,321,751,317"/>
+<area shape="rect" id="Node000011" href="$db/d29/grpc-reflection_2functional__tests_2golden__path_2main_8cpp_source.html" title=" " alt="" coords="656,613,815,688"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="484,442,633,563,693,613,688,613,630,567,484,447"/>
+<area shape="poly" id="edge16_Node000015_Node000011" title=" " alt="" coords="737,571,738,614,733,612,734,575"/>
+<area shape="rect" id="Node000016" href="$dc/d2e/easy_8cpp_source.html" title=" " alt="" coords="1150,621,1279,680"/>
+<area shape="poly" id="edge15_Node000015_Node000016" title=" " alt="" coords="843,553,1152,632,1146,634,842,559"/>
+<area shape="poly" id="edge18_Node000017_Node000016" title=" " alt="" coords="1472,442,1397,493,1313,561,1245,623,1242,618,1310,557,1394,489,1467,444"/>
+<area shape="poly" id="edge19_Node000017_Node000018" title=" " alt="" coords="1445,441,1439,445,1304,483,1185,512,1183,507,1303,477,1437,440,1450,439"/>
+<area shape="poly" id="edge21_Node000018_Node000011" title=" " alt="" coords="1031,556,817,626,815,621,1036,553"/>
+<area shape="poly" id="edge20_Node000018_Node000016" title=" " alt="" coords="1140,559,1193,621,1187,620,1139,564"/>
+<area shape="poly" id="edge24_Node000020_Node000016" title=" " alt="" coords="1631,432,1603,445,1532,466,1502,476,1465,493,1437,511,1418,529,1399,547,1372,568,1274,623,1272,618,1369,563,1395,543,1414,525,1434,507,1462,488,1500,471,1531,461,1601,440,1626,434"/>
+<area shape="poly" id="edge27_Node000022_Node000011" title=" " alt="" coords="148,438,657,619,654,623,147,443"/>
+<area shape="poly" id="edge32_Node000025_Node000024" title=" " alt="" coords="2580,242,2416,295,2414,290,2575,243"/>
+<area shape="rect" id="Node000026" href="$d8/d9b/headers__propagator_8hpp.html" title="HTTP middleware that propagates request headers." alt="" coords="2709,293,2890,336"/>
+<area shape="poly" id="edge33_Node000025_Node000026" title=" " alt="" coords="2701,244,2772,293,2767,292,2700,249"/>
+<area shape="rect" id="Node000027" href="$df/dd5/middlewares_8hpp.html" title="Testsuite HTTP middleware for exception handling." alt="" coords="2464,301,2684,328"/>
+<area shape="poly" id="edge34_Node000025_Node000027" title=" " alt="" coords="2633,247,2586,303,2584,299,2628,250"/>
+<area shape="poly" id="edge38_Node000028_Node000004" title=" " alt="" coords="3454,245,3373,295,3371,290,3449,247"/>
+<area shape="poly" id="edge39_Node000028_Node000005" title=" " alt="" coords="3417,242,3243,295,3242,290,3412,243"/>
+<area shape="rect" id="Node000029" href="$dc/d0c/client_2component_8cpp_source.html" title=" " alt="" coords="2963,613,3148,688"/>
+<area shape="poly" id="edge36_Node000028_Node000029" title=" " alt="" coords="3587,240,3735,292,3814,327,3887,367,3946,412,3968,436,3983,460,3991,486,3991,513,3981,540,3961,567,3947,577,3923,584,3852,596,3760,604,3656,608,3456,613,3336,616,3149,639,3148,633,3335,611,3455,607,3656,603,3759,598,3851,591,3921,579,3944,572,3958,563,3977,537,3986,512,3986,487,3978,463,3964,439,3942,416,3884,372,3812,332,3733,297,3586,245"/>
+<area shape="rect" id="Node000030" href="$d4/d9a/server_2component_8cpp_source.html" title=" " alt="" coords="5211,859,5401,933"/>
+<area shape="poly" id="edge37_Node000028_Node000030" title=" " alt="" coords="3588,217,4158,234,4556,250,4974,270,5371,297,5706,328,5838,346,5938,366,6002,387,6020,399,6026,411,6026,652,6021,677,6007,700,5985,721,5955,741,5879,777,5787,808,5685,835,5582,856,5402,885,5402,880,5581,851,5684,829,5785,803,5877,772,5952,737,5981,717,6003,696,6016,675,6021,652,6021,413,6016,402,6000,392,5937,371,5837,351,5706,333,5371,302,4974,276,4556,255,4158,239,3589,222"/>
+<area shape="rect" id="Node000031" href="$d0/d63/core_2include_2userver_2components_2container_8hpp.html" title="A simple Component that creates, hold, and distributes an object of user type T. The component has a ..." alt="" coords="6060,293,6200,336"/>
+<area shape="poly" id="edge40_Node000028_Node000031" title=" " alt="" coords="3588,215,4068,219,4778,230,5154,240,5507,253,5812,270,6042,291,6063,296,6058,296,6042,296,5812,275,5507,258,5154,245,4778,235,4068,224,3589,220"/>
+<area shape="rect" id="Node000032" href="$d8/d3b/runner_8hpp.html" title="Base class for a component that runs middlewares." alt="" coords="3429,293,3570,336"/>
+<area shape="poly" id="edge41_Node000028_Node000032" title=" " alt="" coords="3501,251,3502,295,3497,291,3498,255"/>
+<area shape="rect" id="Node000033" href="$da/dd3/client__factory__component_8hpp.html" title="Provides a ClientFactory in the component system." alt="" coords="1944,752,2143,795"/>
+<area shape="poly" id="edge42_Node000032_Node000033" title=" " alt="" coords="3411,337,3271,359,3159,368,3048,374,2906,387,2835,392,2766,392,2640,381,2525,363,2419,348,2368,344,2319,345,2270,350,2222,361,2173,380,2125,408,2076,445,2026,492,2006,522,1995,555,1992,592,1996,629,2014,699,2036,753,2031,750,2009,700,1991,630,1987,592,1990,554,2001,520,2021,489,2072,441,2122,403,2171,375,2220,356,2269,345,2318,339,2368,339,2420,343,2526,358,2641,375,2767,386,2834,386,2906,381,3047,369,3159,362,3271,353,3416,336"/>
+<area shape="rect" id="Node000034" href="$d3/d3e/grpc_2include_2userver_2ugrpc_2client_2middlewares_2base_8hpp.html" title="Base class for client gRPC middleware." alt="" coords="2918,392,3073,435"/>
+<area shape="poly" id="edge43_Node000032_Node000034" title=" " alt="" coords="3411,337,3227,375,3074,402,3073,397,3226,370,3416,336"/>
+<area shape="rect" id="Node000056" href="$d4/d4f/grpc_2include_2userver_2ugrpc_2server_2middlewares_2base_8hpp.html" title="Base class for server gRPC middleware." alt="" coords="4808,392,4964,435"/>
+<area shape="poly" id="edge73_Node000032_Node000056" title=" " alt="" coords="3586,319,4811,406,4805,407,3586,325"/>
+<area shape="rect" id="Node000071" href="$d1/d68/service__component__base_8hpp.html" title="Base class for all the gRPC service components." alt="" coords="1758,392,1956,435"/>
+<area shape="poly" id="edge93_Node000032_Node000071" title=" " alt="" coords="3411,337,3195,362,3009,370,2845,369,2692,363,2539,356,2376,355,2191,364,1975,387,1934,394,1933,389,1974,381,2191,358,2376,350,2539,351,2692,357,2845,363,3009,365,3195,356,3416,336"/>
+<area shape="poly" id="edge50_Node000034_Node000033" title=" " alt="" coords="2900,416,2686,423,2424,435,2300,445,2193,458,2113,474,2087,483,2071,493,2049,521,2034,555,2027,591,2024,628,2029,698,2040,753,2035,750,2024,699,2019,628,2021,590,2029,553,2044,519,2067,489,2084,478,2112,468,2192,452,2299,440,2423,430,2686,418,2905,415"/>
+<area shape="rect" id="Node000035" href="$d5/db6/libraries_2grpc-protovalidate_2src_2grpc-protovalidate_2client_2middleware_8hpp_source.html" title=" " alt="" coords="2484,491,2670,565"/>
+<area shape="poly" id="edge44_Node000034_Node000035" title=" " alt="" coords="2906,434,2797,463,2683,493,2670,497,2669,492,2681,488,2796,457,2900,435"/>
+<area shape="rect" id="Node000038" href="$dc/d12/libraries_2grpc-protovalidate_2include_2userver_2grpc-protovalidate_2client_2component_8hpp.html" title="Component for gRPC client response validation." alt="" coords="2694,507,2865,549"/>
+<area shape="poly" id="edge48_Node000034_Node000038" title=" " alt="" coords="2945,441,2820,509,2818,504,2940,443"/>
+<area shape="rect" id="Node000039" href="$d6/d48/grpc_2include_2userver_2ugrpc_2client_2middlewares_2baggage_2middleware_8hpp.html" title="middleware for gRPC client baggage" alt="" coords="3582,499,3734,557"/>
+<area shape="poly" id="edge51_Node000034_Node000039" title=" " alt="" coords="3089,417,3189,425,3311,439,3441,459,3571,488,3596,498,3591,498,3569,493,3440,465,3310,444,3189,430,3089,422"/>
+<area shape="rect" id="Node000041" href="$dd/d5c/grpc_2include_2userver_2ugrpc_2client_2middlewares_2deadline__propagation_2middleware_8hpp.html" title="middleware for RPC handler logging settings" alt="" coords="3758,499,3948,557"/>
+<area shape="poly" id="edge53_Node000034_Node000041" title=" " alt="" coords="3089,415,3219,421,3384,435,3566,456,3747,488,3777,498,3772,498,3746,493,3565,461,3383,440,3219,427,3089,420"/>
+<area shape="rect" id="Node000043" href="$d7/de8/grpc_2include_2userver_2ugrpc_2client_2middlewares_2headers__propagator_2component_8hpp.html" title="gRPC client middleware for sending headers stored by the respective HTTP and gRPC server middlewares." alt="" coords="3126,499,3308,557"/>
+<area shape="poly" id="edge55_Node000034_Node000043" title=" " alt="" coords="3050,439,3163,498,3158,498,3049,445"/>
+<area shape="rect" id="Node000044" href="$d1/de5/grpc_2include_2userver_2ugrpc_2client_2middlewares_2log_2component_8hpp.html" title="Component for gRPC client logging." alt="" coords="2889,507,3102,549"/>
+<area shape="poly" id="edge56_Node000034_Node000044" title=" " alt="" coords="2997,448,2998,508,2993,505,2994,452"/>
+<area shape="rect" id="Node000045" href="$d6/d88/grpc_2include_2userver_2ugrpc_2client_2middlewares_2origin_2component_8hpp.html" title="gRPC client middleware that sets x&#45;origin metadata. gRPC server will then copy that to useragent tag ..." alt="" coords="3332,507,3558,549"/>
+<area shape="poly" id="edge58_Node000034_Node000045" title=" " alt="" coords="3089,433,3320,488,3378,506,3373,506,3319,493,3088,438"/>
+<area shape="rect" id="Node000046" href="$d2/d02/grpc_2include_2userver_2ugrpc_2client_2middlewares_2pipeline_8hpp.html" title="Component to create middlewares pipeline." alt="" coords="4022,507,4193,549"/>
+<area shape="poly" id="edge59_Node000034_Node000046" title=" " alt="" coords="3088,414,3253,421,3470,434,3714,456,3960,488,4035,506,4030,506,3959,493,3714,461,3470,440,3253,426,3089,420"/>
+<area shape="rect" id="Node000053" href="$d0/d14/grpc_2include_2userver_2ugrpc_2client_2middlewares_2testsuite_2component_8hpp.html" title="Component for gRPC client testsuite support." alt="" coords="2081,499,2233,557"/>
+<area shape="poly" id="edge68_Node000034_Node000053" title=" " alt="" coords="2900,416,2772,423,2607,435,2426,458,2334,474,2246,493,2221,501,2220,496,2244,488,2333,468,2425,452,2607,430,2772,418,2905,415"/>
+<area shape="rect" id="Node000054" href="$d7/d66/grpc_2include_2userver_2ugrpc_2client_2middlewares_2testsuite_2middleware_8hpp.html" title="middleware for gRPC client testsuite" alt="" coords="2257,499,2409,557"/>
+<area shape="poly" id="edge69_Node000034_Node000054" title=" " alt="" coords="2899,421,2684,446,2555,466,2428,493,2403,501,2402,496,2427,488,2554,461,2683,441,2905,420"/>
+<area shape="rect" id="Node000055" href="$da/d32/simple__client__middleware__pipeline_8hpp.html" title="RPC client middleware pipeline for tests." alt="" coords="2555,621,2729,680"/>
+<area shape="poly" id="edge70_Node000034_Node000055" title=" " alt="" coords="2900,415,2786,421,2658,432,2598,442,2545,455,2503,472,2475,492,2464,510,2461,527,2465,544,2475,564,2491,584,2510,600,2557,627,2552,627,2507,605,2487,588,2471,567,2460,546,2455,527,2459,508,2471,489,2500,467,2543,450,2597,437,2657,427,2786,415,2905,414"/>
+<area shape="poly" id="edge45_Node000035_Node000029" title=" " alt="" coords="2685,563,2761,579,2820,587,2879,595,2952,611,2965,617,2960,616,2951,616,2878,600,2820,592,2760,584,2684,568"/>
+<area shape="rect" id="Node000036" href="$d7/dbc/client_2middleware_8cpp_source.html" title=" " alt="" coords="2754,613,2939,688"/>
+<area shape="poly" id="edge46_Node000035_Node000036" title=" " alt="" coords="2673,570,2767,613,2761,612,2673,575"/>
+<area shape="rect" id="Node000037" href="$d2/d65/validator__client__test_8cpp_source.html" title=" " alt="" coords="2649,981,2848,1040"/>
+<area shape="poly" id="edge47_Node000035_Node000037" title=" " alt="" coords="2555,578,2546,614,2540,651,2546,687,2562,732,2582,776,2631,858,2682,928,2725,982,2720,980,2677,931,2626,861,2577,779,2557,734,2541,689,2535,651,2541,613,2551,582"/>
+<area shape="poly" id="edge49_Node000038_Node000029" title=" " alt="" coords="2841,553,2974,613,2969,612,2840,559"/>
+<area shape="rect" id="Node000040" href="$d4/d96/grpc_2include_2userver_2ugrpc_2client_2middlewares_2baggage_2component_8hpp.html" title="Component for gRPC client baggage." alt="" coords="3348,621,3499,680"/>
+<area shape="poly" id="edge52_Node000039_Node000040" title=" " alt="" coords="3592,564,3480,623,3479,618,3587,565"/>
+<area shape="rect" id="Node000042" href="$d6/d04/grpc_2include_2userver_2ugrpc_2client_2middlewares_2deadline__propagation_2component_8hpp.html" title="Component for gRPC client deadline_propagation. Update deadline from TaskInheritedData if it exists a..." alt="" coords="3523,621,3711,680"/>
+<area shape="poly" id="edge54_Node000041_Node000042" title=" " alt="" coords="3786,564,3674,623,3672,618,3781,565"/>
+<area shape="poly" id="edge57_Node000044_Node000029" title=" " alt="" coords="3014,561,3040,614,3035,612,3011,565"/>
+<area shape="rect" id="Node000047" href="$d0/d98/client__factory_8hpp.html" title="Creates gRPC clients." alt="" coords="3734,629,3870,672"/>
+<area shape="poly" id="edge60_Node000046_Node000047" title=" " alt="" coords="4044,555,3855,631,3854,626,4038,556"/>
+<area shape="poly" id="edge61_Node000047_Node000033" title=" " alt="" coords="3754,678,3724,691,3630,707,3513,718,3238,730,2963,734,2749,739,2144,770,2143,764,2749,733,2963,728,3238,725,3513,713,3630,702,3723,685,3749,679"/>
+<area shape="rect" id="Node000048" href="$d8/d98/simple__client__component_8hpp.html" title="Template class for a simple gRPC client." alt="" coords="3704,752,3901,795"/>
+<area shape="poly" id="edge62_Node000047_Node000048" title=" " alt="" coords="3804,685,3804,753,3800,750,3800,689"/>
+<area shape="rect" id="Node000049" href="$d3/d31/service_8hpp.html" title="Base classes for testing and benchmarking ugrpc service implementations in a simplified gRPC environm..." alt="" coords="3338,752,3472,795"/>
+<area shape="poly" id="edge63_Node000047_Node000049" title=" " alt="" coords="3750,678,3724,691,3591,731,3472,761,3471,755,3589,726,3723,685,3744,679"/>
+<area shape="rect" id="Node000052" href="$da/dd5/grpc_2include_2userver_2ugrpc_2tests_2standalone__client_8hpp.html" title="Sets up a mini gRPC client that is not directly associated with any userver gRPC server." alt="" coords="2761,752,2912,795"/>
+<area shape="poly" id="edge67_Node000047_Node000052" title=" " alt="" coords="3753,678,3724,691,3593,709,3365,732,2913,769,2913,764,3364,726,3592,704,3723,685,3748,679"/>
+<area shape="rect" id="Node000050" href="$d1/d31/service__fixtures_8hpp.html" title="gtest fixtures for testing ugrpc service implementations. Requires linking to userver::grpc&#45;utest." alt="" coords="3334,875,3476,917"/>
+<area shape="poly" id="edge64_Node000049_Node000050" title=" " alt="" coords="3407,808,3407,876,3403,872,3403,812"/>
+<area shape="poly" id="edge65_Node000050_Node000037" title=" " alt="" coords="3321,912,2849,995,2849,990,3316,912"/>
+<area shape="rect" id="Node000051" href="$d5/d32/validator__service__test_8cpp_source.html" title=" " alt="" coords="3630,981,3841,1040"/>
+<area shape="poly" id="edge66_Node000050_Node000051" title=" " alt="" coords="3480,920,3654,981,3648,980,3479,925"/>
+<area shape="poly" id="edge71_Node000055_Node000049" title=" " alt="" coords="2730,682,2743,685,2909,719,3075,742,3224,757,3340,768,3335,768,3224,762,3075,747,2908,724,2742,691,2730,688"/>
+<area shape="poly" id="edge72_Node000055_Node000052" title=" " alt="" coords="2702,686,2806,752,2801,751,2701,691"/>
+<area shape="rect" id="Node000057" href="$d0/d2d/libraries_2grpc-protovalidate_2src_2grpc-protovalidate_2server_2middleware_8hpp_source.html" title=" " alt="" coords="4519,736,4709,811"/>
+<area shape="poly" id="edge74_Node000056_Node000057" title=" " alt="" coords="4796,421,4756,433,4718,446,4683,466,4654,492,4635,520,4621,551,4612,584,4607,618,4606,682,4610,737,4606,734,4600,683,4602,617,4607,583,4616,549,4630,518,4649,489,4680,461,4716,441,4754,427,4791,422"/>
+<area shape="rect" id="Node000059" href="$d3/d8c/libraries_2grpc-protovalidate_2include_2userver_2grpc-protovalidate_2server_2component_8hpp.html" title="Component for gRPC server request validation." alt="" coords="4738,752,4909,795"/>
+<area shape="poly" id="edge78_Node000056_Node000059" title=" " alt="" coords="4796,427,4765,439,4737,452,4713,470,4692,492,4666,542,4660,565,4658,587,4668,634,4692,687,4707,707,4725,724,4769,752,4764,751,4722,728,4703,710,4688,689,4663,636,4653,588,4655,564,4661,540,4688,489,4709,466,4735,448,4763,434,4791,428"/>
+<area shape="rect" id="Node000060" href="$d1/dff/grpc_2include_2userver_2ugrpc_2server_2middlewares_2access__log_2component_8hpp.html" title="gRPC server access log middleware component. Writes one TSKV log line per handled RPC in a static for..." alt="" coords="4217,499,4385,557"/>
+<area shape="poly" id="edge80_Node000056_Node000060" title=" " alt="" coords="4796,423,4609,450,4503,469,4398,493,4373,501,4372,495,4396,488,4502,464,4608,445,4791,424"/>
+<area shape="rect" id="Node000061" href="$dd/d1d/grpc_2include_2userver_2ugrpc_2server_2middlewares_2access__log_2log__extra_8hpp.html" title="Adds or extends log extra fields for gRPC access logging." alt="" coords="4409,499,4577,557"/>
+<area shape="poly" id="edge81_Node000056_Node000061" title=" " alt="" coords="4796,436,4596,493,4573,501,4572,496,4595,488,4791,437"/>
+<area shape="rect" id="Node000062" href="$da/d13/grpc_2include_2userver_2ugrpc_2server_2middlewares_2baggage_2middleware_8hpp.html" title=" " alt="" coords="4702,499,4854,557"/>
+<area shape="poly" id="edge82_Node000056_Node000062" title=" " alt="" coords="4858,445,4807,501,4804,496,4854,447"/>
+<area shape="rect" id="Node000064" href="$d7/d59/grpc_2include_2userver_2ugrpc_2server_2middlewares_2congestion__control_2component_8hpp.html" title="Component for gRPC server logging." alt="" coords="5821,499,5986,557"/>
+<area shape="poly" id="edge84_Node000056_Node000064" title=" " alt="" coords="4979,412,5137,415,5343,427,5573,449,5689,467,5803,488,5833,498,5827,498,5802,493,5688,472,5572,455,5342,432,5137,421,4980,417"/>
+<area shape="rect" id="Node000065" href="$d1/d2f/grpc_2include_2userver_2ugrpc_2server_2middlewares_2deadline__propagation_2middleware_8hpp.html" title=" " alt="" coords="5688,621,5879,680"/>
+<area shape="poly" id="edge88_Node000056_Node000065" title=" " alt="" coords="4979,414,5183,420,5428,433,5543,443,5643,455,5718,470,5744,479,5760,489,5781,519,5791,554,5793,590,5790,623,5786,619,5788,590,5786,555,5776,521,5756,493,5741,484,5717,475,5642,460,5543,448,5427,438,5183,425,4979,419"/>
+<area shape="rect" id="Node000067" href="$df/d27/grpc_2include_2userver_2ugrpc_2server_2middlewares_2graceful__shutdown__headers_2component_8hpp.html" title="Component for gRPC server graceful_shutdown_headers." alt="" coords="4878,499,5108,557"/>
+<area shape="poly" id="edge89_Node000056_Node000067" title=" " alt="" coords="4917,443,4968,499,4963,497,4915,448"/>
+<area shape="rect" id="Node000068" href="$d2/dc5/grpc_2include_2userver_2ugrpc_2server_2middlewares_2headers__propagator_2component_8hpp.html" title="Component for gRPC server headers_propagator." alt="" coords="5132,499,5315,557"/>
+<area shape="poly" id="edge90_Node000056_Node000068" title=" " alt="" coords="4965,437,5120,488,5144,498,5139,498,5119,493,4965,443"/>
+<area shape="rect" id="Node000069" href="$dd/d14/grpc_2include_2userver_2ugrpc_2server_2middlewares_2log_2component_8hpp.html" title="Component for gRPC server logging." alt="" coords="5339,507,5551,549"/>
+<area shape="poly" id="edge91_Node000056_Node000069" title=" " alt="" coords="4979,425,5142,451,5327,488,5385,506,5380,506,5326,493,5141,456,4979,430"/>
+<area shape="rect" id="Node000070" href="$db/dc4/grpc_2include_2userver_2ugrpc_2server_2middlewares_2pipeline_8hpp.html" title="Component to create middlewares pipeline." alt="" coords="5575,507,5746,549"/>
+<area shape="poly" id="edge92_Node000056_Node000070" title=" " alt="" coords="4979,415,5098,423,5244,436,5405,457,5564,488,5615,506,5610,506,5563,493,5404,462,5244,441,5097,428,4980,421"/>
+<area shape="poly" id="edge75_Node000057_Node000030" title=" " alt="" coords="4725,808,4727,808,4857,835,4989,856,5213,886,5208,886,4988,861,4856,840,4726,813,4724,813"/>
+<area shape="poly" id="edge77_Node000057_Node000051" title=" " alt="" coords="4507,804,3842,984,3841,978,4501,804"/>
+<area shape="rect" id="Node000058" href="$de/d91/server_2middleware_8cpp_source.html" title=" " alt="" coords="4519,859,4709,933"/>
+<area shape="poly" id="edge76_Node000057_Node000058" title=" " alt="" coords="4616,825,4616,860,4612,856,4612,828"/>
+<area shape="poly" id="edge79_Node000059_Node000030" title=" " alt="" coords="4922,796,5213,871,5208,871,4921,802"/>
+<area shape="rect" id="Node000063" href="$d0/d46/grpc_2include_2userver_2ugrpc_2server_2middlewares_2baggage_2component_8hpp.html" title="Component for gRPC server baggage." alt="" coords="4702,621,4854,680"/>
+<area shape="poly" id="edge83_Node000062_Node000063" title=" " alt="" coords="4780,571,4780,622,4776,619,4776,575"/>
+<area shape="poly" id="edge85_Node000064_Node000065" title=" " alt="" coords="5867,567,5813,623,5811,618,5862,570"/>
+<area shape="rect" id="Node000066" href="$dc/dbf/grpc_2include_2userver_2ugrpc_2server_2middlewares_2deadline__propagation_2component_8hpp.html" title="Component for gRPC server deadline propagation." alt="" coords="5451,744,5639,803"/>
+<area shape="poly" id="edge86_Node000065_Node000066" title=" " alt="" coords="5716,686,5603,746,5601,741,5711,688"/>
+<area shape="poly" id="edge87_Node000066_Node000030" title=" " alt="" coords="5477,809,5380,861,5378,855,5472,811"/>
+<area shape="rect" id="Node000072" href="$d4/df7/reflection__service__component_8cpp_source.html" title=" " alt="" coords="1569,613,1755,688"/>
+<area shape="poly" id="edge94_Node000071_Node000072" title=" " alt="" coords="1816,443,1764,492,1727,546,1685,615,1682,611,1722,543,1760,489,1812,446"/>
+<area shape="rect" id="Node000073" href="$d4/d41/reflection__service__component_8hpp.html" title=" " alt="" coords="1476,507,1699,549"/>
+<area shape="poly" id="edge95_Node000071_Node000073" title=" " alt="" coords="1796,440,1638,509,1636,504,1791,442"/>
+<area shape="rect" id="Node000074" href="$d7/d19/generic__service__base_8hpp.html" title="Allows to handle RPCs with dynamic method names." alt="" coords="1774,507,1950,549"/>
+<area shape="poly" id="edge98_Node000071_Node000074" title=" " alt="" coords="1860,448,1863,508,1859,505,1857,452"/>
+<area shape="poly" id="edge96_Node000073_Node000011" title=" " alt="" coords="1458,549,816,641,815,635,1463,546"/>
+<area shape="poly" id="edge97_Node000073_Node000072" title=" " alt="" coords="1609,560,1642,614,1637,612,1607,565"/>
+</map>

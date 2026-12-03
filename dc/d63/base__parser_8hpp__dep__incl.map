@@ -1,0 +1,37 @@
+<map id="userver/formats/json/parser/base_parser.hpp" name="userver/formats/json/parser/base_parser.hpp">
+<area shape="rect" id="Node000001" title="Base class for SAX parser." alt="" coords="520,5,681,48"/>
+<area shape="rect" id="Node000002" href="$dc/d0c/dummy__parser_8hpp.html" title="No&#45;op SAX parser for tests and plumbing." alt="" coords="314,96,490,139"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="538,56,450,98,447,93,543,54"/>
+<area shape="rect" id="Node000003" href="$dd/d4b/parser__handler_8hpp.html" title="Dispatches JSON SAX events to a parser stack." alt="" coords="514,96,688,139"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="602,61,603,97,598,94,599,66"/>
+<area shape="rect" id="Node000004" href="$d7/de6/typed__parser_8hpp.html" title="Main base class for SAX parsers." alt="" coords="712,96,876,139"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="660,52,751,95,746,95,660,58"/>
+<area shape="rect" id="Node000005" href="$d5/d2d/array__parser_8hpp.html" title="SAX parser that fills arrays or sets from JSON arrays." alt="" coords="5,195,167,237"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="694,140,550,157,435,161,321,168,179,189,149,196,146,192,177,184,321,163,435,156,550,152,699,138"/>
+<area shape="rect" id="Node000007" href="$dd/dd7/bool__parser_8hpp.html" title="SAX parser for JSON boolean values." alt="" coords="190,195,347,237"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="694,140,601,155,526,163,452,172,360,189,332,197,330,192,359,184,451,167,525,158,600,150,699,138"/>
+<area shape="rect" id="Node000008" href="$dc/d72/int__parser_8hpp.html" title="SAX parsers for JSON integral numbers." alt="" coords="372,195,518,237"/>
+<area shape="poly" id="edge8_Node000004_Node000008" title=" " alt="" coords="695,143,531,189,506,197,505,192,529,184,700,141"/>
+<area shape="rect" id="Node000009" href="$de/d25/map__parser_8hpp.html" title="SAX parser that fills maps from JSON objects." alt="" coords="542,195,699,237"/>
+<area shape="poly" id="edge10_Node000004_Node000009" title=" " alt="" coords="746,146,659,197,657,192,741,148"/>
+<area shape="rect" id="Node000010" href="$dc/d88/nullable__item__parser_8hpp.html" title="SAX parser for nullable items of containers, e.g. for std::optional&lt;T&gt; items of formats::json::parser..." alt="" coords="723,187,865,245"/>
+<area shape="poly" id="edge12_Node000004_Node000010" title=" " alt="" coords="796,152,796,188,792,185,792,156"/>
+<area shape="rect" id="Node000011" href="$d1/d9d/number__parser_8hpp.html" title="SAX parsers for JSON floating&#45;point numbers." alt="" coords="889,195,1064,237"/>
+<area shape="poly" id="edge14_Node000004_Node000011" title=" " alt="" coords="847,144,940,194,935,194,846,149"/>
+<area shape="rect" id="Node000012" href="$da/de6/parser__json_8hpp.html" title="SAX&#45;parser for formats::json::Value." alt="" coords="1089,195,1246,237"/>
+<area shape="poly" id="edge16_Node000004_Node000012" title=" " alt="" coords="891,138,1077,184,1105,194,1100,194,1076,189,891,143"/>
+<area shape="rect" id="Node000013" href="$d6/de1/parser__raw__json_8hpp.html" title="SAX parser for arbitrary JSON values stored as RawString." alt="" coords="1271,195,1456,237"/>
+<area shape="poly" id="edge18_Node000004_Node000013" title=" " alt="" coords="891,127,1063,150,1259,184,1293,194,1287,194,1257,189,1062,155,891,132"/>
+<area shape="rect" id="Node000014" href="$d5/d71/string__parser_8hpp.html" title="SAX parser for JSON string values." alt="" coords="1480,195,1644,237"/>
+<area shape="poly" id="edge20_Node000004_Node000014" title=" " alt="" coords="892,120,1154,139,1312,158,1469,184,1502,194,1496,194,1468,189,1311,163,1154,145,892,125"/>
+<area shape="rect" id="Node000006" href="$d1/d46/parser_8hpp.html" title="Convenience umbrella header for JSON SAX parser components." alt="" coords="724,293,864,336"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="162,239,179,243,330,269,481,287,726,310,721,310,481,293,329,274,177,248,163,244"/>
+<area shape="poly" id="edge7_Node000007_Node000006" title=" " alt="" coords="346,239,360,243,557,280,726,305,721,306,556,285,359,248,346,245"/>
+<area shape="poly" id="edge9_Node000008_Node000006" title=" " alt="" coords="520,240,531,243,726,296,721,297,529,248,520,245"/>
+<area shape="poly" id="edge11_Node000009_Node000006" title=" " alt="" coords="672,243,760,293,754,292,670,248"/>
+<area shape="poly" id="edge13_Node000010_Node000006" title=" " alt="" coords="796,259,796,295,792,291,792,263"/>
+<area shape="poly" id="edge15_Node000011_Node000006" title=" " alt="" coords="927,244,834,295,832,290,922,246"/>
+<area shape="poly" id="edge17_Node000012_Node000006" title=" " alt="" coords="1091,242,1077,248,865,300,864,295,1076,243,1085,243"/>
+<area shape="poly" id="edge19_Node000013_Node000006" title=" " alt="" coords="1278,241,1259,248,1044,285,865,308,865,303,1043,279,1257,243,1273,242"/>
+<area shape="poly" id="edge21_Node000014_Node000006" title=" " alt="" coords="1487,241,1469,248,1300,276,1132,295,865,313,864,308,1131,289,1299,270,1468,243,1482,242"/>
+</map>

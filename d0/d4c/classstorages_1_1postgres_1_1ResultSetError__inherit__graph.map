@@ -1,0 +1,41 @@
+<map id="storages::postgres::ResultSetError" name="storages::postgres::ResultSetError">
+<area shape="rect" id="Node000001" title=" " alt="" coords="683,472,812,515"/>
+<area shape="rect" id="Node000006" href="$d3/d1e/classstorages_1_1postgres_1_1FieldIndexOutOfBounds.html" title="Result set has less columns that the requested index." alt="" coords="872,5,1040,48"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="751,455,766,363,789,245,820,133,838,89,858,58,876,47,872,50,862,62,843,91,825,134,794,246,771,364,756,458"/>
+<area shape="rect" id="Node000007" href="$d5/db8/classstorages_1_1postgres_1_1FieldNameDoesntExist.html" title="Result set doesn&#39;t have field with the requested name." alt="" coords="874,72,1038,115"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="747,455,753,387,770,299,784,252,803,206,827,163,858,125,876,113,872,117,862,129,832,166,808,209,789,254,775,300,758,388,752,458"/>
+<area shape="rect" id="Node000008" href="$d9/de9/classstorages_1_1postgres_1_1FieldTupleMismatch.html" title="A row was requested to be parsed based on field names/indexed, the count of names/indexes doesn&#39;t mat..." alt="" coords="883,139,1029,181"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="750,455,760,398,779,328,811,255,832,221,858,191,885,176,880,179,862,195,836,225,815,258,784,330,765,400,755,458"/>
+<area shape="rect" id="Node000009" href="$d8/d2e/classstorages_1_1postgres_1_1FieldValueIsNull.html" title="Data extraction from a null field value to a non&#45;nullable type requested." alt="" coords="892,205,1021,248"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="754,456,767,412,788,359,818,305,858,258,893,240,889,243,862,262,823,308,793,361,772,413,759,459"/>
+<area shape="rect" id="Node000010" href="$df/dd8/classstorages_1_1postgres_1_1InvalidBinaryBuffer.html" title="Binary buffer contains invalid data. Can occur when parsing binary buffers containing multiple fields..." alt="" coords="886,272,1026,315"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="762,456,800,390,826,355,858,325,888,310,884,313,862,329,830,358,804,393,766,460"/>
+<area shape="rect" id="Node000011" href="$da/d14/classstorages_1_1postgres_1_1InvalidInputBufferSize.html" title="Buffer size is invalid for a fixed&#45;size type. Can occur when a wrong field type is requested for repl..." alt="" coords="878,339,1035,381"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="777,459,814,424,859,391,885,380,881,383,861,396,817,428,780,463"/>
+<area shape="rect" id="Node000012" href="$d5/d0d/classstorages_1_1postgres_1_1InvalidParserCategory.html" title="Field buffer contains different category of data than expected by data parser." alt="" coords="877,405,1035,448"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="825,466,889,448,884,450,827,471"/>
+<area shape="rect" id="Node000013" href="$da/d37/classstorages_1_1postgres_1_1InvalidTupleSizeRequested.html" title="A tuple was requested to be parsed out of a row that doesn&#39;t have enough fields." alt="" coords="862,472,1050,515"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="827,491,864,493,859,494,828,496"/>
+<area shape="rect" id="Node000014" href="$da/d19/classstorages_1_1postgres_1_1NarrowingOverflow.html" title="A binary buffer contains a numeric value that does not fit into a given C++ value type." alt="" coords="886,539,1026,581"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="826,516,889,538,884,538,827,521"/>
+<area shape="rect" id="Node000015" href="$dd/d9a/classstorages_1_1postgres_1_1NoBinaryParser.html" title="A field in a result set doesn&#39;t have a binary parser." alt="" coords="892,605,1021,648"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="779,523,817,559,861,591,894,608,888,608,859,596,814,563,778,528"/>
+<area shape="rect" id="Node000016" href="$d1/d0b/classstorages_1_1postgres_1_1NonSingleColumnResultSet.html" title="A row or result set requested to be treated as a single column, but contains more than one column." alt="" coords="860,672,1052,715"/>
+<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="765,526,804,594,830,628,862,658,881,672,876,671,858,662,826,632,800,597,763,531"/>
+<area shape="rect" id="Node000017" href="$da/d2a/classstorages_1_1postgres_1_1NonSingleRowResultSet.html" title="A result set containing a single row was expected." alt="" coords="869,739,1043,781"/>
+<area shape="poly" id="edge16_Node000001_Node000017" title=" " alt="" coords="758,527,772,573,793,626,823,679,862,725,879,738,873,738,858,729,818,682,788,628,767,575,756,532"/>
+<area shape="rect" id="Node000018" href="$db/dea/classstorages_1_1postgres_1_1RowIndexOutOfBounds.html" title="Result set has less rows than the requested row index." alt="" coords="872,805,1040,848"/>
+<area shape="poly" id="edge17_Node000001_Node000018" title=" " alt="" coords="754,528,765,587,784,657,815,729,836,762,862,791,878,805,872,804,858,795,832,765,811,731,779,659,760,588,751,533"/>
+<area shape="rect" id="Node000019" href="$d7/df0/classstorages_1_1postgres_1_1TypeCannotBeNull.html" title="A value of a non&#45;nullable type requested to be set null. Can occur if io::traits::IsNullable for the ..." alt="" coords="887,872,1025,915"/>
+<area shape="poly" id="edge18_Node000001_Node000019" title=" " alt="" coords="751,528,758,599,775,687,789,733,808,778,832,820,862,858,889,879,884,878,858,862,827,823,803,780,784,735,770,688,753,600,748,532"/>
+<area shape="rect" id="Node000020" href="$dc/dd7/classstorages_1_1postgres_1_1UnknownBufferCategory.html" title="While checking result set types, failed to determine the buffer category for a type oid...." alt="" coords="870,939,1042,981"/>
+<area shape="poly" id="edge19_Node000001_Node000020" title=" " alt="" coords="755,528,771,623,794,741,825,852,843,895,862,925,876,939,871,937,858,928,838,898,820,854,789,742,766,624,752,532"/>
+<area shape="rect" id="Node000002" href="$d4/d74/classstorages_1_1postgres_1_1LogicError.html" title="Base Postgres logic error. Reports errors that are consequences of erroneous driver usage,..." alt="" coords="505,472,635,515"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="649,491,685,492,680,494,651,496"/>
+<area shape="rect" id="Node000003" href="$df/d3d/classstorages_1_1postgres_1_1Error.html" title="Base class for all exceptions that may be thrown by the driver." alt="" coords="328,472,457,515"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="472,491,507,492,502,494,474,496"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="157,480,280,507"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="294,491,330,492,326,495,297,496"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="5,480,109,507"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="123,491,158,492,154,495,126,496"/>
+</map>

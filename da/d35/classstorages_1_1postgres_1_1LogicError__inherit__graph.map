@@ -1,0 +1,113 @@
+<map id="storages::postgres::LogicError" name="storages::postgres::LogicError">
+<area shape="rect" id="Node000001" title="Base Postgres logic error. Reports errors that are consequences of erroneous driver usage,..." alt="" coords="505,1039,635,1081"/>
+<area shape="rect" id="Node000005" href="$da/d34/classstorages_1_1postgres_1_1ServerError.html" title=" " alt="" coords="683,305,861,348"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="579,1023,764,351,765,346,584,1024"/>
+<area shape="rect" id="Node000015" href="$d6/d1b/classstorages_1_1postgres_1_1ArrayError.html" title="Base error when working with array types." alt="" coords="707,672,836,715"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="575,1022,588,968,609,899,640,826,681,758,704,733,734,713,731,717,708,737,685,762,645,829,614,901,594,969,581,1024"/>
+<area shape="rect" id="Node000018" href="$dc/d02/classstorages_1_1postgres_1_1BitStringError.html" title="Base error when working with bit string types." alt="" coords="707,772,836,815"/>
+<area shape="poly" id="edge17_Node000001_Node000018" title=" " alt="" coords="577,1023,590,978,612,925,641,872,681,825,708,809,705,813,684,829,646,875,616,928,595,980,582,1025"/>
+<area shape="rect" id="Node000021" href="$d5/d44/classstorages_1_1postgres_1_1BoundedRangeError.html" title="PostgreSQL range type has at least one end unbound." alt="" coords="699,839,845,881"/>
+<area shape="poly" id="edge20_Node000001_Node000021" title=" " alt="" coords="584,1024,622,957,649,922,681,891,702,880,699,884,684,895,653,925,627,960,589,1026"/>
+<area shape="rect" id="Node000022" href="$d8/d70/classstorages_1_1postgres_1_1EnumerationError.html" title=" " alt="" coords="707,905,837,948"/>
+<area shape="poly" id="edge21_Node000001_Node000022" title=" " alt="" coords="599,1026,637,991,681,958,708,946,705,950,684,962,640,995,603,1029"/>
+<area shape="rect" id="Node000025" href="$d9/d89/classstorages_1_1postgres_1_1InvalidInputFormat.html" title="Invalid format for input data." alt="" coords="703,972,840,1015"/>
+<area shape="poly" id="edge24_Node000001_Node000025" title=" " alt="" coords="648,1032,707,1013,703,1017,651,1036"/>
+<area shape="rect" id="Node000026" href="$d6/d97/classstorages_1_1postgres_1_1IpAddressError.html" title=" " alt="" coords="707,1039,836,1081"/>
+<area shape="poly" id="edge25_Node000001_Node000026" title=" " alt="" coords="648,1058,709,1058,704,1062,651,1062"/>
+<area shape="rect" id="Node000028" href="$d2/d9d/classstorages_1_1postgres_1_1NotImplemented.html" title=" " alt="" coords="707,1105,836,1148"/>
+<area shape="poly" id="edge27_Node000001_Node000028" title=" " alt="" coords="648,1084,709,1104,704,1106,650,1089"/>
+<area shape="rect" id="Node000029" href="$d2/d86/classstorages_1_1postgres_1_1NumericError.html" title=" " alt="" coords="707,1172,836,1215"/>
+<area shape="poly" id="edge28_Node000001_Node000029" title=" " alt="" coords="600,1090,640,1125,684,1158,709,1172,704,1173,681,1162,637,1129,601,1095"/>
+<area shape="rect" id="Node000033" href="$d5/d9d/classstorages_1_1postgres_1_1ResultSetError.html" title=" " alt="" coords="707,1705,836,1748"/>
+<area shape="poly" id="edge32_Node000001_Node000033" title=" " alt="" coords="583,1094,767,1705,761,1705,581,1098"/>
+<area shape="rect" id="Node000049" href="$da/d65/classstorages_1_1postgres_1_1TransactionError.html" title=" " alt="" coords="707,2272,836,2315"/>
+<area shape="poly" id="edge48_Node000001_Node000049" title=" " alt="" coords="579,1095,685,1760,770,2272,764,2271,680,1760,576,1099"/>
+<area shape="rect" id="Node000053" href="$d3/db3/classstorages_1_1postgres_1_1UnsupportedInterval.html" title=" " alt="" coords="699,2339,845,2381"/>
+<area shape="poly" id="edge52_Node000001_Node000053" title=" " alt="" coords="573,1094,584,1357,604,1747,618,1945,637,2119,659,2252,671,2297,685,2325,701,2341,695,2340,681,2328,666,2299,654,2254,631,2120,613,1945,598,1748,578,1358,572,1099"/>
+<area shape="rect" id="Node000054" href="$d8/d1c/classstorages_1_1postgres_1_1UserTypeError.html" title="Base error when working with mapped types." alt="" coords="707,2472,836,2515"/>
+<area shape="poly" id="edge53_Node000001_Node000054" title=" " alt="" coords="572,1095,577,1346,591,1725,605,1926,624,2115,651,2275,667,2340,685,2392,697,2415,712,2435,746,2472,741,2471,708,2439,693,2418,680,2394,662,2342,646,2276,619,2115,599,1927,586,1725,572,1346,571,1100"/>
+<area shape="rect" id="Node000002" href="$df/d3d/classstorages_1_1postgres_1_1Error.html" title="Base class for all exceptions that may be thrown by the driver." alt="" coords="328,1039,457,1081"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="471,1058,507,1058,503,1062,474,1062"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="157,1047,280,1073"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="294,1058,330,1058,326,1062,297,1062"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,1047,109,1073"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="122,1058,158,1058,154,1062,126,1062"/>
+<area shape="rect" id="Node000006" href="$da/d85/classstorages_1_1postgres_1_1AccessRuleViolation.html" title=" " alt="" coords="946,5,1096,48"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="779,289,795,237,821,175,858,112,881,83,907,58,925,46,948,38,944,42,928,51,911,62,885,87,863,115,826,178,801,239,784,291"/>
+<area shape="rect" id="Node000007" href="$de/d0b/classstorages_1_1postgres_1_1CardinalityViolation.html" title=" " alt="" coords="950,72,1092,115"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="786,290,805,251,832,207,866,162,907,124,952,104,948,108,911,129,870,166,837,210,810,254,791,292"/>
+<area shape="rect" id="Node000008" href="$d4/db6/classstorages_1_1postgres_1_1DuplicatePreparedStatement.html" title=" " alt="" coords="923,139,1119,181"/>
+<area shape="poly" id="edge7_Node000005_Node000008" title=" " alt="" coords="797,292,845,240,875,214,908,191,934,180,930,184,910,196,878,218,849,244,801,295"/>
+<area shape="rect" id="Node000009" href="$db/d84/classstorages_1_1postgres_1_1FeatureNotSupported.html" title=" " alt="" coords="944,205,1098,248"/>
+<area shape="poly" id="edge8_Node000005_Node000009" title=" " alt="" coords="825,296,908,258,946,246,942,249,910,262,829,300"/>
+<area shape="rect" id="Node000010" href="$d1/df6/classstorages_1_1postgres_1_1InvalidAuthorizationSpecification.html" title=" " alt="" coords="912,272,1130,315"/>
+<area shape="poly" id="edge9_Node000005_Node000010" title=" " alt="" coords="875,311,914,306,909,310,878,315"/>
+<area shape="rect" id="Node000011" href="$d4/d47/classstorages_1_1postgres_1_1InvalidObjectName.html" title="Exception class for several Invalid * Name classes. Class 34 &#45; Invalid Cursor Name Class 3D &#45; Invalid..." alt="" coords="951,339,1091,381"/>
+<area shape="poly" id="edge10_Node000005_Node000011" title=" " alt="" coords="875,338,953,349,948,352,878,343"/>
+<area shape="rect" id="Node000012" href="$da/dca/classstorages_1_1postgres_1_1InvalidRoleSpecification.html" title=" " alt="" coords="936,405,1106,448"/>
+<area shape="poly" id="edge11_Node000005_Node000012" title=" " alt="" coords="826,353,910,391,944,404,939,406,908,396,828,358"/>
+<area shape="rect" id="Node000013" href="$d4/db9/classstorages_1_1postgres_1_1SqlStatementNotYetComplete.html" title=" " alt="" coords="919,472,1123,515"/>
+<area shape="poly" id="edge12_Node000005_Node000013" title=" " alt="" coords="799,357,849,410,878,435,910,458,935,470,930,472,908,462,875,440,845,413,800,363"/>
+<area shape="rect" id="Node000014" href="$d3/d71/classstorages_1_1postgres_1_1SyntaxError.html" title=" " alt="" coords="956,539,1086,581"/>
+<area shape="poly" id="edge13_Node000005_Node000014" title=" " alt="" coords="788,360,810,400,837,444,870,487,911,525,933,537,958,548,954,550,930,542,907,529,866,491,832,447,805,402,788,365"/>
+<area shape="rect" id="Node000016" href="$d7/d98/classstorages_1_1postgres_1_1DimensionMismatch.html" title="Array received from postgres has different dimensions from those of C++ container." alt="" coords="947,605,1095,648"/>
+<area shape="poly" id="edge15_Node000015_Node000016" title=" " alt="" coords="850,670,948,645,944,648,853,674"/>
+<area shape="rect" id="Node000017" href="$da/d07/classstorages_1_1postgres_1_1InvalidDimensions.html" title=" " alt="" coords="953,672,1089,715"/>
+<area shape="poly" id="edge16_Node000015_Node000017" title=" " alt="" coords="850,691,955,692,950,695,853,696"/>
+<area shape="rect" id="Node000019" href="$da/d9a/classstorages_1_1postgres_1_1BitStringOverflow.html" title="Value in PostgreSQL binary buffer cannot be represented by a given C++ type." alt="" coords="956,739,1087,781"/>
+<area shape="poly" id="edge18_Node000018_Node000019" title=" " alt="" coords="850,781,957,767,953,770,853,785"/>
+<area shape="rect" id="Node000020" href="$d5/d1b/classstorages_1_1postgres_1_1InvalidBitStringRepresentation.html" title="Value in PostgreSQL binary buffer cannot be represented as bit string type." alt="" coords="918,805,1124,848"/>
+<area shape="poly" id="edge19_Node000018_Node000020" title=" " alt="" coords="850,802,921,812,916,814,853,806"/>
+<area shape="rect" id="Node000023" href="$d0/d05/classstorages_1_1postgres_1_1InvalidEnumerationLiteral.html" title=" " alt="" coords="934,872,1109,915"/>
+<area shape="poly" id="edge22_Node000022_Node000023" title=" " alt="" coords="851,914,935,903,931,907,854,918"/>
+<area shape="rect" id="Node000024" href="$da/dc8/classstorages_1_1postgres_1_1InvalidEnumerationValue.html" title=" " alt="" coords="935,939,1107,981"/>
+<area shape="poly" id="edge23_Node000022_Node000024" title=" " alt="" coords="851,935,937,947,932,950,854,940"/>
+<area shape="rect" id="Node000027" href="$de/dc0/classstorages_1_1postgres_1_1IpAddressInvalidFormat.html" title=" " alt="" coords="938,1005,1105,1048"/>
+<area shape="poly" id="edge26_Node000026_Node000027" title=" " alt="" coords="850,1047,939,1036,935,1039,853,1052"/>
+<area shape="rect" id="Node000030" href="$da/d3b/classstorages_1_1postgres_1_1InvalidRepresentation.html" title="Integral representation for a numeric contains invalid data." alt="" coords="944,1072,1099,1115"/>
+<area shape="poly" id="edge29_Node000029_Node000030" title=" " alt="" coords="848,1163,860,1158,883,1141,908,1124,945,1111,941,1115,910,1129,886,1145,862,1162,852,1167"/>
+<area shape="rect" id="Node000031" href="$d0/d40/classstorages_1_1postgres_1_1NumericOverflow.html" title="Value in PostgreSQL binary buffer cannot be represented by a given C++ type." alt="" coords="956,1139,1086,1181"/>
+<area shape="poly" id="edge30_Node000029_Node000031" title=" " alt="" coords="850,1180,958,1167,953,1170,853,1185"/>
+<area shape="rect" id="Node000032" href="$d0/dee/classstorages_1_1postgres_1_1ValueIsNaN.html" title=" " alt="" coords="956,1205,1086,1248"/>
+<area shape="poly" id="edge31_Node000029_Node000032" title=" " alt="" coords="851,1201,958,1217,954,1219,853,1206"/>
+<area shape="rect" id="Node000034" href="$d3/d1e/classstorages_1_1postgres_1_1FieldIndexOutOfBounds.html" title="Result set has less columns that the requested index." alt="" coords="937,1272,1105,1315"/>
+<area shape="poly" id="edge33_Node000033_Node000034" title=" " alt="" coords="772,1689,781,1614,802,1516,820,1464,842,1414,871,1366,907,1325,939,1307,935,1310,911,1329,876,1370,847,1416,825,1466,807,1517,786,1615,777,1691"/>
+<area shape="rect" id="Node000035" href="$d5/db8/classstorages_1_1postgres_1_1FieldNameDoesntExist.html" title="Result set doesn&#39;t have field with the requested name." alt="" coords="939,1339,1103,1381"/>
+<area shape="poly" id="edge34_Node000033_Node000035" title=" " alt="" coords="775,1689,788,1625,811,1545,829,1503,850,1463,876,1425,907,1391,940,1373,936,1377,911,1395,880,1428,855,1465,834,1506,816,1547,793,1627,780,1691"/>
+<area shape="rect" id="Node000036" href="$d9/de9/classstorages_1_1postgres_1_1FieldTupleMismatch.html" title="A row was requested to be parsed based on field names/indexed, the count of names/indexes doesn&#39;t mat..." alt="" coords="948,1405,1094,1448"/>
+<area shape="poly" id="edge35_Node000033_Node000036" title=" " alt="" coords="780,1689,795,1637,821,1575,858,1512,881,1483,907,1458,926,1446,950,1438,945,1441,929,1450,911,1462,885,1487,863,1515,826,1578,801,1639,784,1691"/>
+<area shape="rect" id="Node000037" href="$d8/d2e/classstorages_1_1postgres_1_1FieldValueIsNull.html" title="Data extraction from a null field value to a non&#45;nullable type requested." alt="" coords="956,1472,1086,1515"/>
+<area shape="poly" id="edge36_Node000033_Node000037" title=" " alt="" coords="786,1690,805,1651,832,1607,866,1562,907,1525,930,1511,958,1503,954,1506,933,1516,911,1529,870,1566,837,1610,810,1654,790,1693"/>
+<area shape="rect" id="Node000038" href="$df/dd8/classstorages_1_1postgres_1_1InvalidBinaryBuffer.html" title="Binary buffer contains invalid data. Can occur when parsing binary buffers containing multiple fields..." alt="" coords="952,1539,1091,1581"/>
+<area shape="poly" id="edge37_Node000033_Node000038" title=" " alt="" coords="797,1691,845,1640,875,1614,908,1591,953,1574,949,1577,910,1596,878,1618,849,1644,801,1695"/>
+<area shape="rect" id="Node000039" href="$da/d14/classstorages_1_1postgres_1_1InvalidInputBufferSize.html" title="Buffer size is invalid for a fixed&#45;size type. Can occur when a wrong field type is requested for repl..." alt="" coords="942,1605,1100,1648"/>
+<area shape="poly" id="edge38_Node000033_Node000039" title=" " alt="" coords="825,1696,908,1658,945,1647,940,1650,910,1662,828,1700"/>
+<area shape="rect" id="Node000040" href="$d5/d0d/classstorages_1_1postgres_1_1InvalidParserCategory.html" title="Field buffer contains different category of data than expected by data parser." alt="" coords="942,1672,1100,1715"/>
+<area shape="poly" id="edge39_Node000033_Node000040" title=" " alt="" coords="851,1714,944,1703,939,1705,853,1718"/>
+<area shape="rect" id="Node000041" href="$da/d37/classstorages_1_1postgres_1_1InvalidTupleSizeRequested.html" title="A tuple was requested to be parsed out of a row that doesn&#39;t have enough fields." alt="" coords="927,1739,1115,1781"/>
+<area shape="poly" id="edge40_Node000033_Node000041" title=" " alt="" coords="851,1735,929,1747,924,1748,852,1740"/>
+<area shape="rect" id="Node000042" href="$da/d19/classstorages_1_1postgres_1_1NarrowingOverflow.html" title="A binary buffer contains a numeric value that does not fit into a given C++ value type." alt="" coords="951,1805,1091,1848"/>
+<area shape="poly" id="edge41_Node000033_Node000042" title=" " alt="" coords="827,1753,910,1791,953,1807,948,1808,908,1796,827,1758"/>
+<area shape="rect" id="Node000043" href="$dd/d9a/classstorages_1_1postgres_1_1NoBinaryParser.html" title="A field in a result set doesn&#39;t have a binary parser." alt="" coords="956,1872,1086,1915"/>
+<area shape="poly" id="edge42_Node000033_Node000043" title=" " alt="" coords="799,1757,849,1810,878,1835,910,1858,959,1879,953,1880,908,1862,875,1840,845,1813,799,1763"/>
+<area shape="rect" id="Node000044" href="$d1/d0b/classstorages_1_1postgres_1_1NonSingleColumnResultSet.html" title="A row or result set requested to be treated as a single column, but contains more than one column." alt="" coords="925,1939,1117,1981"/>
+<area shape="poly" id="edge43_Node000033_Node000044" title=" " alt="" coords="789,1760,810,1800,837,1844,870,1887,911,1925,931,1938,926,1938,907,1929,866,1891,832,1847,805,1802,788,1765"/>
+<area shape="rect" id="Node000045" href="$da/d2a/classstorages_1_1postgres_1_1NonSingleRowResultSet.html" title="A result set containing a single row was expected." alt="" coords="934,2005,1108,2048"/>
+<area shape="poly" id="edge44_Node000033_Node000045" title=" " alt="" coords="783,1761,801,1814,826,1876,863,1938,885,1966,911,1991,937,2009,931,2009,907,1995,881,1970,858,1941,821,1878,795,1816,781,1766"/>
+<area shape="rect" id="Node000046" href="$db/dea/classstorages_1_1postgres_1_1RowIndexOutOfBounds.html" title="Result set has less rows than the requested row index." alt="" coords="938,2072,1105,2115"/>
+<area shape="poly" id="edge45_Node000033_Node000046" title=" " alt="" coords="779,1761,793,1827,816,1906,834,1948,855,1988,880,2025,911,2058,940,2078,935,2078,907,2062,876,2029,850,1991,829,1950,811,1908,788,1828,777,1766"/>
+<area shape="rect" id="Node000047" href="$d7/df0/classstorages_1_1postgres_1_1TypeCannotBeNull.html" title="A value of a non&#45;nullable type requested to be set null. Can occur if io::traits::IsNullable for the ..." alt="" coords="952,2139,1090,2181"/>
+<area shape="poly" id="edge46_Node000033_Node000047" title=" " alt="" coords="776,1761,786,1839,807,1936,825,1987,847,2037,876,2084,911,2125,930,2139,954,2150,949,2151,928,2143,907,2129,871,2087,842,2040,820,1989,802,1937,781,1840,774,1766"/>
+<area shape="rect" id="Node000048" href="$dc/dd7/classstorages_1_1postgres_1_1UnknownBufferCategory.html" title="While checking result set types, failed to determine the buffer category for a type oid...." alt="" coords="935,2205,1107,2248"/>
+<area shape="poly" id="edge47_Node000033_Node000048" title=" " alt="" coords="774,1761,780,1850,787,1905,799,1965,816,2026,840,2086,871,2142,911,2191,938,2211,932,2211,907,2195,866,2145,835,2088,811,2028,794,1966,782,1906,775,1851,772,1766"/>
+<area shape="rect" id="Node000050" href="$dd/d03/classstorages_1_1postgres_1_1AlreadyInTransaction.html" title=" " alt="" coords="945,2272,1097,2315"/>
+<area shape="poly" id="edge49_Node000049_Node000050" title=" " alt="" coords="851,2291,947,2293,942,2294,852,2296"/>
+<area shape="rect" id="Node000051" href="$d8/dcd/classstorages_1_1postgres_1_1NotInTransaction.html" title=" " alt="" coords="956,2339,1086,2381"/>
+<area shape="poly" id="edge50_Node000049_Node000051" title=" " alt="" coords="851,2312,959,2343,953,2343,851,2317"/>
+<area shape="rect" id="Node000052" href="$d0/dd3/classstorages_1_1postgres_1_1TransactionForceRollback.html" title=" " alt="" coords="930,2405,1112,2448"/>
+<area shape="poly" id="edge51_Node000049_Node000052" title=" " alt="" coords="851,2317,863,2325,879,2342,887,2359,895,2376,911,2391,933,2406,928,2405,907,2395,891,2379,882,2362,874,2345,859,2329,850,2322"/>
+<area shape="rect" id="Node000055" href="$d4/dcf/classstorages_1_1postgres_1_1CompositeMemberTypeMismatch.html" title="PostgreSQL composite type has different member type that the C++ mapping suggests." alt="" coords="909,2472,1133,2515"/>
+<area shape="poly" id="edge54_Node000054_Node000055" title=" " alt="" coords="851,2491,911,2493,906,2493,852,2496"/>
+<area shape="rect" id="Node000056" href="$de/dee/classstorages_1_1postgres_1_1CompositeSizeMismatch.html" title="PostgreSQL composite type has different count of members from the C++ counterpart." alt="" coords="934,2539,1109,2581"/>
+<area shape="poly" id="edge55_Node000054_Node000056" title=" " alt="" coords="852,2512,941,2538,936,2538,851,2517"/>
+</map>

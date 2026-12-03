@@ -1,0 +1,104 @@
+<map id="userver/dump/fwd.hpp" name="userver/dump/fwd.hpp">
+<area shape="rect" id="Node000001" title="Forward declarations of dump::Reader, dump::Writer and dump::To." alt="" coords="934,5,1084,32"/>
+<area shape="rect" id="Node000002" href="$d1/d20/cache__update__trait_8hpp.html" title="Base class for periodically updated caches." alt="" coords="725,80,867,123"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="959,39,852,82,850,77,964,36"/>
+<area shape="rect" id="Node000007" href="$d9/d0d/core_2include_2userver_2dump_2meta_8hpp.html" title="Provides dump::kIsDumpable and includes userver/dump/fwd.hpp." alt="" coords="930,88,1088,115"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="1010,45,1012,89,1007,87,1008,50"/>
+<area shape="rect" id="Node000011" href="$d3/d3c/core_2include_2userver_2dump_2operations_8hpp.html" title="Binary dump Reader and Writer interfaces." alt="" coords="1535,187,1724,213"/>
+<area shape="poly" id="edge41_Node000001_Node000011" title=" " alt="" coords="1042,38,1102,78,1126,101,1136,111,1152,120,1200,140,1250,155,1352,178,1450,190,1537,198,1531,199,1449,196,1351,183,1248,161,1198,145,1149,125,1133,115,1122,105,1098,82,1042,43"/>
+<area shape="rect" id="Node000026" href="$d8/d90/protobuf_8hpp.html" title="Dumping support for protobuf messages." alt="" coords="1162,88,1339,115"/>
+<area shape="poly" id="edge42_Node000001_Node000026" title=" " alt="" coords="1061,35,1215,87,1210,88,1061,40"/>
+<area shape="rect" id="Node000027" href="$d6/db8/chrono_8hpp.html" title="Timestamp (std::chrono::*) I/O support." alt="" coords="300,80,473,123"/>
+<area shape="poly" id="edge43_Node000001_Node000027" title=" " alt="" coords="916,34,474,91,472,86,920,30"/>
+<area shape="rect" id="Node000003" href="$df/d56/caching__component__base_8hpp.html" title="Base class for caching components." alt="" coords="701,277,853,320"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="794,136,782,278,777,276,791,140"/>
+<area shape="rect" id="Node000004" href="$dd/d6c/base__mongo__cache_8hpp.html" title="Base class for all caches polling mongo collection" alt="" coords="538,368,673,411"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="721,329,647,370,644,365,725,326"/>
+<area shape="rect" id="Node000005" href="$dc/df7/base__postgres__cache_8hpp.html" title="Caching component for PostgreSQL. See Caching Component for PostgreSQL." alt="" coords="377,853,522,896"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="683,303,644,312,602,324,561,343,527,370,509,395,502,418,503,479,503,687,498,735,487,781,461,855,456,851,482,780,493,734,497,687,497,479,497,418,504,392,523,366,559,338,600,319,643,306,688,301"/>
+<area shape="rect" id="Node000006" href="$db/df3/core_2include_2userver_2dynamic__config_2updater_2component_8hpp.html" title="Component that does a periodic update of runtime configs." alt="" coords="697,368,858,411"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="778,333,780,369,775,367,776,338"/>
+<area shape="poly" id="edge7_Node000007_Node000003" title=" " alt="" coords="949,122,905,144,862,173,837,198,817,226,788,278,784,275,812,223,833,194,858,169,903,139,953,119"/>
+<area shape="rect" id="Node000008" href="$d9/daf/lru__cache__component__base_8hpp.html" title="Base class for LRU and Expirable LRU cache components." alt="" coords="1213,557,1376,600"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="958,123,931,144,907,172,890,207,878,243,871,280,872,319,882,360,902,404,934,450,979,499,995,511,1017,521,1077,539,1146,554,1215,567,1210,568,1145,559,1076,545,1015,526,992,515,975,503,930,453,897,406,877,362,867,320,866,280,873,242,885,205,903,169,928,140,962,120"/>
+<area shape="rect" id="Node000009" href="$df/d8a/core_2include_2userver_2dump_2common__containers_8hpp.html" title="Dump support for C++ Standard Library and Boost containers, std::optional, utils::StrongTypedef,..." alt="" coords="989,459,1144,501"/>
+<area shape="poly" id="edge9_Node000007_Node000009" title=" " alt="" coords="1085,118,1126,138,1143,152,1157,169,1164,185,1164,199,1157,230,1130,300,1101,369,1074,460,1070,456,1096,367,1125,298,1152,229,1159,198,1159,186,1152,172,1139,156,1123,142,1086,123"/>
+<area shape="rect" id="Node000010" href="$d4/d5a/meta__containers_8hpp.html" title="Dump serialization customization points for STL containers." alt="" coords="917,187,1142,213"/>
+<area shape="poly" id="edge10_Node000007_Node000010" title=" " alt="" coords="1016,127,1029,187,1024,186,1014,132"/>
+<area shape="poly" id="edge12_Node000007_Node000011" title=" " alt="" coords="1082,116,1107,120,1337,157,1537,186,1531,187,1336,162,1106,125,1083,121"/>
+<area shape="poly" id="edge11_Node000010_Node000009" title=" " alt="" coords="1034,227,1066,459,1061,457,1031,231"/>
+<area shape="poly" id="edge13_Node000011_Node000003" title=" " alt="" coords="1517,215,854,291,853,286,1521,212"/>
+<area shape="poly" id="edge14_Node000011_Node000008" title=" " alt="" coords="1517,208,1434,219,1345,232,1270,252,1241,265,1222,279,1201,311,1194,347,1197,386,1208,426,1225,465,1244,501,1281,558,1276,556,1239,503,1220,467,1203,428,1192,387,1188,347,1196,309,1218,276,1239,260,1268,247,1344,227,1433,214,1522,207"/>
+<area shape="poly" id="edge25_Node000011_Node000009" title=" " alt="" coords="1517,208,1421,219,1317,233,1225,253,1190,265,1164,279,1078,460,1074,457,1161,276,1188,260,1224,248,1316,228,1420,214,1522,207"/>
+<area shape="rect" id="Node000012" href="$db/d6e/nway__lru__cache_8hpp.html" title="N&#45;way LRU cache with per&#45;way mutexes and optional dump support." alt="" coords="1544,368,1682,411"/>
+<area shape="poly" id="edge15_Node000011_Node000012" title=" " alt="" coords="1629,227,1617,369,1613,366,1625,231"/>
+<area shape="rect" id="Node000016" href="$d8/deb/aggregates_8hpp.html" title="Dumping support for aggregates." alt="" coords="2202,285,2395,312"/>
+<area shape="poly" id="edge20_Node000011_Node000016" title=" " alt="" coords="1739,212,1949,239,2191,275,2236,285,2231,285,2190,280,1949,245,1740,217"/>
+<area shape="rect" id="Node000017" href="$d8/d6b/core_2include_2userver_2dump_2common_8hpp.html" title="Serialization and deserialization of integral, floating point, string, std::chrono,..." alt="" coords="1706,376,1886,403"/>
+<area shape="poly" id="edge21_Node000011_Node000017" title=" " alt="" coords="1643,225,1671,271,1707,318,1742,349,1778,376,1772,375,1739,354,1703,322,1667,274,1641,230"/>
+<area shape="rect" id="Node000018" href="$df/db4/json__helpers_8hpp.html" title="Convenience functions to load and dump as JSON in classes derived from components::CachingComponentBa..." alt="" coords="1821,467,2024,493"/>
+<area shape="poly" id="edge33_Node000011_Node000018" title=" " alt="" coords="1739,206,1781,215,1824,228,1864,248,1899,275,1916,297,1927,323,1934,350,1937,378,1935,429,1928,468,1924,464,1929,428,1931,378,1929,351,1922,324,1912,300,1895,279,1861,253,1822,233,1780,220,1739,211"/>
+<area shape="rect" id="Node000019" href="$d5/dd9/dumper_8hpp.html" title="Manages dumps of a cache&#45;like component." alt="" coords="1421,285,1592,312"/>
+<area shape="poly" id="edge26_Node000011_Node000019" title=" " alt="" coords="1603,222,1524,287,1521,283,1599,225"/>
+<area shape="rect" id="Node000020" href="$dc/d2d/factory_8hpp.html" title="Abstract dump Reader/Writer factory." alt="" coords="2011,285,2178,312"/>
+<area shape="poly" id="edge30_Node000011_Node000020" title=" " alt="" coords="1705,214,2036,284,2031,285,1705,220"/>
+<area shape="rect" id="Node000021" href="$d9/de9/operations__encrypted_8hpp.html" title="Encrypted dump Reader and Writer implementations." alt="" coords="2276,368,2441,411"/>
+<area shape="poly" id="edge34_Node000011_Node000021" title=" " alt="" coords="1739,201,1924,209,2134,222,2231,232,2314,244,2376,258,2397,266,2410,275,2417,287,2419,299,2414,324,2399,349,2381,370,2379,365,2395,345,2409,322,2414,299,2412,289,2406,279,2394,271,2374,263,2313,249,2230,237,2133,227,1924,214,1740,207"/>
+<area shape="rect" id="Node000022" href="$d3/d85/operations__file_8hpp.html" title="File&#45;based dump Reader and Writer implementations." alt="" coords="2012,368,2177,411"/>
+<area shape="poly" id="edge35_Node000011_Node000022" title=" " alt="" coords="1737,214,1839,237,1892,254,1942,275,1973,295,2000,318,2068,368,2062,367,1997,322,1969,299,1940,280,1890,259,1837,242,1737,219"/>
+<area shape="rect" id="Node000023" href="$d8/d92/operations__mock_8hpp_source.html" title=" " alt="" coords="1232,277,1397,320"/>
+<area shape="poly" id="edge36_Node000011_Node000023" title=" " alt="" coords="1571,219,1383,279,1381,274,1576,217"/>
+<area shape="rect" id="Node000025" href="$dd/d0b/unsafe_8hpp.html" title="Low&#45;level unsafe dump read/write helpers." alt="" coords="1717,285,1885,312"/>
+<area shape="poly" id="edge38_Node000011_Node000025" title=" " alt="" coords="1665,219,1781,285,1776,285,1665,224"/>
+<area shape="rect" id="Node000013" href="$d8/de1/expirable__lru__cache_8hpp.html" title="Class for expirable LRU cache." alt="" coords="1514,459,1673,501"/>
+<area shape="poly" id="edge16_Node000012_Node000013" title=" " alt="" coords="1607,424,1600,460,1596,457,1603,428"/>
+<area shape="poly" id="edge17_Node000013_Node000008" title=" " alt="" coords="1513,507,1359,559,1358,554,1518,506"/>
+<area shape="rect" id="Node000014" href="$db/df0/standalone__checker_8hpp.html" title="Class for digest authentication checker. Implements a stand&#45;alone digest&#45;authentication logic." alt="" coords="1515,549,1672,608"/>
+<area shape="poly" id="edge18_Node000013_Node000014" title=" " alt="" coords="1595,515,1595,551,1591,547,1592,519"/>
+<area shape="rect" id="Node000015" href="$dd/d80/digest_2auth__checker__factory_8hpp.html" title="Reusable factories for server&#45;side HTTP Digest authentication." alt="" coords="1508,656,1679,715"/>
+<area shape="poly" id="edge19_Node000014_Node000015" title=" " alt="" coords="1595,622,1595,657,1591,654,1591,626"/>
+<area shape="poly" id="edge23_Node000017_Node000009" title=" " alt="" coords="1719,407,1695,413,1390,452,1145,475,1144,470,1390,446,1694,408,1724,405"/>
+<area shape="poly" id="edge22_Node000017_Node000013" title=" " alt="" coords="1756,408,1642,461,1640,456,1751,410"/>
+<area shape="poly" id="edge24_Node000017_Node000018" title=" " alt="" coords="1827,409,1907,466,1902,466,1826,415"/>
+<area shape="poly" id="edge28_Node000019_Node000008" title=" " alt="" coords="1492,323,1433,412,1314,559,1311,555,1428,409,1488,327"/>
+<area shape="poly" id="edge29_Node000019_Node000012" title=" " alt="" coords="1534,320,1591,368,1586,367,1533,325"/>
+<area shape="poly" id="edge27_Node000019_Node000013" title=" " alt="" coords="1510,326,1519,367,1534,409,1551,435,1572,459,1567,458,1547,438,1529,412,1514,369,1508,330"/>
+<area shape="poly" id="edge31_Node000020_Node000021" title=" " alt="" coords="2147,315,2299,367,2294,367,2147,320"/>
+<area shape="poly" id="edge32_Node000020_Node000022" title=" " alt="" coords="2096,326,2097,369,2092,366,2093,330"/>
+<area shape="rect" id="Node000024" href="$d5/d46/utest_2include_2userver_2dump_2test__helpers_8hpp_source.html" title=" " alt="" coords="1218,376,1419,403"/>
+<area shape="poly" id="edge37_Node000023_Node000024" title=" " alt="" coords="1318,333,1320,377,1316,374,1315,338"/>
+<area shape="poly" id="edge39_Node000025_Node000017" title=" " alt="" coords="1801,326,1799,377,1794,374,1798,330"/>
+<area shape="poly" id="edge40_Node000025_Node000018" title=" " alt="" coords="1842,317,1873,338,1899,366,1912,392,1920,420,1925,468,1920,465,1915,421,1907,394,1895,370,1870,342,1841,322"/>
+<area shape="poly" id="edge44_Node000027_Node000005" title=" " alt="" coords="408,134,426,170,447,232,452,297,452,687,452,854,447,852,447,687,447,297,441,233,421,172,408,139"/>
+<area shape="rect" id="Node000028" href="$de/da6/time__point__tz_8hpp_source.html" title=" " alt="" coords="236,171,412,229"/>
+<area shape="poly" id="edge45_Node000027_Node000028" title=" " alt="" coords="364,138,345,172,340,169,366,133"/>
+<area shape="rect" id="Node000029" href="$dc/da2/postgresql_2include_2userver_2storages_2postgres_2io_2supported__types_8hpp.html" title="Includes parsers and formatters for all supported data types; prefer using the type specific include ..." alt="" coords="39,179,211,221"/>
+<area shape="poly" id="edge46_Node000027_Node000029" title=" " alt="" coords="315,131,183,180,179,176,318,126"/>
+<area shape="rect" id="Node000030" href="$dd/dc7/postgresql_2include_2userver_2storages_2postgres_2field_8hpp.html" title="Result field accessors." alt="" coords="39,277,211,320"/>
+<area shape="poly" id="edge47_Node000029_Node000030" title=" " alt="" coords="125,234,128,277,123,277,125,239"/>
+<area shape="rect" id="Node000031" href="$d0/dce/postgresql_2include_2userver_2storages_2postgres_2row_8hpp.html" title="Result row accessors." alt="" coords="39,368,211,411"/>
+<area shape="poly" id="edge63_Node000029_Node000031" title=" " alt="" coords="179,228,207,249,226,276,233,299,226,321,203,349,175,369,171,366,200,345,221,319,228,299,221,279,203,253,181,233"/>
+<area shape="rect" id="Node000032" href="$dd/daf/postgresql_2include_2userver_2storages_2postgres_2result__set_8hpp.html" title="Result accessors." alt="" coords="39,459,211,501"/>
+<area shape="poly" id="edge62_Node000029_Node000032" title=" " alt="" coords="69,232,48,253,29,279,14,314,9,344,14,374,29,409,51,436,80,457,75,459,47,440,24,412,9,376,4,344,9,312,24,276,44,249,72,228"/>
+<area shape="poly" id="edge48_Node000030_Node000031" title=" " alt="" coords="125,333,128,368,123,367,125,338"/>
+<area shape="poly" id="edge49_Node000031_Node000032" title=" " alt="" coords="125,424,128,459,123,458,125,429"/>
+<area shape="rect" id="Node000033" href="$d2/de3/portal_8hpp_source.html" title=" " alt="" coords="39,557,211,600"/>
+<area shape="poly" id="edge50_Node000032_Node000033" title=" " alt="" coords="126,514,128,557,123,557,125,519"/>
+<area shape="rect" id="Node000034" href="$da/deb/postgresql_2include_2userver_2storages_2postgres_2transaction_8hpp.html" title="PostgreSQL transaction." alt="" coords="39,664,211,707"/>
+<area shape="poly" id="edge61_Node000032_Node000034" title=" " alt="" coords="185,507,209,525,226,548,235,579,226,609,215,627,201,642,169,665,165,662,197,638,211,623,221,607,230,579,221,551,205,529,186,512"/>
+<area shape="rect" id="Node000038" href="$df/d02/postgres_8hpp.html" title=" " alt="" coords="38,853,210,896"/>
+<area shape="poly" id="edge58_Node000032_Node000038" title=" " alt="" coords="63,512,45,529,29,551,12,593,9,630,16,668,29,714,45,754,66,792,109,852,104,854,61,795,40,757,24,716,11,669,4,630,7,592,24,548,41,525,66,507"/>
+<area shape="rect" id="Node000039" href="$d8/d63/query__queue_8hpp.html" title="An utility to execute multiple queries in a single network round&#45;trip." alt="" coords="235,664,407,707"/>
+<area shape="poly" id="edge59_Node000032_Node000039" title=" " alt="" coords="189,506,221,525,248,547,272,576,291,607,317,664,311,663,286,610,268,579,245,551,218,529,190,511"/>
+<area shape="poly" id="edge51_Node000033_Node000034" title=" " alt="" coords="126,613,128,664,123,663,125,618"/>
+<area shape="rect" id="Node000035" href="$de/dd3/postgresql_2include_2userver_2storages_2postgres_2cluster_8hpp.html" title="Interface for executing queries on a cluster of PostgreSQL servers." alt="" coords="207,763,379,805"/>
+<area shape="poly" id="edge52_Node000034_Node000035" title=" " alt="" coords="174,712,260,761,255,763,175,718"/>
+<area shape="poly" id="edge57_Node000034_Node000038" title=" " alt="" coords="127,720,127,853,121,853,123,724"/>
+<area shape="poly" id="edge53_Node000035_Node000005" title=" " alt="" coords="343,811,415,853,410,853,342,816"/>
+<area shape="rect" id="Node000036" href="$d9/d66/easy_8hpp.html" title="Headers of an library for easy prototyping." alt="" coords="234,861,353,888"/>
+<area shape="poly" id="edge54_Node000035_Node000036" title=" " alt="" coords="295,819,296,862,291,860,292,823"/>
+<area shape="poly" id="edge56_Node000035_Node000038" title=" " alt="" coords="238,815,165,855,162,851,242,811"/>
+<area shape="rect" id="Node000037" href="$dc/d2e/easy_8cpp_source.html" title=" " alt="" coords="229,944,358,1003"/>
+<area shape="poly" id="edge55_Node000036_Node000037" title=" " alt="" coords="295,902,295,945,291,942,291,906"/>
+<area shape="poly" id="edge60_Node000039_Node000035" title=" " alt="" coords="313,719,301,764,297,761,309,724"/>
+</map>

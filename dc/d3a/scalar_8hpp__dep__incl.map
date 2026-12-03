@@ -1,0 +1,128 @@
+<map id="/data/code/userver/libraries/proto&#45;structs/include/userver/proto&#45;structs/io/std/scalar.hpp" name="/data/code/userver/libraries/proto&#45;structs/include/userver/proto&#45;structs/io/std/scalar.hpp">
+<area shape="rect" id="Node000001" title="Provides scalar type proto struct field support." alt="" coords="3950,5,4114,80"/>
+<area shape="rect" id="Node000002" href="$d2/d81/libraries_2proto-structs_2include_2userver_2proto-structs_2io_2context_8hpp.html" title="Conversion context classes which provide methods for performing conversion." alt="" coords="2996,128,3147,203"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="3931,57,3148,157,3147,152,3937,56"/>
+<area shape="rect" id="Node000015" href="$dd/dfd/libraries_2proto-structs_2include_2userver_2proto-structs_2io_2supported__types_8hpp.html" title="Bundle for all proto&#45;structs/io headers which provide well&#45;known types support to proto structs." alt="" coords="3943,675,4147,749"/>
+<area shape="poly" id="edge72_Node000001_Node000015" title=" " alt="" coords="4130,46,4368,66,4511,84,4654,108,4785,140,4843,160,4894,181,4936,205,4968,232,4988,262,4996,294,4996,436,4989,469,4969,498,4938,526,4897,551,4847,573,4791,594,4663,629,4524,657,4384,679,4148,705,4148,700,4383,674,4523,652,4662,624,4789,589,4845,568,4894,546,4934,521,4965,495,4984,466,4990,436,4990,295,4984,264,4964,236,4933,210,4891,186,4841,165,4784,145,4653,113,4510,89,4368,71,4130,51"/>
+<area shape="rect" id="Node000003" href="$d2/d34/libraries_2proto-structs_2include_2userver_2proto-structs_2convert_8hpp.html" title="Functions for protobuf message to/from struct conversion." alt="" coords="2602,259,2749,333"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="2978,187,2875,216,2762,253,2744,261,2743,256,2760,248,2874,211,2983,185"/>
+<area shape="rect" id="Node000031" href="$d2/dbc/std_2chrono_2duration__conv_8hpp.html" title="Provides read/write context class with the ability to handle std::chrono::duration conversion." alt="" coords="848,389,1042,480"/>
+<area shape="poly" id="edge40_Node000002_Node000031" title=" " alt="" coords="2978,170,2678,182,2268,199,1859,223,1689,237,1560,253,1417,283,1277,321,1149,362,1044,398,1042,394,1147,357,1275,316,1416,278,1559,248,1688,232,1858,217,2268,193,2678,176,2983,169"/>
+<area shape="rect" id="Node000032" href="$df/da4/hh__mm__ss__conv_8hpp.html" title="Provides read/write context class with the ability to handle std::chrono::hh_mm_ss conversion." alt="" coords="868,667,1030,757"/>
+<area shape="poly" id="edge43_Node000002_Node000032" title=" " alt="" coords="2978,167,2614,173,2098,185,1830,196,1579,210,1364,229,1201,253,1141,263,1086,270,992,282,951,294,912,315,875,346,838,391,822,425,817,461,821,498,832,535,849,572,869,606,912,667,907,666,865,609,844,574,827,537,816,499,811,460,817,423,833,388,871,342,909,310,949,289,991,277,1086,264,1140,258,1201,248,1363,224,1579,205,1830,190,2098,180,2614,168,2983,166"/>
+<area shape="rect" id="Node000033" href="$d4/dcb/scalar__conv_8hpp.html" title="Provides read/write context class with the ability to handle all scalar conversions." alt="" coords="1571,259,1770,333"/>
+<area shape="poly" id="edge45_Node000002_Node000033" title=" " alt="" coords="2978,176,1770,288,1770,283,2983,174"/>
+<area shape="rect" id="Node000041" href="$dd/d0f/vector__conv_8hpp.html" title="Provides read/write context class with the ability to handle std::vector conversion." alt="" coords="5,675,205,749"/>
+<area shape="poly" id="edge54_Node000002_Node000041" title=" " alt="" coords="2978,168,2434,179,1650,196,1262,207,926,220,681,236,604,244,563,253,487,294,415,345,349,403,289,464,236,526,192,584,129,675,125,673,187,581,232,522,285,461,345,399,411,341,484,289,561,248,603,239,680,231,926,215,1262,202,1650,190,2434,174,2983,167"/>
+<area shape="rect" id="Node000042" href="$d3/dbf/decimal__conv_8hpp.html" title="Provides read/write context class with the ability to handle userver::decimal64::Decimal conversion." alt="" coords="229,667,418,757"/>
+<area shape="poly" id="edge56_Node000002_Node000042" title=" " alt="" coords="2978,168,2458,178,1715,194,1348,205,1031,219,800,235,728,244,690,253,626,293,567,342,514,399,467,458,427,518,393,574,345,667,341,665,388,572,422,515,463,455,510,395,563,339,622,289,688,248,727,239,800,230,1031,214,1348,200,1715,189,2458,173,2983,167"/>
+<area shape="rect" id="Node000043" href="$d1/d86/utils_2datetime_2time__of__day__conv_8hpp.html" title="Provides read/write context class with the ability to handle userver::utils::datetime::TimeOfDay conv..." alt="" coords="442,667,650,757"/>
+<area shape="poly" id="edge58_Node000002_Node000043" title=" " alt="" coords="2977,168,2477,177,1765,191,1415,202,1114,216,895,233,826,243,792,253,739,294,694,344,657,400,626,460,601,519,581,575,557,668,552,665,576,574,596,517,621,457,652,398,690,341,736,290,789,248,825,237,894,228,1114,211,1415,197,1765,186,2476,171,2983,167"/>
+<area shape="rect" id="Node000044" href="$d6/d79/strong__typedef__conv_8hpp.html" title="Provides read/write context class with the ability to handle userver::utils::StrongTypedef conversion..." alt="" coords="675,667,844,757"/>
+<area shape="poly" id="edge60_Node000002_Node000044" title=" " alt="" coords="2978,168,2493,176,1807,191,1470,202,1181,216,970,233,905,242,872,253,848,271,828,293,796,342,774,398,760,457,753,517,751,573,756,667,751,665,746,573,748,516,755,456,769,396,791,339,824,289,845,267,869,248,904,237,970,227,1180,210,1470,196,1807,185,2493,171,2983,167"/>
+<area shape="rect" id="Node000045" href="$d2/d85/context__base_8cpp_source.html" title=" " alt="" coords="2773,259,2954,333"/>
+<area shape="poly" id="edge62_Node000002_Node000045" title=" " alt="" coords="3002,210,2924,260,2922,256,2997,212"/>
+<area shape="rect" id="Node000046" href="$d8/dd7/time__point__conv_8cpp_source.html" title=" " alt="" coords="2978,259,3165,333"/>
+<area shape="poly" id="edge63_Node000002_Node000046" title=" " alt="" coords="3073,216,3074,260,3070,257,3070,220"/>
+<area shape="rect" id="Node000047" href="$dc/d3d/year__month__day__conv_8cpp_source.html" title=" " alt="" coords="3188,259,3411,333"/>
+<area shape="poly" id="edge64_Node000002_Node000047" title=" " alt="" coords="3150,208,3237,258,3232,258,3149,213"/>
+<area shape="rect" id="Node000048" href="$de/d09/array__conv_8cpp_source.html" title=" " alt="" coords="3435,259,3623,333"/>
+<area shape="poly" id="edge65_Node000002_Node000048" title=" " alt="" coords="3163,182,3287,210,3423,248,3447,258,3441,258,3422,253,3286,215,3163,187"/>
+<area shape="rect" id="Node000049" href="$d9/d18/object__conv_8cpp_source.html" title=" " alt="" coords="3648,259,3842,333"/>
+<area shape="poly" id="edge66_Node000002_Node000049" title=" " alt="" coords="3162,171,3380,197,3509,219,3636,248,3662,258,3657,258,3635,253,3508,224,3380,202,3163,176"/>
+<area shape="rect" id="Node000050" href="$d7/d8b/value__conv_8cpp_source.html" title=" " alt="" coords="3866,259,4056,333"/>
+<area shape="poly" id="edge67_Node000002_Node000050" title=" " alt="" coords="3163,165,3299,171,3473,185,3664,209,3761,227,3855,248,3882,258,3876,258,3854,253,3760,232,3663,215,3472,190,3299,177,3163,171"/>
+<area shape="rect" id="Node000051" href="$db/da6/date__conv_8cpp_source.html" title=" " alt="" coords="4080,259,4268,333"/>
+<area shape="poly" id="edge68_Node000002_Node000051" title=" " alt="" coords="3162,168,3370,179,3631,196,3884,220,3989,233,4068,248,4096,258,4090,258,4067,253,3988,238,3884,225,3631,202,3370,184,3163,173"/>
+<area shape="rect" id="Node000052" href="$d2/dd4/duration__conv_8cpp_source.html" title=" " alt="" coords="4292,259,4502,333"/>
+<area shape="poly" id="edge69_Node000002_Node000052" title=" " alt="" coords="3162,167,3410,176,3733,193,4051,217,4182,231,4282,248,4311,258,4306,258,4280,253,4181,237,4050,222,3733,198,3410,182,3163,172"/>
+<area shape="rect" id="Node000053" href="$d3/d6e/time__of__day__conv_8cpp_source.html" title=" " alt="" coords="4526,251,4708,341"/>
+<area shape="poly" id="edge70_Node000002_Node000053" title=" " alt="" coords="3163,165,3453,172,3844,186,4045,196,4232,210,4392,227,4514,248,4528,254,4523,254,4512,253,4392,233,4231,216,4044,202,3844,191,3453,177,3163,171"/>
+<area shape="rect" id="Node000054" href="$d6/d7a/timestamp__conv_8cpp_source.html" title=" " alt="" coords="4732,259,4956,333"/>
+<area shape="poly" id="edge71_Node000002_Node000054" title=" " alt="" coords="3162,165,3490,172,3941,186,4174,197,4391,210,4579,227,4720,248,4752,258,4747,258,4719,253,4578,233,4391,216,4173,202,3940,191,3490,177,3163,170"/>
+<area shape="rect" id="Node000004" href="$d1/d3e/libraries_2grpc-proto-structs_2include_2userver_2grpc-proto-structs_2client_2response__future_8hpp.html" title="Structs future wrapper over Vanilla ResponseFufure." alt="" coords="2476,389,2638,480"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="2636,344,2597,391,2594,387,2632,346"/>
+<area shape="rect" id="Node000005" href="$d3/dd0/libraries_2grpc-proto-structs_2include_2userver_2grpc-proto-structs_2client_2stream_8hpp.html" title="Structs Reader/Writer stream wrappers over Vanilla streams." alt="" coords="2710,528,2873,619"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="2676,347,2683,413,2691,447,2703,479,2719,504,2739,528,2734,527,2715,507,2699,481,2686,448,2678,414,2673,351"/>
+<area shape="rect" id="Node000006" href="$d8/dd0/libraries_2grpc-proto-structs_2include_2userver_2grpc-proto-structs_2client_2stream__read__future_8hpp.html" title="proto&#45;struct stream response future." alt="" coords="2713,389,2876,480"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="2718,342,2758,390,2753,388,2716,347"/>
+<area shape="rect" id="Node000007" href="$d9/d1f/libraries_2grpc-proto-structs_2include_2userver_2grpc-proto-structs_2server_2stream_8hpp.html" title="proto&#45;struct based server streaming interfaces" alt="" coords="2900,389,3067,480"/>
+<area shape="poly" id="edge7_Node000003_Node000007" title=" " alt="" coords="2759,338,2762,339,2825,363,2889,387,2902,395,2897,394,2887,392,2823,368,2760,344,2758,343"/>
+<area shape="rect" id="Node000009" href="$dc/df4/initialization__test_8cpp_source.html" title=" " alt="" coords="3092,389,3246,480"/>
+<area shape="poly" id="edge9_Node000003_Node000009" title=" " alt="" coords="2756,337,2762,339,2809,352,2849,359,2920,363,2992,367,3033,374,3080,387,3094,394,3089,393,3079,392,3032,379,2991,373,2920,368,2849,364,2808,357,2760,344,2755,342"/>
+<area shape="rect" id="Node000010" href="$de/d85/maps_2basic__test_8cpp_source.html" title=" " alt="" coords="3270,397,3436,472"/>
+<area shape="poly" id="edge10_Node000003_Node000010" title=" " alt="" coords="2755,337,2762,339,2835,356,2899,364,2955,366,3009,364,3063,362,3120,363,3185,370,3259,387,3283,397,3278,397,3258,392,3184,376,3120,369,3063,368,3009,370,2955,371,2898,370,2834,362,2760,344,2754,342"/>
+<area shape="rect" id="Node000011" href="$dd/d9b/not__recommended__field__names_2basic__test_8cpp_source.html" title=" " alt="" coords="3459,389,3647,480"/>
+<area shape="poly" id="edge11_Node000003_Node000011" title=" " alt="" coords="2754,336,2762,339,2863,362,2951,371,3029,371,3103,367,3177,362,3256,361,3345,368,3448,387,3461,392,3456,392,3447,392,3344,373,3256,366,3177,368,3103,372,3029,377,2951,376,2862,367,2760,344,2754,342"/>
+<area shape="rect" id="Node000012" href="$d0/d8e/simple__test_8cpp_source.html" title=" " alt="" coords="3671,397,3843,472"/>
+<area shape="poly" id="edge12_Node000003_Node000012" title=" " alt="" coords="2754,336,2762,339,2831,355,2895,367,3009,377,3112,375,3208,367,3305,358,3409,354,3524,362,3589,372,3659,387,3685,397,3680,397,3658,392,3588,377,3524,367,3408,360,3306,363,3209,372,3112,380,3009,382,2894,372,2830,361,2760,344,2754,342"/>
+<area shape="rect" id="Node000013" href="$d2/d62/any_8hpp.html" title="Wrapper for google.protobuf.Any which provides interface to access stored message as compatible struc..." alt="" coords="2305,397,2452,472"/>
+<area shape="poly" id="edge13_Node000003_Node000013" title=" " alt="" coords="2590,333,2465,392,2449,399,2448,394,2463,387,2585,335"/>
+<area shape="rect" id="Node000017" href="$d2/d53/binary__to__struct__test_8cpp_source.html" title=" " alt="" coords="2760,944,2911,1019"/>
+<area shape="poly" id="edge36_Node000003_Node000017" title=" " alt="" coords="2584,308,2504,322,2417,340,2342,363,2314,376,2295,391,2278,413,2268,433,2263,453,2262,473,2267,517,2270,572,2270,713,2269,769,2270,814,2274,835,2282,854,2295,874,2315,894,2346,914,2392,930,2449,944,2512,954,2645,968,2762,978,2757,978,2644,974,2512,960,2448,949,2391,935,2344,919,2311,898,2291,877,2278,857,2269,836,2265,815,2263,769,2265,713,2265,572,2261,518,2257,473,2258,452,2263,431,2274,410,2291,387,2311,372,2340,358,2416,334,2503,317,2589,307"/>
+<area shape="rect" id="Node000019" href="$d9/d34/message__to__struct__test_8cpp_source.html" title=" " alt="" coords="3972,944,4142,1019"/>
+<area shape="poly" id="edge37_Node000003_Node000019" title=" " alt="" coords="2754,336,2762,339,2851,348,3004,352,3412,351,3625,351,3817,356,3967,367,4020,375,4054,387,4112,422,4135,440,4154,459,4169,481,4179,507,4186,537,4188,572,4188,713,4185,747,4178,781,4153,845,4121,901,4089,946,4086,941,4117,898,4148,842,4173,779,4180,747,4182,713,4182,572,4180,538,4174,509,4164,484,4150,462,4132,443,4109,426,4052,392,4018,381,3966,372,3817,361,3625,357,3412,356,3004,357,2851,354,2760,344,2753,342"/>
+<area shape="rect" id="Node000020" href="$d4/d3b/struct__to__binary__test_8cpp_source.html" title=" " alt="" coords="4165,944,4317,1019"/>
+<area shape="poly" id="edge38_Node000003_Node000020" title=" " alt="" coords="2754,336,2762,339,2799,345,2857,349,3018,352,3450,348,3677,348,3880,352,4038,364,4093,374,4129,387,4181,423,4200,442,4215,462,4226,484,4234,510,4240,572,4240,713,4242,945,4238,942,4234,713,4234,572,4229,511,4221,486,4211,465,4196,445,4177,427,4126,392,4092,379,4037,369,3879,357,3676,353,3450,353,3018,357,2856,354,2799,350,2760,344,2753,342"/>
+<area shape="rect" id="Node000022" href="$dd/dc9/struct__to__message__test_8cpp_source.html" title=" " alt="" coords="4340,944,4510,1019"/>
+<area shape="poly" id="edge39_Node000003_Node000022" title=" " alt="" coords="2754,336,2762,339,2801,345,2861,350,3029,354,3481,353,3717,353,3930,357,4097,367,4155,376,4194,387,4262,420,4290,436,4315,455,4334,477,4349,503,4358,534,4361,572,4361,713,4366,777,4379,840,4412,945,4408,942,4374,842,4361,778,4356,713,4356,572,4353,535,4344,505,4330,480,4311,459,4287,441,4259,424,4192,392,4154,381,4096,372,3930,362,3717,358,3481,358,3029,359,2861,355,2801,350,2760,344,2753,342"/>
+<area shape="rect" id="Node000029" href="$d0/ddf/libraries_2proto-structs_2include_2userver_2proto-structs_2json_8hpp.html" title="Utilities for converting protobuf structs to/from formats::json::Value." alt="" coords="3778,813,3925,888"/>
+<area shape="poly" id="edge31_Node000003_Node000029" title=" " alt="" coords="2754,336,2761,339,2833,344,2981,347,3401,350,3623,354,3818,360,3961,371,4006,378,4028,387,4042,409,4043,431,4029,481,4010,537,3987,577,3961,616,3933,668,3868,815,3865,811,3928,665,3957,613,3983,574,4005,534,4024,479,4038,431,4037,411,4025,391,4004,383,3960,376,3817,366,3622,359,3401,356,2981,352,2833,349,2761,344,2753,342"/>
+<area shape="rect" id="Node000030" href="$db/d3b/libraries_2proto-structs_2include_2userver_2proto-structs_2log_8hpp.html" title="Logging of protobuf structs via logging::LogHelper." alt="" coords="3867,397,4015,472"/>
+<area shape="poly" id="edge34_Node000003_Node000030" title=" " alt="" coords="2754,336,2762,339,2846,359,2924,372,2996,379,3064,382,3189,376,3307,363,3425,350,3551,345,3619,347,3692,354,3770,367,3855,387,3879,397,3874,397,3854,392,3769,372,3691,360,3619,352,3551,350,3426,355,3308,369,3190,382,3064,387,2996,384,2923,377,2845,364,2760,344,2753,342"/>
+<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="2795,494,2795,529,2790,526,2791,498"/>
+<area shape="rect" id="Node000008" href="$de/dfd/grpc-proto-structs_2tests_2arena__test_8cpp_source.html" title=" " alt="" coords="2898,544,3086,603"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="2989,493,2992,545,2988,542,2985,498"/>
+<area shape="rect" id="Node000014" href="$dc/dfa/io_2userver_2proto__structs_2any_8hpp.html" title="Provides userver::proto_structs::Any proto struct field support." alt="" coords="2527,528,2686,619"/>
+<area shape="poly" id="edge14_Node000013_Node000014" title=" " alt="" coords="2453,478,2534,528,2529,527,2452,483"/>
+<area shape="rect" id="Node000026" href="$d6/d94/any__conv_8cpp_source.html" title=" " alt="" coords="2325,813,2509,888"/>
+<area shape="poly" id="edge28_Node000013_Node000026" title=" " alt="" coords="2358,484,2346,529,2334,593,2327,644,2330,695,2346,756,2361,786,2381,814,2376,812,2356,788,2341,758,2324,695,2322,644,2329,592,2341,527,2354,488"/>
+<area shape="rect" id="Node000027" href="$d0/df3/any__test_8cpp_source.html" title=" " alt="" coords="934,544,1081,603"/>
+<area shape="poly" id="edge29_Node000013_Node000027" title=" " alt="" coords="2292,468,2243,483,2077,506,1935,515,1810,513,1693,507,1576,500,1451,499,1310,507,1144,531,1083,547,1081,541,1143,525,1309,502,1451,493,1576,495,1693,501,1810,508,1935,509,2076,501,2242,477,2287,469"/>
+<area shape="rect" id="Node000028" href="$dd/df3/oneof__test_8cpp_source.html" title=" " alt="" coords="2355,544,2503,603"/>
+<area shape="poly" id="edge30_Node000013_Node000028" title=" " alt="" coords="2399,484,2421,545,2416,542,2396,489"/>
+<area shape="poly" id="edge15_Node000014_Node000015" title=" " alt="" coords="2701,616,2819,638,2967,656,3138,670,3319,682,3673,698,3945,709,3940,709,3672,704,3319,688,3138,676,2967,661,2818,643,2701,621"/>
+<area shape="rect" id="Node000024" href="$d2/ded/any__conv_8hpp.html" title="Provides read/write context class with the ability to handle userver::proto_structs::Any conversion." alt="" coords="2356,667,2515,757"/>
+<area shape="poly" id="edge24_Node000014_Node000024" title=" " alt="" coords="2541,628,2493,668,2491,664,2536,630"/>
+<area shape="rect" id="Node000016" href="$db/da8/libraries_2proto-structs_2tests_2structs_8hpp_source.html" title=" " alt="" coords="3961,821,4108,880"/>
+<area shape="poly" id="edge16_Node000015_Node000016" title=" " alt="" coords="4043,763,4038,823,4035,819,4039,766"/>
+<area shape="poly" id="edge17_Node000016_Node000017" title=" " alt="" coords="3968,886,3938,899,3875,909,3768,920,3475,943,2912,978,2912,973,3474,938,3768,915,3874,903,3936,893,3963,887"/>
+<area shape="rect" id="Node000018" href="$d7/de3/json__to__struct__test_8cpp_source.html" title=" " alt="" coords="3754,952,3949,1011"/>
+<area shape="poly" id="edge18_Node000016_Node000018" title=" " alt="" coords="3984,888,3893,954,3891,949,3979,890"/>
+<area shape="poly" id="edge19_Node000016_Node000019" title=" " alt="" coords="4044,893,4053,945,4048,942,4040,897"/>
+<area shape="poly" id="edge20_Node000016_Node000020" title=" " alt="" coords="4094,886,4184,944,4179,943,4092,891"/>
+<area shape="rect" id="Node000021" href="$df/dc2/struct__to__json__test_8cpp_source.html" title=" " alt="" coords="3536,952,3730,1011"/>
+<area shape="poly" id="edge21_Node000016_Node000021" title=" " alt="" coords="3965,886,3938,899,3884,915,3841,924,3743,947,3718,954,3717,949,3742,941,3840,919,3882,910,3936,893,3959,887"/>
+<area shape="poly" id="edge22_Node000016_Node000022" title=" " alt="" coords="4123,876,4330,941,4342,948,4337,947,4328,947,4123,881"/>
+<area shape="rect" id="Node000023" href="$dc/deb/structs_8cpp_source.html" title=" " alt="" coords="1387,952,1535,1011"/>
+<area shape="poly" id="edge23_Node000016_Node000023" title=" " alt="" coords="3970,886,3937,899,3833,906,3594,916,2866,940,1535,981,1535,975,2866,935,3593,910,3833,900,3937,893,3964,887"/>
+<area shape="rect" id="Node000025" href="$d8/dc5/supported__types__conv_8hpp.html" title="Bundle for all proto&#45;structs/io conv&#45;headers which provide read/write context class with the ability ..." alt="" coords="859,805,1039,896"/>
+<area shape="poly" id="edge25_Node000024_Node000025" title=" " alt="" coords="2340,725,1039,844,1039,838,2341,719"/>
+<area shape="poly" id="edge27_Node000024_Node000026" title=" " alt="" coords="2429,771,2424,815,2420,811,2426,775"/>
+<area shape="poly" id="edge26_Node000025_Node000023" title=" " alt="" coords="1054,876,1389,961,1384,962,1053,881"/>
+<area shape="poly" id="edge32_Node000029_Node000018" title=" " alt="" coords="3854,902,3854,954,3850,950,3850,905"/>
+<area shape="poly" id="edge33_Node000029_Node000021" title=" " alt="" coords="3779,895,3682,954,3681,949,3774,897"/>
+<area shape="poly" id="edge35_Node000030_Node000029" title=" " alt="" coords="3930,486,3889,667,3860,815,3856,811,3884,666,3926,489"/>
+<area shape="poly" id="edge41_Node000031_Node000025" title=" " alt="" coords="921,493,913,526,909,558,912,589,925,617,937,630,951,637,983,640,1015,643,1031,651,1045,665,1057,689,1059,711,1055,733,1045,758,1030,784,1010,807,1007,803,1026,781,1040,756,1050,731,1054,710,1052,690,1040,668,1028,655,1014,648,982,645,949,642,934,635,920,620,907,590,904,557,908,525,917,497"/>
+<area shape="poly" id="edge42_Node000031_Node000027" title=" " alt="" coords="973,492,997,544,992,543,971,497"/>
+<area shape="poly" id="edge44_Node000032_Node000025" title=" " alt="" coords="951,771,951,806,947,803,947,775"/>
+<area shape="poly" id="edge53_Node000033_Node000025" title=" " alt="" coords="1553,317,1401,344,1333,349,1245,353,1161,365,1129,376,1107,391,1102,404,1099,430,1096,502,1096,619,1092,692,1087,723,1070,759,1050,785,1025,807,1022,803,1046,781,1065,756,1082,721,1087,691,1090,619,1091,502,1094,429,1097,403,1103,388,1127,371,1160,360,1245,348,1333,344,1401,339,1559,315"/>
+<area shape="rect" id="Node000034" href="$d6/d72/int32__t__conv_8hpp.html" title="Provides read/write context class with the ability to handle std::int32_t conversion." alt="" coords="1117,389,1264,480"/>
+<area shape="poly" id="edge46_Node000033_Node000034" title=" " alt="" coords="1553,318,1421,349,1349,369,1278,392,1266,397,1263,392,1276,387,1347,364,1420,344,1558,316"/>
+<area shape="rect" id="Node000036" href="$dc/dd2/int64__t__conv_8hpp.html" title="Provides read/write context class with the ability to handle std::int64_t conversion." alt="" coords="1289,389,1436,480"/>
+<area shape="poly" id="edge48_Node000033_Node000036" title=" " alt="" coords="1562,341,1450,392,1437,398,1435,393,1448,387,1567,338"/>
+<area shape="rect" id="Node000037" href="$d0/d14/size__t__conv_8hpp.html" title="Provides read/write context class with the ability to handle std::size_t conversion." alt="" coords="1460,397,1659,472"/>
+<area shape="poly" id="edge49_Node000033_Node000037" title=" " alt="" coords="1633,344,1591,399,1588,395,1629,347"/>
+<area shape="rect" id="Node000038" href="$d8/d16/string__conv_8hpp.html" title="Provides read/write context class with the ability to handle std::string conversion." alt="" coords="1683,397,1879,472"/>
+<area shape="poly" id="edge50_Node000033_Node000038" title=" " alt="" coords="1710,343,1754,397,1749,396,1709,348"/>
+<area shape="rect" id="Node000039" href="$d8/d11/uint32__t__conv_8hpp.html" title="Provides read/write context class with the ability to handle std::uint32_t conversion." alt="" coords="1903,389,2054,480"/>
+<area shape="poly" id="edge51_Node000033_Node000039" title=" " alt="" coords="1775,337,1891,387,1905,395,1900,395,1889,392,1775,342"/>
+<area shape="rect" id="Node000040" href="$d4/dc4/uint64__t__conv_8hpp.html" title="Provides read/write context class with the ability to handle std::uint64_t conversion." alt="" coords="2079,389,2230,480"/>
+<area shape="poly" id="edge52_Node000033_Node000040" title=" " alt="" coords="1784,314,1921,344,1995,363,2067,387,2081,394,2075,394,2065,392,1994,369,1920,349,1785,319"/>
+<area shape="rect" id="Node000035" href="$db/d58/struct__simple_8cpp_source.html" title=" " alt="" coords="1156,544,1318,603"/>
+<area shape="poly" id="edge47_Node000034_Node000035" title=" " alt="" coords="1212,493,1230,545,1225,543,1209,497"/>
+<area shape="poly" id="edge55_Node000041_Node000025" title=" " alt="" coords="205,752,218,755,394,792,571,817,732,834,862,845,857,846,732,839,571,823,393,797,216,760,207,757"/>
+<area shape="poly" id="edge57_Node000042_Node000025" title=" " alt="" coords="433,755,551,785,667,808,862,839,856,840,666,813,550,790,433,761"/>
+<area shape="poly" id="edge59_Node000043_Node000025" title=" " alt="" coords="665,756,862,821,856,822,665,761"/>
+<area shape="poly" id="edge61_Node000044_Node000025" title=" " alt="" coords="834,764,890,805,884,804,833,769"/>
+</map>

@@ -1,0 +1,199 @@
+<map id="userver/utils/move_only_function.hpp" name="userver/utils/move_only_function.hpp">
+<area shape="rect" id="Node000001" title="A backport of std::move_only_function from C++23." alt="" coords="744,5,874,48"/>
+<area shape="rect" id="Node000002" href="$db/d63/lazy__value_8hpp.html" title="Lazy value computation with multiple consumers." alt="" coords="588,96,718,139"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="758,58,691,98,688,93,762,54"/>
+<area shape="rect" id="Node000003" href="$d9/d8e/call__options_8hpp.html" title="Options passed to interface calls." alt="" coords="742,96,877,139"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="810,61,812,97,807,95,808,66"/>
+<area shape="rect" id="Node000005" href="$d6/d55/resource__scopes_8hpp.html" title="Runs resource setup after object construction and cleanup before object destruction." alt="" coords="1021,96,1168,139"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="889,50,1030,95,1025,96,890,55"/>
+<area shape="rect" id="Node000004" href="$df/d97/generic__client_8hpp.html" title="Allows to talk to gRPC services (generic and normal) using dynamic method names." alt="" coords="620,187,756,229"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="767,150,718,188,715,184,771,146"/>
+<area shape="rect" id="Node000006" href="$df/d56/caching__component__base_8hpp.html" title="Base class for caching components." alt="" coords="842,376,995,419"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="1099,152,1101,191,1097,235,1086,280,1065,322,1049,340,1029,355,988,378,985,373,1026,351,1045,336,1060,318,1081,278,1092,234,1096,191,1097,156"/>
+<area shape="rect" id="Node000010" href="$dc/da6/resolver_8hpp.html" title="Caching DNS resolver implementation." alt="" coords="605,376,736,419"/>
+<area shape="poly" id="edge9_Node000005_Node000010" title=" " alt="" coords="1093,152,1087,194,1074,239,1052,284,1020,322,984,334,911,351,738,386,736,381,910,345,983,329,1017,318,1048,281,1069,237,1082,192,1090,156"/>
+<area shape="rect" id="Node000015" href="$d2/d09/async__event__channel_8hpp.html" title=" " alt="" coords="830,277,1007,320"/>
+<area shape="poly" id="edge14_Node000005_Node000015" title=" " alt="" coords="1065,148,1027,189,940,279,936,275,1023,185,1061,151"/>
+<area shape="rect" id="Node000016" href="$d3/d71/conflated__event__channel_8hpp.html" title="A non&#45;blocking version of &#39;AsyncEventChannel&#39;." alt="" coords="232,376,426,419"/>
+<area shape="poly" id="edge114_Node000005_Node000016" title=" " alt="" coords="1023,147,387,378,385,373,1024,142"/>
+<area shape="rect" id="Node000020" href="$d4/de4/async__event__source_8hpp.html" title="The read&#45;only side of an event channel. Events are delivered to listeners in a strict FIFO order,..." alt="" coords="1144,187,1314,229"/>
+<area shape="poly" id="edge20_Node000005_Node000020" title=" " alt="" coords="1139,145,1200,186,1195,186,1139,150"/>
+<area shape="rect" id="Node000052" href="$d3/d31/service_8hpp.html" title="Base classes for testing and benchmarking ugrpc service implementations in a simplified gRPC environm..." alt="" coords="5273,597,5406,640"/>
+<area shape="poly" id="edge116_Node000005_Node000052" title=" " alt="" coords="1183,117,1953,122,3145,135,4309,155,4739,168,4992,184,5082,187,5172,179,5259,168,5340,161,5410,163,5439,170,5465,182,5486,200,5502,225,5511,257,5514,297,5514,399,5512,440,5503,472,5486,501,5460,535,5423,572,5381,599,5379,594,5419,567,5457,532,5481,499,5498,470,5506,439,5509,399,5509,297,5506,258,5497,227,5482,203,5462,186,5438,175,5409,168,5340,166,5260,174,5172,185,5082,192,4992,189,4739,174,4309,161,3145,140,1953,128,1183,122"/>
+<area shape="rect" id="Node000056" href="$da/dd5/grpc_2include_2userver_2ugrpc_2tests_2standalone__client_8hpp.html" title="Sets up a mini gRPC client that is not directly associated with any userver gRPC server." alt="" coords="4886,597,5037,640"/>
+<area shape="poly" id="edge117_Node000005_Node000056" title=" " alt="" coords="1183,118,1943,137,2505,155,3114,181,3713,214,3992,234,4247,255,4472,279,4660,306,4803,334,4856,350,4896,366,4931,386,4955,408,4972,436,4988,474,4994,507,4991,541,4983,573,4973,599,4969,595,4978,571,4986,540,4988,508,4983,475,4967,439,4951,412,4927,390,4893,370,4854,355,4802,340,4659,311,4471,285,4246,261,3991,239,3713,219,3114,186,2505,161,1943,142,1184,123"/>
+<area shape="rect" id="Node000078" href="$d8/d82/core_2include_2userver_2server_2server_8hpp.html" title="Main HTTP server instance." alt="" coords="4264,605,4432,632"/>
+<area shape="poly" id="edge115_Node000005_Node000078" title=" " alt="" coords="1183,116,2003,116,3255,124,3880,132,4414,144,4794,161,4905,172,4937,178,4953,184,4996,228,5008,249,5010,272,4998,298,4971,332,4925,374,4859,429,4829,447,4800,456,4773,459,4746,458,4691,457,4662,463,4631,477,4615,490,4606,505,4596,520,4580,535,4545,555,4515,565,4484,572,4446,584,4382,607,4381,602,4444,579,4483,567,4514,560,4543,550,4577,531,4592,517,4601,502,4611,487,4628,472,4660,458,4691,451,4746,452,4773,453,4799,451,4827,443,4856,424,4922,370,4967,328,4994,296,5005,271,5003,250,4992,232,4950,189,4936,183,4904,177,4793,166,4414,149,3879,137,3255,129,2002,122,1183,121"/>
+<area shape="rect" id="Node000007" href="$dd/d6c/base__mongo__cache_8hpp.html" title="Base class for all caches polling mongo collection" alt="" coords="667,483,802,525"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="871,425,772,485,770,480,867,428"/>
+<area shape="rect" id="Node000008" href="$dc/df7/base__postgres__cache_8hpp.html" title="Caching component for PostgreSQL. See Caching Component for PostgreSQL." alt="" coords="1687,712,1832,755"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="1010,410,1184,440,1257,457,1297,472,1318,495,1328,518,1333,542,1334,565,1336,589,1340,611,1351,633,1370,654,1392,668,1425,680,1508,700,1602,714,1690,726,1684,726,1601,719,1507,705,1423,685,1390,672,1366,658,1346,636,1335,613,1331,589,1329,566,1328,542,1323,519,1313,498,1294,477,1256,462,1183,445,1010,415"/>
+<area shape="rect" id="Node000009" href="$db/df3/core_2include_2userver_2dynamic__config_2updater_2component_8hpp.html" title="Component that does a periodic update of runtime configs." alt="" coords="826,483,987,525"/>
+<area shape="poly" id="edge8_Node000006_Node000009" title=" " alt="" coords="916,432,911,484,907,481,913,436"/>
+<area shape="rect" id="Node000011" href="$d6/dbb/core_2include_2userver_2clients_2dns_2component_8hpp.html" title="Caching DNS resolver component." alt="" coords="512,483,643,525"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="644,429,597,484,594,480,640,432"/>
+<area shape="rect" id="Node000014" href="$d2/d91/mysql_2include_2userver_2storages_2mysql_2tests_2utils_8hpp.html" title="Utilities for testing logic working with MySQL." alt="" coords="330,483,488,525"/>
+<area shape="poly" id="edge13_Node000010_Node000014" title=" " alt="" coords="603,426,462,485,459,480,607,423"/>
+<area shape="rect" id="Node000012" href="$dc/d2e/easy_8cpp_source.html" title=" " alt="" coords="2774,811,2903,869"/>
+<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="610,533,672,587,755,651,855,713,909,739,963,760,1009,770,1078,779,1276,795,1531,808,1817,818,2384,830,2776,838,2771,838,2384,836,1817,823,1530,813,1275,801,1078,785,1008,775,962,765,907,744,853,717,752,655,668,591,609,539"/>
+<area shape="rect" id="Node000013" href="$db/d29/grpc-reflection_2functional__tests_2golden__path_2main_8cpp_source.html" title=" " alt="" coords="1380,581,1540,656"/>
+<area shape="poly" id="edge12_Node000011_Node000013" title=" " alt="" coords="642,528,655,531,747,548,825,557,959,563,1094,564,1174,569,1267,579,1382,600,1377,601,1266,584,1173,574,1094,570,959,568,824,563,746,553,654,536,643,533"/>
+<area shape="poly" id="edge15_Node000015_Node000006" title=" " alt="" coords="920,333,921,377,916,374,917,338"/>
+<area shape="poly" id="edge16_Node000015_Node000016" title=" " alt="" coords="813,320,812,323,707,337,625,345,543,354,439,371,406,378,403,373,438,365,543,348,625,339,707,331,811,317,818,318"/>
+<area shape="rect" id="Node000017" href="$d9/d5e/processor_8hpp.html" title="A client that allows you to subscribe to OS signals SIGUSR1 and SIGUSR2." alt="" coords="451,376,581,419"/>
+<area shape="poly" id="edge17_Node000015_Node000017" title=" " alt="" coords="812,321,690,348,594,371,571,378,568,373,592,365,689,343,817,319"/>
+<area shape="rect" id="Node000018" href="$d5/dde/core_2include_2userver_2os__signals_2component_8hpp.html" title="A component for os_signals::Processor." alt="" coords="176,483,306,525"/>
+<area shape="poly" id="edge18_Node000017_Node000018" title=" " alt="" coords="446,426,297,484,294,480,449,423"/>
+<area shape="rect" id="Node000019" href="$d7/d5c/processor__mock_8hpp.html" title="Provides Processor for use in tests." alt="" coords="5,483,152,525"/>
+<area shape="poly" id="edge19_Node000017_Node000019" title=" " alt="" coords="446,425,439,429,362,446,302,454,241,462,164,477,139,484,136,480,163,472,240,456,301,449,362,441,438,424,451,423"/>
+<area shape="poly" id="edge21_Node000020_Node000015" title=" " alt="" coords="1140,235,992,279,990,274,1144,233"/>
+<area shape="rect" id="Node000021" href="$d6/dee/dynamic__config_2source_8hpp.html" title="A client for easy dynamic config fetching in components." alt="" coords="3408,277,3568,320"/>
+<area shape="poly" id="edge22_Node000020_Node000021" title=" " alt="" coords="1330,211,3409,292,3407,297,1330,216"/>
+<area shape="rect" id="Node000049" href="$d2/d88/core_2include_2userver_2dynamic__config_2storage_2component_8hpp.html" title="Component that stores the dynamic config." alt="" coords="1148,376,1310,419"/>
+<area shape="poly" id="edge96_Node000020_Node000049" title=" " alt="" coords="1231,243,1231,377,1227,374,1228,247"/>
+<area shape="rect" id="Node000112" href="$dd/d27/secdist_8hpp.html" title="Client to retrieve credentials from the components::Secdist." alt="" coords="1658,376,1822,419"/>
+<area shape="poly" id="edge97_Node000020_Node000112" title=" " alt="" coords="1299,232,1686,375,1681,376,1299,238"/>
+<area shape="rect" id="Node000022" href="$dc/dd5/odbc_2include_2userver_2storages_2odbc_2component_8hpp.html" title="ODBC client component that owns a storages::odbc::Cluster." alt="" coords="3508,368,3708,427"/>
+<area shape="poly" id="edge23_Node000021_Node000022" title=" " alt="" coords="3526,327,3575,368,3570,367,3524,332"/>
+<area shape="rect" id="Node000025" href="$d4/d44/baggage__manager_8hpp.html" title="Baggage manipulation client and component." alt="" coords="4160,376,4330,419"/>
+<area shape="poly" id="edge25_Node000021_Node000025" title=" " alt="" coords="3583,302,3836,323,3989,341,4142,365,4177,375,4172,375,4141,371,3989,347,3836,329,3583,308"/>
+<area shape="rect" id="Node000026" href="$d9/daf/lru__cache__component__base_8hpp.html" title="Base class for LRU and Expirable LRU cache components." alt="" coords="4354,376,4518,419"/>
+<area shape="poly" id="edge26_Node000021_Node000026" title=" " alt="" coords="3583,298,3731,303,3921,314,4132,334,4343,365,4377,376,4371,375,4342,371,4131,339,3920,319,3731,308,3584,304"/>
+<area shape="rect" id="Node000027" href="$dc/dfb/controller_8hpp.html" title="Congestion control controller and policy state." alt="" coords="4542,376,4690,419"/>
+<area shape="poly" id="edge27_Node000021_Node000027" title=" " alt="" coords="3582,301,4071,323,4337,342,4446,353,4530,365,4562,376,4556,375,4529,371,4446,358,4336,347,4071,328,3583,306"/>
+<area shape="rect" id="Node000028" href="$d9/d28/linear_8hpp.html" title="Linear congestion control controller (v2)." alt="" coords="4714,368,4846,427"/>
+<area shape="poly" id="edge28_Node000021_Node000028" title=" " alt="" coords="3583,299,3833,305,4156,318,4473,337,4604,350,4703,365,4716,371,4711,370,4702,371,4603,355,4472,343,4155,323,3832,311,3583,304"/>
+<area shape="rect" id="Node000030" href="$d2/de5/multi__mongo_8hpp.html" title="Dynamic set of named MongoDB connection pools (secdist + dynamic config)." alt="" coords="4456,597,4618,640"/>
+<area shape="poly" id="edge77_Node000021_Node000030" title=" " alt="" coords="3390,300,3174,305,2910,314,2785,323,2678,335,2598,350,2572,360,2556,370,2548,383,2545,396,2549,410,2557,425,2575,444,2595,452,2619,458,2645,473,2661,489,2670,505,2679,519,2696,531,2742,545,2813,555,3015,568,3275,572,3564,572,4115,567,4321,569,4395,573,4444,579,4496,597,4490,596,4443,584,4394,578,4321,574,4115,572,3564,577,3275,578,3015,573,2812,560,2740,550,2693,536,2675,523,2665,508,2657,492,2642,477,2617,463,2594,457,2572,449,2552,428,2544,412,2540,396,2543,381,2553,366,2570,355,2597,345,2677,329,2785,317,2910,309,3174,299,3395,300"/>
+<area shape="rect" id="Node000037" href="$de/dd3/postgresql_2include_2userver_2storages_2postgres_2cluster_8hpp.html" title="Interface for executing queries on a cluster of PostgreSQL servers." alt="" coords="4642,597,4814,640"/>
+<area shape="poly" id="edge78_Node000021_Node000037" title=" " alt="" coords="3583,298,3715,302,3865,313,3938,321,4003,333,4058,347,4099,366,4121,385,4136,406,4150,450,4164,493,4177,513,4199,531,4236,547,4286,557,4409,566,4535,569,4588,572,4631,579,4682,597,4677,597,4630,584,4588,578,4534,574,4409,571,4286,562,4235,552,4196,536,4173,517,4159,496,4145,451,4131,408,4117,388,4096,370,4056,352,4002,338,3937,327,3865,318,3715,307,3583,303"/>
+<area shape="poly" id="edge40_Node000021_Node000049" title=" " alt="" coords="3390,301,2978,307,2386,317,1786,338,1536,352,1347,371,1306,378,1305,373,1346,365,1535,347,1786,332,2386,312,2978,302,3396,300"/>
+<area shape="rect" id="Node000050" href="$df/db4/storage__mock_8hpp.html" title="Backing storage for dynamic_config::Source in tests and benchmarks." alt="" coords="5072,376,5232,419"/>
+<area shape="poly" id="edge42_Node000021_Node000050" title=" " alt="" coords="3583,299,3897,304,4321,316,4745,336,4920,349,5054,365,5090,376,5085,375,5053,371,4920,355,4744,341,4321,322,3897,310,3583,304"/>
+<area shape="rect" id="Node000051" href="$d5/db8/include_2userver_2dynamic__config_2test__helpers_8hpp.html" title="Accessors for dynamic config defaults for tests and benchmarks." alt="" coords="5048,483,5208,525"/>
+<area shape="poly" id="edge51_Node000021_Node000051" title=" " alt="" coords="3583,299,3896,307,4303,321,4679,340,4815,352,4895,365,4957,389,5015,420,5105,483,5100,482,5012,425,4955,394,4894,371,4814,358,4678,346,4303,326,3895,313,3583,305"/>
+<area shape="rect" id="Node000057" href="$d3/d9e/digest_2auth__checker__settings__component_8hpp.html" title="Component that loads digest auth configuration settings from a static_config.yaml." alt="" coords="1358,368,1530,427"/>
+<area shape="poly" id="edge52_Node000021_Node000057" title=" " alt="" coords="3390,302,3019,311,2497,324,1970,343,1750,356,1584,371,1531,379,1530,374,1584,365,1750,351,1970,338,2496,318,3019,305,3395,301"/>
+<area shape="rect" id="Node000059" href="$dc/d7f/nonce__cache__settings__component_8hpp.html" title="Component that loads nonce cache settings from a static_config.yaml." alt="" coords="1359,475,1529,533"/>
+<area shape="poly" id="edge58_Node000021_Node000059" title=" " alt="" coords="3390,301,2994,307,2449,317,2178,326,1939,338,1754,352,1689,361,1646,371,1613,387,1569,414,1482,477,1480,472,1566,410,1610,382,1644,365,1688,356,1753,347,1939,332,2178,321,2449,312,2994,302,3395,300"/>
+<area shape="rect" id="Node000061" href="$d4/df6/http__handler__base_8hpp.html" title="Base class for all the Userver HTTP Handlers." alt="" coords="2474,483,2632,525"/>
+<area shape="poly" id="edge59_Node000021_Node000061" title=" " alt="" coords="3390,300,3164,304,2886,312,2754,321,2641,333,2557,349,2529,359,2512,370,2505,382,2501,395,2506,425,2520,455,2538,483,2533,481,2516,458,2501,427,2496,395,2500,380,2509,366,2526,354,2555,344,2640,328,2754,316,2886,307,3164,298,3395,299"/>
+<area shape="rect" id="Node000069" href="$dd/db6/http__handler__static_8hpp.html" title="Handler that returns HTTP 200 if file exist and returns file data with mapped content/type." alt="" coords="1810,597,1971,640"/>
+<area shape="poly" id="edge76_Node000021_Node000069" title=" " alt="" coords="3390,303,3186,313,2926,326,2675,345,2572,357,2494,371,2409,393,2324,421,2162,486,2025,550,1929,599,1927,594,2022,545,2160,481,2322,416,2407,388,2493,365,2571,351,2675,339,2926,320,3185,307,3395,302"/>
+<area shape="rect" id="Node000043" href="$dc/d89/postgresql_2include_2userver_2storages_2postgres_2dist__lock__component__base_8hpp.html" title="Base class for postgres&#45;based distlock worker components." alt="" coords="2790,376,2999,419"/>
+<area shape="poly" id="edge79_Node000021_Node000043" title=" " alt="" coords="3390,312,3218,338,3018,371,2981,378,2980,373,3017,365,3217,333,3395,311"/>
+<area shape="rect" id="Node000080" href="$d8/dc6/redis_2include_2userver_2storages_2redis_2component_8hpp.html" title="Valkey and Redis client component." alt="" coords="2935,483,3086,525"/>
+<area shape="poly" id="edge80_Node000021_Node000080" title=" " alt="" coords="3390,305,3302,314,3205,326,3119,345,3086,356,3063,370,3041,395,3027,425,3019,456,3014,484,3010,480,3014,455,3022,424,3037,392,3059,366,3084,352,3118,339,3204,321,3301,309,3395,304"/>
+<area shape="rect" id="Node000081" href="$db/d0e/dynamic__component_8hpp.html" title="Valkey and Redis dynamic client component, that does not require secdist." alt="" coords="2707,483,2877,525"/>
+<area shape="poly" id="edge81_Node000021_Node000081" title=" " alt="" coords="3391,302,3225,311,3032,323,2866,342,2810,355,2791,362,2780,370,2772,382,2768,395,2767,426,2774,456,2784,484,2779,481,2769,457,2762,426,2762,395,2768,380,2777,366,2789,358,2808,350,2865,337,3032,318,3225,306,3396,302"/>
+<area shape="rect" id="Node000082" href="$dc/d75/dynamic__redis_8hpp.html" title="Manages dynamically created Redis clients." alt="" coords="2566,376,2716,419"/>
+<area shape="poly" id="edge82_Node000021_Node000082" title=" " alt="" coords="3390,303,3262,311,3098,323,2916,342,2735,371,2704,378,2703,373,2734,365,2915,337,3097,318,3262,306,3395,302"/>
+<area shape="rect" id="Node000083" href="$d0/d98/client__factory_8hpp.html" title="Creates gRPC clients." alt="" coords="4838,483,4973,525"/>
+<area shape="poly" id="edge84_Node000021_Node000083" title=" " alt="" coords="3583,299,3903,307,4314,320,4679,340,4801,352,4838,358,4859,366,4882,391,4896,423,4904,455,4907,484,4902,480,4899,456,4891,425,4877,394,4856,370,4837,364,4800,357,4679,345,4314,326,3902,312,3583,305"/>
+<area shape="rect" id="Node000086" href="$d3/d3e/grpc_2include_2userver_2ugrpc_2client_2middlewares_2base_8hpp.html" title="Base class for client gRPC middleware." alt="" coords="3073,376,3228,419"/>
+<area shape="poly" id="edge87_Node000021_Node000086" title=" " alt="" coords="3399,324,3242,371,3217,378,3216,373,3240,365,3394,325"/>
+<area shape="rect" id="Node000102" href="$df/d27/grpc_2include_2userver_2ugrpc_2server_2middlewares_2graceful__shutdown__headers_2component_8hpp.html" title="Component for gRPC server graceful_shutdown_headers." alt="" coords="3253,368,3483,427"/>
+<area shape="poly" id="edge88_Node000021_Node000102" title=" " alt="" coords="3453,329,3404,370,3402,365,3448,331"/>
+<area shape="rect" id="Node000103" href="$d4/d79/grpc_2include_2userver_2ugrpc_2server_2server_8hpp.html" title="Manages the gRPC server." alt="" coords="5283,483,5423,525"/>
+<area shape="poly" id="edge89_Node000021_Node000103" title=" " alt="" coords="3583,299,3982,306,4519,320,5003,340,5166,352,5217,359,5245,366,5284,411,5340,483,5335,481,5280,414,5242,370,5216,364,5165,357,5003,345,4519,326,3982,312,3583,304"/>
+<area shape="rect" id="Node000107" href="$df/da9/service__base_8hpp.html" title="The type&#45;erased base class for all gRPC service implementations." alt="" coords="5307,376,5447,419"/>
+<area shape="poly" id="edge91_Node000021_Node000107" title=" " alt="" coords="3583,298,3939,301,4432,311,4688,319,4927,331,5133,346,5288,365,5322,376,5316,375,5287,371,5132,351,4927,336,4688,324,4432,316,3939,306,3584,303"/>
+<area shape="rect" id="Node000110" href="$d1/d84/ydb_2include_2userver_2ydb_2component_8hpp.html" title="YDB client component." alt="" coords="3733,384,3915,411"/>
+<area shape="poly" id="edge94_Node000021_Node000110" title=" " alt="" coords="3575,322,3782,384,3777,383,3574,327"/>
+<area shape="rect" id="Node000111" href="$de/d2d/table_8hpp.html" title="YDB Table client." alt="" coords="3939,384,4085,411"/>
+<area shape="poly" id="edge95_Node000021_Node000111" title=" " alt="" coords="3583,308,3745,330,3927,365,3980,384,3975,383,3926,371,3744,335,3583,313"/>
+<area shape="rect" id="Node000023" href="$dd/d70/odbc_8hpp.html" title=" " alt="" coords="3535,475,3680,533"/>
+<area shape="poly" id="edge24_Node000022_Node000023" title=" " alt="" coords="3610,440,3610,476,3606,473,3606,444"/>
+<area shape="rect" id="Node000029" href="$d8/d6c/pool__config_8hpp.html" title="MongoDB connection pool configuration." alt="" coords="4208,483,4370,525"/>
+<area shape="poly" id="edge29_Node000028_Node000029" title=" " alt="" coords="4702,427,4610,447,4539,455,4469,462,4382,477,4353,485,4352,479,4381,472,4468,456,4539,449,4609,442,4697,428"/>
+<area shape="rect" id="Node000036" href="$d7/d18/postgresql_2include_2userver_2storages_2postgres_2options_8hpp.html" title="Options." alt="" coords="4394,483,4566,525"/>
+<area shape="poly" id="edge32_Node000028_Node000036" title=" " alt="" coords="4702,427,4542,485,4541,479,4697,428"/>
+<area shape="rect" id="Node000048" href="$d1/db6/postgresql_2include_2userver_2storages_2postgres_2statistics_8hpp.html" title="Statistics helpers." alt="" coords="4642,483,4814,525"/>
+<area shape="poly" id="edge38_Node000028_Node000048" title=" " alt="" coords="4761,439,4739,485,4736,480,4757,442"/>
+<area shape="poly" id="edge30_Node000029_Node000030" title=" " alt="" coords="4349,529,4494,597,4489,596,4348,535"/>
+<area shape="rect" id="Node000031" href="$d1/dd7/mongo_2include_2userver_2storages_2mongo_2component_8hpp.html" title="MongoDB client component." alt="" coords="4359,712,4520,755"/>
+<area shape="poly" id="edge31_Node000030_Node000031" title=" " alt="" coords="4512,651,4459,714,4456,709,4507,653"/>
+<area shape="poly" id="edge33_Node000036_Node000037" title=" " alt="" coords="4540,529,4685,597,4680,596,4538,535"/>
+<area shape="poly" id="edge34_Node000037_Node000008" title=" " alt="" coords="4670,645,4631,659,4558,668,4447,677,4134,693,3732,706,3284,716,2408,729,1833,734,1833,729,2407,723,3283,710,3732,700,4133,688,4446,672,4557,663,4630,653,4665,646"/>
+<area shape="rect" id="Node000038" href="$d9/d66/easy_8hpp.html" title="Headers of an library for easy prototyping." alt="" coords="4767,720,4886,747"/>
+<area shape="poly" id="edge35_Node000037_Node000038" title=" " alt="" coords="4757,649,4818,721,4813,719,4755,654"/>
+<area shape="rect" id="Node000039" href="$df/d02/postgres_8hpp.html" title=" " alt="" coords="4163,712,4335,755"/>
+<area shape="poly" id="edge37_Node000037_Node000039" title=" " alt="" coords="4666,645,4631,659,4552,676,4490,684,4428,692,4348,707,4318,714,4318,709,4347,701,4427,687,4489,679,4551,671,4630,653,4661,646"/>
+<area shape="poly" id="edge36_Node000038_Node000012" title=" " alt="" coords="4789,753,4755,765,4677,779,4582,790,4353,809,4086,823,3802,832,3265,841,2904,842,2904,836,3265,835,3802,827,4086,818,4352,804,4582,785,4676,773,4754,760,4784,753"/>
+<area shape="poly" id="edge39_Node000048_Node000037" title=" " alt="" coords="4730,539,4730,599,4726,595,4726,543"/>
+<area shape="poly" id="edge41_Node000049_Node000009" title=" " alt="" coords="1149,425,971,485,969,480,1154,423"/>
+<area shape="poly" id="edge43_Node000050_Node000051" title=" " alt="" coords="5146,432,5134,484,5131,480,5142,435"/>
+<area shape="poly" id="edge50_Node000050_Node000052" title=" " alt="" coords="5182,428,5222,473,5325,598,5320,596,5218,476,5180,433"/>
+<area shape="rect" id="Node000034" href="$d7/d49/mongo__local_8hpp.html" title="Mongo local class." alt="" coords="5060,597,5222,640"/>
+<area shape="poly" id="edge44_Node000051_Node000034" title=" " alt="" coords="5134,539,5141,599,5137,595,5130,543"/>
+<area shape="poly" id="edge45_Node000051_Node000052" title=" " alt="" coords="5180,530,5303,597,5298,596,5179,535"/>
+<area shape="poly" id="edge49_Node000051_Node000056" title=" " alt="" coords="5087,534,4992,599,4991,594,5082,535"/>
+<area shape="rect" id="Node000053" href="$d1/d31/service__fixtures_8hpp.html" title="gtest fixtures for testing ugrpc service implementations. Requires linking to userver::grpc&#45;utest." alt="" coords="5269,712,5411,755"/>
+<area shape="poly" id="edge46_Node000052_Node000053" title=" " alt="" coords="5342,654,5342,713,5338,710,5338,658"/>
+<area shape="rect" id="Node000054" href="$d2/d65/validator__client__test_8cpp_source.html" title=" " alt="" coords="5355,811,5554,869"/>
+<area shape="poly" id="edge47_Node000053_Node000054" title=" " alt="" coords="5375,763,5426,811,5421,809,5373,768"/>
+<area shape="rect" id="Node000055" href="$d5/d32/validator__service__test_8cpp_source.html" title=" " alt="" coords="5120,811,5330,869"/>
+<area shape="poly" id="edge48_Node000053_Node000055" title=" " alt="" coords="5308,765,5257,813,5255,808,5303,766"/>
+<area shape="rect" id="Node000058" href="$dd/d80/digest_2auth__checker__factory_8hpp.html" title="Reusable factories for server&#45;side HTTP Digest authentication." alt="" coords="974,704,1146,763"/>
+<area shape="poly" id="edge53_Node000057_Node000058" title=" " alt="" coords="1341,423,1323,429,1282,436,1246,438,1183,437,1154,439,1125,445,1093,457,1059,477,1031,499,1015,521,1003,547,993,582,985,619,993,655,1007,680,1027,704,1022,703,1003,683,988,657,980,619,988,581,998,546,1010,518,1027,495,1056,472,1091,452,1123,440,1153,434,1183,432,1245,432,1281,430,1322,424,1346,422"/>
+<area shape="poly" id="edge54_Node000057_Node000059" title=" " alt="" coords="1445,440,1446,476,1442,473,1442,444"/>
+<area shape="poly" id="edge55_Node000059_Node000058" title=" " alt="" coords="1408,543,1345,603,1307,632,1268,658,1208,688,1146,710,1145,705,1205,683,1265,654,1304,628,1342,599,1404,546"/>
+<area shape="rect" id="Node000060" href="$db/df0/standalone__checker_8hpp.html" title="Class for digest authentication checker. Implements a stand&#45;alone digest&#45;authentication logic." alt="" coords="1097,589,1254,648"/>
+<area shape="poly" id="edge56_Node000059_Node000060" title=" " alt="" coords="1364,539,1245,591,1243,586,1359,541"/>
+<area shape="poly" id="edge57_Node000060_Node000058" title=" " alt="" coords="1138,657,1091,706,1088,701,1133,660"/>
+<area shape="poly" id="edge60_Node000061_Node000012" title=" " alt="" coords="2631,527,2651,531,2739,534,2920,535,3435,536,3707,540,3946,547,4121,559,4176,568,4203,579,4217,598,4223,616,4222,633,4214,649,4199,664,4178,678,4120,704,4044,727,3951,748,3734,781,3493,806,3257,823,2903,839,2903,834,3257,817,3493,800,3733,776,3950,742,4042,722,4118,699,4175,674,4195,660,4209,646,4217,632,4218,616,4212,600,4200,583,4174,573,4120,565,3945,552,3707,545,3435,542,2920,540,2739,539,2650,536,2630,532"/>
+<area shape="rect" id="Node000062" href="$d6/d0d/dns__client__control_8hpp.html" title="Handlers that controls the DNS client." alt="" coords="2725,597,2882,640"/>
+<area shape="poly" id="edge61_Node000061_Node000062" title=" " alt="" coords="2613,529,2760,597,2755,596,2613,535"/>
+<area shape="rect" id="Node000063" href="$d6/dc0/dynamic__debug__log_8hpp.html" title="HTTP Handler to show/hide logs at the specific file:line." alt="" coords="2906,597,3072,640"/>
+<area shape="poly" id="edge62_Node000061_Node000063" title=" " alt="" coords="2637,527,2651,531,2719,545,2773,553,2827,562,2895,579,2942,597,2937,596,2894,584,2826,567,2773,558,2719,550,2650,536,2637,533"/>
+<area shape="rect" id="Node000064" href="$d5/d4d/http__handler__flatbuf__base_8hpp.html" title="Convenient base for handlers that accept requests with body in Flatbuffer format and respond with bod..." alt="" coords="3096,589,3253,648"/>
+<area shape="poly" id="edge63_Node000061_Node000064" title=" " alt="" coords="2634,527,2651,531,2716,542,2772,547,2868,551,2964,557,3019,565,3084,579,3111,589,3106,588,3083,584,3019,570,2963,562,2868,557,2772,553,2716,547,2650,536,2634,532"/>
+<area shape="rect" id="Node000065" href="$d1/d58/http__handler__json__base_8hpp.html" title="Convenient base for handlers that accept requests with body in JSON format and respond with body in J..." alt="" coords="3277,597,3464,640"/>
+<area shape="poly" id="edge64_Node000061_Node000065" title=" " alt="" coords="2633,527,2651,531,2744,544,2823,551,2958,552,3094,555,3173,563,3266,579,3321,597,3316,596,3265,584,3172,568,3094,560,2958,558,2822,556,2743,550,2650,536,2633,532"/>
+<area shape="poly" id="edge65_Node000061_Node000069" title=" " alt="" coords="2462,528,2432,536,2306,551,2206,555,2107,561,2050,570,1983,584,1937,599,1935,594,1982,579,2049,564,2107,556,2206,549,2305,546,2431,531,2457,529"/>
+<area shape="rect" id="Node000070" href="$d7/db3/implicit__options_8hpp.html" title="A &quot;magical&quot; handler that will respond to OPTIONS HTTP method for any other handler that cannot handle..." alt="" coords="3488,597,3645,640"/>
+<area shape="poly" id="edge66_Node000061_Node000070" title=" " alt="" coords="2632,527,2651,531,2775,547,2882,553,2976,552,3064,548,3153,545,3247,546,3353,556,3476,579,3526,597,3520,597,3475,584,3352,562,3246,552,3153,550,3065,553,2976,557,2882,558,2775,553,2650,536,2632,532"/>
+<area shape="rect" id="Node000071" href="$d5/d86/jemalloc_8hpp.html" title="Handler that controls the jemalloc allocator." alt="" coords="3669,597,3826,640"/>
+<area shape="poly" id="edge67_Node000061_Node000071" title=" " alt="" coords="2632,527,2651,531,2803,550,2933,556,3048,553,3155,547,3263,541,3377,542,3507,552,3658,579,3707,597,3702,596,3657,584,3506,558,3377,547,3263,547,3156,552,3048,558,2933,561,2802,555,2650,536,2632,532"/>
+<area shape="rect" id="Node000072" href="$d0/d01/log__level_8hpp.html" title="Handler that controls logging levels of all the loggers." alt="" coords="3850,597,4008,640"/>
+<area shape="poly" id="edge68_Node000061_Node000072" title=" " alt="" coords="2632,527,2651,531,2830,552,2984,558,3119,554,3246,545,3373,537,3508,537,3661,549,3746,561,3839,579,3888,597,3883,596,3838,584,3745,566,3660,554,3508,542,3373,543,3246,550,3119,559,2984,564,2830,558,2650,536,2631,532"/>
+<area shape="rect" id="Node000073" href="$d7/d72/on__log__rotate_8hpp.html" title="Handler that controls logging levels of all the loggers." alt="" coords="4032,597,4189,640"/>
+<area shape="poly" id="edge69_Node000061_Node000073" title=" " alt="" coords="2632,527,2651,531,2759,546,2858,555,3034,561,3191,555,3337,544,3483,534,3639,532,3724,536,3815,545,3913,559,4020,579,4070,597,4065,597,4019,584,3912,564,3814,550,3723,541,3639,537,3483,539,3337,549,3191,560,3034,566,2857,560,2758,551,2650,536,2631,532"/>
+<area shape="rect" id="Node000074" href="$d8/d39/ping_8hpp.html" title="Ping handler implementation with warmup." alt="" coords="1994,597,2152,640"/>
+<area shape="poly" id="edge70_Node000061_Node000074" title=" " alt="" coords="2462,527,2432,536,2357,549,2297,557,2239,566,2165,584,2120,599,2119,594,2163,579,2238,561,2297,551,2356,544,2431,531,2457,528"/>
+<area shape="rect" id="Node000075" href="$dc/d19/restart_8hpp.html" title="Handler that stops the service. It is expected that an external system (e.g. systemd or supervisord) ..." alt="" coords="2176,597,2333,640"/>
+<area shape="poly" id="edge71_Node000061_Node000075" title=" " alt="" coords="2484,530,2346,584,2306,599,2305,594,2344,579,2479,532"/>
+<area shape="rect" id="Node000076" href="$de/d18/server__monitor_8hpp.html" title="Handler that returns statistics data." alt="" coords="2357,597,2514,640"/>
+<area shape="poly" id="edge72_Node000061_Node000076" title=" " alt="" coords="2523,535,2458,599,2456,595,2519,537"/>
+<area shape="rect" id="Node000077" href="$d4/d64/websocket__handler_8hpp.html" title="Base class for WebSocket handler." alt="" coords="2539,597,2700,640"/>
+<area shape="poly" id="edge73_Node000061_Node000077" title=" " alt="" coords="2574,536,2610,598,2605,596,2572,541"/>
+<area shape="poly" id="edge74_Node000061_Node000078" title=" " alt="" coords="2631,527,2651,531,2777,548,2892,559,2998,565,3097,566,3279,560,3449,547,3619,535,3800,532,3899,536,4005,544,4120,558,4246,579,4285,589,4322,605,4317,604,4284,594,4245,584,4120,563,4005,549,3899,541,3800,537,3619,541,3449,553,3279,565,3097,571,2998,570,2891,564,2776,553,2650,536,2630,532"/>
+<area shape="rect" id="Node000079" href="$d3/ddd/core_2include_2userver_2server_2component_8hpp.html" title="Component that listens for incoming requests, manages incoming connections and passes the requests to..." alt="" coords="4545,720,4742,747"/>
+<area shape="poly" id="edge75_Node000078_Node000079" title=" " alt="" coords="4396,635,4613,720,4608,719,4395,641"/>
+<area shape="poly" id="edge83_Node000082_Node000081" title=" " alt="" coords="2684,425,2765,483,2760,482,2683,430"/>
+<area shape="poly" id="edge85_Node000083_Node000052" title=" " alt="" coords="4988,521,5235,579,5286,597,5281,596,5234,584,4988,526"/>
+<area shape="poly" id="edge86_Node000083_Node000056" title=" " alt="" coords="4924,537,4953,598,4949,596,4921,542"/>
+<area shape="poly" id="edge90_Node000103_Node000052" title=" " alt="" coords="5351,539,5344,599,5340,595,5347,543"/>
+<area shape="poly" id="edge93_Node000107_Node000052" title=" " alt="" coords="5410,428,5427,450,5438,474,5446,504,5438,534,5427,554,5411,572,5377,599,5375,594,5408,568,5422,551,5433,532,5440,504,5433,476,5422,452,5408,433"/>
+<area shape="poly" id="edge92_Node000107_Node000103" title=" " alt="" coords="5371,432,5360,484,5356,480,5367,435"/>
+<area shape="poly" id="edge101_Node000112_Node000058" title=" " alt="" coords="1640,414,1541,429,1442,434,1314,436,1250,440,1190,447,1140,459,1103,477,1081,499,1065,526,1055,556,1050,588,1049,652,1056,705,1051,702,1044,652,1044,588,1050,555,1060,524,1076,496,1100,472,1138,454,1189,442,1249,434,1314,431,1442,428,1541,424,1645,412"/>
+<area shape="poly" id="edge106_Node000112_Node000080" title=" " alt="" coords="1837,397,2032,402,2293,415,2590,437,2741,453,2890,472,2938,483,2932,483,2889,477,2741,458,2590,442,2293,420,2031,408,1838,402"/>
+<area shape="poly" id="edge107_Node000112_Node000081" title=" " alt="" coords="1837,401,2194,425,2418,445,2644,472,2709,485,2704,485,2643,477,2418,451,2193,430,1838,406"/>
+<area shape="rect" id="Node000113" href="$de/d82/digest_2auth__checker__base_8hpp.html" title="Base class for digest authentication checkers. Implements a digest&#45;authentication logic." alt="" coords="1113,475,1284,533"/>
+<area shape="poly" id="edge98_Node000112_Node000113" title=" " alt="" coords="1640,418,1285,489,1284,484,1645,417"/>
+<area shape="rect" id="Node000041" href="$df/d08/postgresql_2include_2userver_2storages_2postgres_2component_8hpp.html" title="PosgreSQL client component." alt="" coords="1563,597,1735,640"/>
+<area shape="poly" id="edge102_Node000112_Node000041" title=" " alt="" coords="1747,432,1748,483,1744,509,1736,535,1711,571,1680,599,1678,594,1707,567,1731,532,1739,508,1742,482,1743,436"/>
+<area shape="rect" id="Node000114" href="$dd/d60/core_2include_2userver_2storages_2secdist_2component_8hpp.html" title="Component that stores security related data (keys, passwords, ...)." alt="" coords="1796,483,1961,525"/>
+<area shape="poly" id="edge108_Node000112_Node000114" title=" " alt="" coords="1780,426,1854,483,1849,482,1779,431"/>
+<area shape="rect" id="Node000116" href="$dd/d8c/provider__component_8hpp_source.html" title=" " alt="" coords="1554,483,1721,525"/>
+<area shape="poly" id="edge112_Node000112_Node000116" title=" " alt="" coords="1711,428,1659,484,1656,480,1707,431"/>
+<area shape="poly" id="edge99_Node000113_Node000058" title=" " alt="" coords="1127,541,1105,562,1087,583,1073,613,1065,645,1060,705,1056,702,1060,644,1068,611,1083,580,1101,558,1122,543"/>
+<area shape="poly" id="edge100_Node000113_Node000060" title=" " alt="" coords="1192,546,1184,590,1180,587,1188,550"/>
+<area shape="poly" id="edge104_Node000041_Node000008" title=" " alt="" coords="1681,649,1742,712,1737,711,1679,654"/>
+<area shape="poly" id="edge103_Node000041_Node000012" title=" " alt="" coords="1647,654,1647,682,1651,711,1661,738,1678,761,1700,773,1738,784,1850,803,1998,816,2168,826,2515,835,2776,839,2771,839,2515,840,2168,831,1998,822,1849,808,1736,790,1698,778,1674,765,1656,741,1646,712,1642,683,1643,657"/>
+<area shape="poly" id="edge105_Node000041_Node000039" title=" " alt="" coords="1714,643,1755,653,1910,669,2174,683,2894,705,3646,720,4165,731,4160,731,3646,726,2894,710,2174,688,1910,674,1754,659,1713,648"/>
+<area shape="poly" id="edge109_Node000114_Node000013" title=" " alt="" coords="1783,523,1670,551,1551,584,1540,587,1539,582,1550,579,1669,546,1778,525"/>
+<area shape="poly" id="edge111_Node000114_Node000031" title=" " alt="" coords="1837,534,1816,558,1801,582,1788,622,1789,638,1800,654,1835,662,1920,669,2208,681,2609,688,3066,692,3927,696,4348,701,4383,712,4378,711,4348,707,3927,702,3066,697,2608,693,2208,686,1919,675,1834,667,1797,658,1784,640,1782,621,1796,580,1812,555,1832,537"/>
+<area shape="poly" id="edge110_Node000114_Node000078" title=" " alt="" coords="1976,508,2463,531,2843,537,3333,541,3822,551,4033,562,4202,579,4257,589,4309,605,4304,604,4256,594,4201,584,4032,568,3822,557,3333,546,2843,542,2462,536,1976,513"/>
+<area shape="poly" id="edge113_Node000116_Node000013" title=" " alt="" coords="1594,533,1519,583,1517,578,1589,535"/>
+</map>

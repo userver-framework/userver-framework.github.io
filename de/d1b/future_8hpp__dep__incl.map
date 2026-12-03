@@ -1,0 +1,89 @@
+<map id="userver/engine/future.hpp" name="userver/engine/future.hpp">
+<area shape="rect" id="Node000001" title="std::future replacement for asynchronous tasks that works in pair with engine::Promise" alt="" coords="1387,5,1555,32"/>
+<area shape="rect" id="Node000002" href="$da/d92/core_2include_2userver_2clients_2http_2response__future_8hpp.html" title="Allows to perform a request concurrently with other work without creating an extra coroutine for wait..." alt="" coords="1312,80,1455,123"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1448,41,1407,82,1404,77,1444,44"/>
+<area shape="rect" id="Node000036" href="$d5/d26/streamed__response_8hpp.html" title="HTTP response for streamed API." alt="" coords="1478,80,1643,123"/>
+<area shape="poly" id="edge51_Node000001_Node000036" title=" " alt="" coords="1497,40,1540,80,1535,79,1496,45"/>
+<area shape="rect" id="Node000003" href="$d1/d57/core_2include_2userver_2clients_2http_2request_8hpp.html" title="Class for creating and performing new http requests, usually retrieved from clients::http::Client." alt="" coords="1317,171,1449,213"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1385,136,1385,172,1381,169,1382,140"/>
+<area shape="rect" id="Node000004" href="$d8/daf/signature__v4_8cpp_source.html" title=" " alt="" coords="121,368,264,443"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="1299,194,1093,197,826,206,690,214,565,227,459,243,380,264,336,285,295,312,228,370,225,366,291,308,333,280,378,259,458,238,565,221,690,209,825,201,1093,192,1304,192"/>
+<area shape="rect" id="Node000005" href="$da/d0c/s3api_2src_2s3api_2authenticators_2utils_8cpp_source.html" title=" " alt="" coords="1251,491,1393,565"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="1391,226,1397,272,1399,326,1395,386,1383,443,1372,469,1356,493,1353,488,1367,466,1378,442,1390,385,1394,326,1391,272,1388,231"/>
+<area shape="rect" id="Node000006" href="$d6/d5d/libraries_2s3api_2src_2s3api_2clients_2client_8hpp_source.html" title=" " alt="" coords="391,261,549,320"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="1299,195,1160,201,976,212,769,232,561,264,550,266,548,261,560,259,768,227,975,207,1160,196,1304,194"/>
+<area shape="rect" id="Node000009" href="$de/d4d/s3__connection_8hpp_source.html" title=" " alt="" coords="573,261,742,320"/>
+<area shape="poly" id="edge8_Node000003_Node000009" title=" " alt="" coords="1299,203,1084,229,821,264,744,276,742,271,820,259,1084,224,1304,201"/>
+<area shape="rect" id="Node000012" href="$de/d9f/json__client_8cpp_source.html" title=" " alt="" coords="1493,376,1636,435"/>
+<area shape="poly" id="edge13_Node000003_Node000012" title=" " alt="" coords="1465,202,1519,222,1543,239,1563,260,1576,288,1580,319,1579,349,1574,377,1570,374,1574,349,1575,319,1571,290,1558,263,1540,243,1516,227,1465,207"/>
+<area shape="rect" id="Node000013" href="$d3/db8/core_2include_2userver_2clients_2http_2client_8hpp.html" title="HTTP client interface that returns an HTTP request builder from CreateRequest()." alt="" coords="1837,269,1969,312"/>
+<area shape="poly" id="edge14_Node000003_Node000013" title=" " alt="" coords="1464,206,1839,277,1834,277,1464,211"/>
+<area shape="rect" id="Node000021" href="$d5/d55/client__core_8hpp.html" title="HTTP client that returns an HTTP request builder from CreateRequest()." alt="" coords="2522,384,2655,427"/>
+<area shape="poly" id="edge35_Node000003_Node000021" title=" " alt="" coords="1465,195,1653,211,1913,241,2059,263,2209,291,2359,325,2504,365,2547,384,2542,383,2502,371,2357,330,2208,296,2058,269,1912,246,1653,216,1465,201"/>
+<area shape="rect" id="Node000027" href="$d6/d65/libraries_2s3api_2include_2userver_2s3api_2models_2request_8hpp.html" title="Request class. Although it is rarely used in S3 client, it is required to implement authenticator." alt="" coords="832,269,977,312"/>
+<area shape="poly" id="edge36_Node000003_Node000027" title=" " alt="" coords="1299,210,978,277,977,272,1304,209"/>
+<area shape="rect" id="Node000035" href="$d2/d6c/http__server__mock_8hpp.html" title="Toy HTTP server for testing; for raw TCP or TLS testing use utest::SimpleServer." alt="" coords="1420,269,1549,312"/>
+<area shape="poly" id="edge49_Node000003_Node000035" title=" " alt="" coords="1416,222,1465,269,1460,268,1415,227"/>
+<area shape="rect" id="Node000007" href="$d9/d95/client_8cpp_source.html" title=" " alt="" coords="5,499,164,557"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="373,298,288,307,196,320,116,341,87,354,68,370,59,384,54,399,53,434,61,468,73,498,67,499,56,469,48,434,49,399,54,382,64,366,84,350,115,336,195,315,287,301,378,295"/>
+<area shape="rect" id="Node000008" href="$d7/d55/client__test_8cpp_source.html" title=" " alt="" coords="456,368,590,443"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="491,331,508,368,503,367,489,336"/>
+<area shape="poly" id="edge9_Node000009_Node000007" title=" " alt="" coords="555,321,507,327,447,328,315,328,251,331,193,337,145,350,126,359,112,370,92,399,83,433,80,468,82,499,77,498,75,468,77,432,87,396,108,366,124,354,143,345,192,332,251,325,315,322,447,322,507,321,560,319"/>
+<area shape="poly" id="edge10_Node000009_Node000008" title=" " alt="" coords="614,329,569,370,566,365,610,332"/>
+<area shape="rect" id="Node000010" href="$db/dbf/s3__connection_8cpp_source.html" title=" " alt="" coords="1198,376,1368,435"/>
+<area shape="poly" id="edge11_Node000009_Node000010" title=" " alt="" coords="758,307,821,317,924,330,1005,336,1086,345,1188,365,1215,375,1210,375,1187,371,1085,350,1005,341,924,335,820,323,758,313"/>
+<area shape="rect" id="Node000011" href="$d1/de4/s3__connection__test_8cpp_source.html" title=" " alt="" coords="288,368,433,443"/>
+<area shape="poly" id="edge12_Node000009_Node000011" title=" " alt="" coords="557,327,445,370,434,375,432,370,444,366,562,324"/>
+<area shape="poly" id="edge15_Node000013_Node000008" title=" " alt="" coords="1819,300,1561,323,1350,329,1079,333,809,344,694,355,602,371,591,374,589,369,601,365,693,349,809,338,1079,328,1350,324,1560,317,1824,299"/>
+<area shape="poly" id="edge16_Node000013_Node000010" title=" " alt="" coords="1819,307,1482,371,1369,391,1368,386,1481,365,1824,306"/>
+<area shape="poly" id="edge21_Node000013_Node000012" title=" " alt="" coords="1825,313,1738,341,1648,371,1629,378,1627,373,1646,365,1736,335,1820,314"/>
+<area shape="rect" id="Node000014" href="$d3/db5/cli_8hpp_source.html" title=" " alt="" coords="1834,376,1972,435"/>
+<area shape="poly" id="edge17_Node000013_Node000014" title=" " alt="" coords="1905,326,1905,377,1901,374,1901,330"/>
+<area shape="rect" id="Node000018" href="$d7/dcf/json__client__fixture__test_8hpp.html" title="gtest fixture and helpers for SQS JSON client tests." alt="" coords="1996,376,2181,435"/>
+<area shape="poly" id="edge22_Node000013_Node000018" title=" " alt="" coords="1951,318,2044,376,2038,375,1950,323"/>
+<area shape="poly" id="edge25_Node000013_Node000021" title=" " alt="" coords="1985,293,2090,300,2220,313,2363,334,2504,365,2549,384,2543,383,2502,371,2362,340,2219,318,2089,305,1985,298"/>
+<area shape="rect" id="Node000022" href="$d5/dd2/client__with__middlewares_8hpp.html" title="HTTP client that returns an HTTP request builder from CreateRequest() with applied middlewares." alt="" coords="2255,384,2447,427"/>
+<area shape="poly" id="edge26_Node000013_Node000022" title=" " alt="" coords="1985,306,2105,332,2237,365,2292,384,2286,383,2236,371,2103,338,1985,311"/>
+<area shape="rect" id="Node000023" href="$d7/d98/core_2include_2userver_2clients_2http_2component_8hpp.html" title="Component exposing the configured clients::http::Client." alt="" coords="2365,507,2497,549"/>
+<area shape="poly" id="edge29_Node000013_Node000023" title=" " alt="" coords="1985,295,2035,304,2090,317,2144,337,2194,366,2212,384,2221,403,2229,422,2245,441,2272,459,2296,469,2353,488,2389,507,2384,506,2352,493,2294,474,2269,464,2241,445,2225,425,2216,405,2208,387,2191,370,2142,342,2088,322,2034,309,1985,301"/>
+<area shape="rect" id="Node000025" href="$d1/d1a/core_2include_2userver_2clients_2http_2standalone__client_8hpp.html" title="Creates HTTP client with given settings and middlewares." alt="" coords="1660,384,1811,427"/>
+<area shape="poly" id="edge30_Node000013_Node000025" title=" " alt="" coords="1862,320,1767,386,1765,381,1857,322"/>
+<area shape="rect" id="Node000026" href="$d9/d66/easy_8hpp.html" title="Headers of an library for easy prototyping." alt="" coords="2521,515,2640,541"/>
+<area shape="poly" id="edge33_Node000013_Node000026" title=" " alt="" coords="1984,292,2105,300,2244,313,2372,335,2423,349,2461,366,2480,382,2491,400,2499,419,2512,441,2572,515,2567,513,2508,444,2494,422,2486,402,2476,386,2458,370,2421,354,2371,340,2243,319,2104,305,1985,298"/>
+<area shape="rect" id="Node000015" href="$dd/d48/cli_8cpp_source.html" title=" " alt="" coords="1828,499,1965,557"/>
+<area shape="poly" id="edge18_Node000014_Node000015" title=" " alt="" coords="1903,448,1900,500,1896,496,1899,452"/>
+<area shape="rect" id="Node000016" href="$d2/d96/s3api_2tools_2cli_2main_8cpp_source.html" title=" " alt="" coords="1666,499,1804,557"/>
+<area shape="poly" id="edge19_Node000014_Node000016" title=" " alt="" coords="1854,443,1776,500,1774,496,1849,445"/>
+<area shape="rect" id="Node000017" href="$d4/de7/cli__test_8cpp_source.html" title=" " alt="" coords="1500,499,1642,557"/>
+<area shape="poly" id="edge20_Node000014_Node000017" title=" " alt="" coords="1830,440,1824,445,1777,460,1740,469,1656,493,1636,501,1635,496,1654,488,1739,464,1776,455,1822,440,1825,442"/>
+<area shape="rect" id="Node000019" href="$dd/d9d/json__client__fixture__test_8cpp_source.html" title=" " alt="" coords="1990,499,2174,557"/>
+<area shape="poly" id="edge23_Node000018_Node000019" title=" " alt="" coords="2088,448,2085,500,2081,496,2084,452"/>
+<area shape="rect" id="Node000020" href="$d6/dd9/json__client__test_8cpp_source.html" title=" " alt="" coords="2199,499,2341,557"/>
+<area shape="poly" id="edge24_Node000018_Node000020" title=" " alt="" coords="2145,441,2229,499,2224,497,2143,446"/>
+<area shape="poly" id="edge27_Node000022_Node000023" title=" " alt="" coords="2374,437,2420,507,2415,505,2372,442"/>
+<area shape="rect" id="Node000024" href="$dc/d2e/easy_8cpp_source.html" title=" " alt="" coords="2441,613,2570,672"/>
+<area shape="poly" id="edge28_Node000023_Node000024" title=" " alt="" coords="2455,560,2489,614,2484,612,2452,565"/>
+<area shape="poly" id="edge31_Node000025_Node000016" title=" " alt="" coords="1737,440,1737,500,1733,496,1733,444"/>
+<area shape="poly" id="edge32_Node000025_Node000017" title=" " alt="" coords="1697,435,1611,501,1609,496,1692,437"/>
+<area shape="poly" id="edge34_Node000026_Node000024" title=" " alt="" coords="2566,553,2526,615,2523,611,2562,555"/>
+<area shape="poly" id="edge37_Node000027_Node000004" title=" " alt="" coords="814,311,756,323,620,335,514,338,409,345,348,354,277,371,265,374,263,369,276,365,347,349,409,340,514,333,620,330,755,317,819,309"/>
+<area shape="poly" id="edge39_Node000027_Node000008" title=" " alt="" coords="814,311,714,337,603,371,591,375,589,370,601,365,712,332,819,309"/>
+<area shape="poly" id="edge40_Node000027_Node000010" title=" " alt="" coords="992,311,1188,365,1212,375,1206,375,1186,371,992,316"/>
+<area shape="rect" id="Node000028" href="$d5/ddd/signature__v4__test_8cpp_source.html" title=" " alt="" coords="1021,368,1174,443"/>
+<area shape="poly" id="edge38_Node000027_Node000028" title=" " alt="" coords="953,318,1037,368,1032,367,953,323"/>
+<area shape="rect" id="Node000029" href="$da/d4a/s3api__methods_8hpp_source.html" title=" " alt="" coords="614,376,787,435"/>
+<area shape="poly" id="edge41_Node000027_Node000029" title=" " alt="" coords="856,319,754,378,751,373,852,321"/>
+<area shape="rect" id="Node000032" href="$d6/d92/libraries_2s3api_2include_2userver_2s3api_2authenticators_2utils_8hpp.html" title="Helpers for writing your own authenticators." alt="" coords="812,384,997,427"/>
+<area shape="poly" id="edge45_Node000027_Node000032" title=" " alt="" coords="906,326,907,385,902,382,903,330"/>
+<area shape="poly" id="edge42_Node000029_Node000007" title=" " alt="" coords="610,441,602,445,484,472,364,494,165,521,163,516,364,489,483,467,601,440,615,439"/>
+<area shape="rect" id="Node000030" href="$d8/d26/s3api__methods_8cpp_source.html" title=" " alt="" coords="619,499,792,557"/>
+<area shape="poly" id="edge43_Node000029_Node000030" title=" " alt="" coords="704,448,707,499,702,497,701,452"/>
+<area shape="rect" id="Node000031" href="$d8/d2e/s3api__methods__test_8cpp_source.html" title=" " alt="" coords="446,491,595,565"/>
+<area shape="poly" id="edge44_Node000029_Node000031" title=" " alt="" coords="648,442,577,492,574,488,643,445"/>
+<area shape="poly" id="edge47_Node000032_Node000005" title=" " alt="" coords="977,429,1011,440,1253,509,1248,509,1009,445,976,435"/>
+<area shape="rect" id="Node000033" href="$d9/dd8/access__key_8cpp_source.html" title=" " alt="" coords="823,491,965,565"/>
+<area shape="poly" id="edge46_Node000032_Node000033" title=" " alt="" coords="903,440,899,492,895,488,900,444"/>
+<area shape="rect" id="Node000034" href="$d5/d38/utils__test_8cpp_source.html" title=" " alt="" coords="989,491,1132,565"/>
+<area shape="poly" id="edge48_Node000032_Node000034" title=" " alt="" coords="944,434,1016,491,1011,490,942,439"/>
+<area shape="poly" id="edge50_Node000035_Node000017" title=" " alt="" coords="1478,326,1473,383,1476,413,1484,442,1504,472,1531,499,1526,498,1500,475,1479,444,1471,414,1468,383,1474,329"/>
+</map>

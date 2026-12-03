@@ -1,0 +1,66 @@
+<map id="userver/storages/redis/ttl_reply.hpp" name="userver/storages/redis/ttl_reply.hpp">
+<area shape="rect" id="Node000001" title="Redis TTL reply value and exception for invalid TTL queries." alt="" coords="210,5,360,48"/>
+<area shape="rect" id="Node000002" href="$d7/d9e/hexpiretime__reply_8hpp.html" title="Typed reply for HEXPIRETIME (per&#45;hash&#45;field absolute expiration timestamp, seconds precision)." alt="" coords="32,187,183,229"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="253,62,130,188,126,185,255,57"/>
+<area shape="rect" id="Node000003" href="$d1/daf/parse__reply_8hpp.html" title="Customizations for Redis response parsings." alt="" coords="210,277,360,320"/>
+<area shape="poly" id="edge32_Node000001_Node000003" title=" " alt="" coords="198,55,122,86,85,105,52,127,27,150,12,174,10,200,23,228,34,238,51,247,98,263,211,286,207,290,97,269,49,252,31,242,19,231,4,201,7,173,23,146,49,122,82,101,120,81,201,51"/>
+<area shape="rect" id="Node000019" href="$d3/d5c/hpexpiretime__reply_8hpp.html" title="Typed reply for HPEXPIRETIME (per&#45;hash&#45;field absolute expiration timestamp, millisecond precision)." alt="" coords="206,187,364,229"/>
+<area shape="poly" id="edge29_Node000001_Node000019" title=" " alt="" coords="286,61,288,187,282,186,284,66"/>
+<area shape="rect" id="Node000020" href="$dc/df1/pttl__reply_8hpp.html" title="Redis PTTL / HPTTL reply value (millisecond precision)." alt="" coords="387,187,537,229"/>
+<area shape="poly" id="edge33_Node000001_Node000020" title=" " alt="" coords="316,56,445,186,440,187,316,62"/>
+<area shape="rect" id="Node000021" href="$d9/dd6/reply__types_8hpp.html" title="Definitions of structures representing different Redis replies." alt="" coords="550,96,700,139"/>
+<area shape="poly" id="edge36_Node000001_Node000021" title=" " alt="" coords="374,49,551,95,547,98,376,54"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="162,234,246,276,241,278,163,239"/>
+<area shape="rect" id="Node000014" href="$d7/d98/redis_2include_2userver_2storages_2redis_2request_8hpp.html" title="Valkey/Redis futures for storages::redis::Client and storages::redis::Transaction." alt="" coords="387,277,537,320"/>
+<area shape="poly" id="edge15_Node000002_Node000014" title=" " alt="" coords="198,229,389,277,385,280,199,234"/>
+<area shape="rect" id="Node000004" href="$da/df5/request__eval_8hpp.html" title="Redis future for EVAL responses." alt="" coords="35,368,185,411"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="229,330,153,369,149,366,232,325"/>
+<area shape="rect" id="Node000012" href="$de/d60/request__evalsha_8hpp.html" title="Redis future for EVALSHA responses." alt="" coords="210,368,360,411"/>
+<area shape="poly" id="edge11_Node000003_Node000012" title=" " alt="" coords="286,333,288,368,282,367,284,338"/>
+<area shape="rect" id="Node000013" href="$df/d94/request__generic_8hpp.html" title="Redis future for generic command responses. Can be used to request custom modules commands or unsuppo..." alt="" coords="384,368,535,411"/>
+<area shape="poly" id="edge13_Node000003_Node000013" title=" " alt="" coords="339,325,421,367,416,368,340,330"/>
+<area shape="rect" id="Node000005" href="$dd/dc2/redis_2include_2userver_2storages_2redis_2client_8hpp.html" title="Valkey or Redis client." alt="" coords="383,467,533,509"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="199,413,386,465,382,468,200,418"/>
+<area shape="rect" id="Node000006" href="$df/d70/redis_2include_2userver_2storages_2redis_2hedged__request_8hpp.html" title="Classes and functions for performing hedged requests." alt="" coords="206,565,356,608"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="405,519,320,567,318,562,409,516"/>
+<area shape="rect" id="Node000007" href="$d9/da3/mock__client__base_8hpp.html" title="Base class for mocked redis clients in unit tests." alt="" coords="733,565,888,608"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="549,511,738,564,732,565,548,517"/>
+<area shape="rect" id="Node000010" href="$da/dbe/redis__local_8hpp.html" title="Valkey or Redis local class." alt="" coords="380,565,531,608"/>
+<area shape="poly" id="edge9_Node000005_Node000010" title=" " alt="" coords="459,522,459,566,454,564,456,527"/>
+<area shape="rect" id="Node000008" href="$d6/d82/mock__client__google_8hpp_source.html" title=" " alt="" coords="728,656,893,699"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="812,622,812,657,808,654,809,626"/>
+<area shape="rect" id="Node000009" href="$d0/de4/mock__publish__waiter_8hpp_source.html" title=" " alt="" coords="725,747,896,789"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="812,712,812,748,808,745,808,716"/>
+<area shape="rect" id="Node000011" href="$d0/dd7/redis__fixture_8hpp.html" title="Valkey or Redis fixture." alt="" coords="378,656,533,699"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="457,621,458,657,453,654,454,626"/>
+<area shape="poly" id="edge12_Node000012_Node000005" title=" " alt="" coords="335,416,424,465,419,467,335,421"/>
+<area shape="poly" id="edge14_Node000013_Node000005" title=" " alt="" coords="460,424,461,467,456,465,458,428"/>
+<area shape="poly" id="edge19_Node000014_Node000004" title=" " alt="" coords="370,325,187,371,184,367,374,320"/>
+<area shape="poly" id="edge16_Node000014_Node000005" title=" " alt="" coords="513,327,534,345,549,367,555,389,549,412,525,444,496,468,493,464,522,441,544,410,550,389,544,369,530,349,513,332"/>
+<area shape="poly" id="edge20_Node000014_Node000012" title=" " alt="" coords="405,329,328,370,325,365,409,326"/>
+<area shape="poly" id="edge21_Node000014_Node000013" title=" " alt="" coords="462,333,463,369,458,367,460,338"/>
+<area shape="rect" id="Node000015" href="$d3/d19/mock__request_8hpp_source.html" title=" " alt="" coords="783,368,933,411"/>
+<area shape="poly" id="edge17_Node000014_Node000015" title=" " alt="" coords="552,317,771,365,786,370,780,371,770,371,553,322"/>
+<area shape="rect" id="Node000016" href="$db/d36/redis_2include_2userver_2storages_2redis_2transaction_8hpp.html" title="Atomic sequence of Redis commands (https://redis.io/topics/transactions), that is usually retrieved f..." alt="" coords="608,368,759,411"/>
+<area shape="poly" id="edge22_Node000014_Node000016" title=" " alt="" coords="528,324,634,367,629,368,529,329"/>
+<area shape="poly" id="edge18_Node000015_Node000007" title=" " alt="" coords="852,424,817,567,813,564,848,428"/>
+<area shape="poly" id="edge23_Node000016_Node000005" title=" " alt="" coords="619,418,508,468,505,464,624,416"/>
+<area shape="poly" id="edge24_Node000016_Node000007" title=" " alt="" coords="740,416,765,435,785,457,798,484,807,513,813,566,808,563,801,514,793,486,780,460,761,439,740,422"/>
+<area shape="rect" id="Node000017" href="$db/de8/mock__transaction_8hpp_source.html" title=" " alt="" coords="555,565,708,608"/>
+<area shape="poly" id="edge25_Node000016_Node000017" title=" " alt="" coords="634,418,615,439,601,460,595,487,598,515,608,541,620,566,615,564,603,543,593,516,589,486,596,458,611,436,630,421"/>
+<area shape="rect" id="Node000018" href="$db/dfb/mock__transaction__impl__base_8hpp_source.html" title=" " alt="" coords="611,459,770,517"/>
+<area shape="poly" id="edge26_Node000016_Node000018" title=" " alt="" coords="687,424,691,460,686,457,685,428"/>
+<area shape="poly" id="edge27_Node000018_Node000007" title=" " alt="" coords="738,525,787,565,782,565,737,530"/>
+<area shape="poly" id="edge28_Node000018_Node000017" title=" " alt="" coords="667,529,646,567,642,563,663,532"/>
+<area shape="poly" id="edge30_Node000019_Node000003" title=" " alt="" coords="286,242,288,278,282,276,284,247"/>
+<area shape="poly" id="edge31_Node000019_Node000014" title=" " alt="" coords="340,234,423,276,418,278,341,239"/>
+<area shape="poly" id="edge34_Node000020_Node000003" title=" " alt="" coords="405,239,328,279,325,275,409,235"/>
+<area shape="poly" id="edge35_Node000020_Node000014" title=" " alt="" coords="463,242,465,278,460,276,461,247"/>
+<area shape="poly" id="edge38_Node000021_Node000003" title=" " alt="" coords="611,151,587,195,570,215,550,232,524,242,477,256,362,283,359,278,475,250,522,237,548,227,566,211,583,192,608,155"/>
+<area shape="poly" id="edge39_Node000021_Node000014" title=" " alt="" coords="623,152,615,194,595,231,563,259,527,279,524,275,560,255,591,228,610,192,621,157"/>
+<area shape="poly" id="edge37_Node000021_Node000015" title=" " alt="" coords="715,123,749,131,781,144,811,161,836,185,851,207,860,231,870,282,870,330,865,369,860,366,864,330,864,282,855,232,846,209,832,188,808,166,779,149,747,137,716,129"/>
+<area shape="rect" id="Node000022" href="$db/d81/request__data__base_8hpp.html" title="Abstract bases for Redis request/scan pending results." alt="" coords="662,187,822,229"/>
+<area shape="poly" id="edge40_Node000021_Node000022" title=" " alt="" coords="664,146,717,186,712,186,664,151"/>
+<area shape="poly" id="edge42_Node000022_Node000014" title=" " alt="" coords="660,236,529,279,527,274,664,233"/>
+<area shape="poly" id="edge41_Node000022_Node000015" title=" " alt="" coords="765,240,848,368,842,367,763,245"/>
+</map>

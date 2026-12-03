@@ -1,0 +1,44 @@
+<map id="userver/storages/sqlite/sqlite_fwd.hpp" name="userver/storages/sqlite/sqlite_fwd.hpp">
+<area shape="rect" id="Node000001" title="Forward declarations of some popular sqlite related types." alt="" coords="361,5,514,48"/>
+<area shape="rect" id="Node000002" href="$d7/d0f/sqlite_2include_2userver_2storages_2sqlite_2client_8hpp.html" title="Interface for executing queries on SQLite connection. Usually retrieved from components::SQLite." alt="" coords="291,475,445,517"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="439,61,440,215,440,316,434,362,420,407,401,446,384,476,380,472,397,443,415,405,429,361,435,316,435,215,436,66"/>
+<area shape="rect" id="Node000005" href="$d4/d16/connection__ptr_8hpp.html" title="Owns a SQLite connection and keeps its parent pool alive." alt="" coords="474,96,638,139"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="477,55,531,95,526,96,477,60"/>
+<area shape="rect" id="Node000006" href="$dd/d55/sqlite_2include_2userver_2storages_2sqlite_2infra_2pool_8hpp.html" title="SQLite connection pool." alt="" coords="526,195,679,237"/>
+<area shape="poly" id="edge8_Node000001_Node000006" title=" " alt="" coords="528,31,563,38,597,51,627,69,651,94,658,107,660,121,655,148,641,174,624,196,620,192,636,171,650,146,655,121,653,109,647,98,623,73,594,56,562,44,530,36"/>
+<area shape="rect" id="Node000007" href="$d6/dd3/pool__strategy_8hpp.html" title="Selects read&#45;only vs read&#45;write SQLite pool for an operation." alt="" coords="804,96,1010,139"/>
+<area shape="poly" id="edge9_Node000001_Node000007" title=" " alt="" coords="529,43,805,95,801,98,529,48"/>
+<area shape="rect" id="Node000011" href="$d2/d6e/sqlite_2include_2userver_2storages_2sqlite_2result__set_8hpp.html" title="A proxy for statement execution result." alt="" coords="87,96,241,139"/>
+<area shape="poly" id="edge13_Node000001_Node000011" title=" " alt="" coords="357,55,230,98,227,93,361,51"/>
+<area shape="rect" id="Node000013" href="$d0/d5b/savepoint_8hpp.html" title=" " alt="" coords="145,293,298,336"/>
+<area shape="poly" id="edge27_Node000001_Node000013" title=" " alt="" coords="424,60,380,151,349,200,313,247,285,273,256,295,253,291,282,269,309,244,344,197,376,148,421,64"/>
+<area shape="rect" id="Node000014" href="$d7/d37/sqlite_2include_2userver_2storages_2sqlite_2transaction_8hpp.html" title=" " alt="" coords="43,384,197,427"/>
+<area shape="poly" id="edge28_Node000001_Node000014" title=" " alt="" coords="343,34,267,42,187,54,119,72,93,84,77,98,57,132,48,170,48,210,55,251,67,291,82,327,110,383,105,384,77,329,62,292,50,252,43,211,43,169,52,130,73,94,91,80,117,67,186,49,267,37,347,31"/>
+<area shape="rect" id="Node000003" href="$d4/d44/sqlite_8hpp.html" title=" " alt="" coords="146,656,324,683"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="409,525,429,544,443,565,448,588,441,610,421,625,389,638,311,658,310,653,387,633,418,621,437,606,443,588,438,568,425,548,408,530"/>
+<area shape="rect" id="Node000004" href="$d6/d0e/sqlite_2include_2userver_2storages_2sqlite_2component_8hpp.html" title="components::SQLite" alt="" coords="273,565,426,608"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="362,531,356,567,352,563,359,534"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="310,617,254,658,251,653,305,618"/>
+<area shape="poly" id="edge6_Node000005_Node000002" title=" " alt="" coords="535,150,517,188,505,223,499,254,495,310,487,365,476,395,458,428,434,455,406,476,404,472,431,451,454,425,472,393,482,364,489,310,494,254,500,222,512,186,531,154"/>
+<area shape="poly" id="edge7_Node000005_Node000006" title=" " alt="" coords="573,150,595,195,590,194,572,155"/>
+<area shape="rect" id="Node000008" href="$d8/de5/exclusive__read__write_8hpp.html" title="SQLite pool strategy: single shared read&#45;write pool." alt="" coords="918,187,1079,245"/>
+<area shape="poly" id="edge10_Node000007_Node000008" title=" " alt="" coords="937,147,974,187,969,186,936,153"/>
+<area shape="rect" id="Node000009" href="$d3/d3e/read__only_8hpp.html" title="SQLite pool strategy: read&#45;only connections only." alt="" coords="1102,195,1287,237"/>
+<area shape="poly" id="edge11_Node000007_Node000009" title=" " alt="" coords="983,141,1136,194,1130,195,983,147"/>
+<area shape="rect" id="Node000010" href="$d6/db0/read__write_8hpp.html" title="SQLite pool strategy: separate read and read&#45;write connection pools." alt="" coords="704,195,894,237"/>
+<area shape="poly" id="edge12_Node000007_Node000010" title=" " alt="" coords="875,148,824,196,820,192,870,151"/>
+<area shape="poly" id="edge15_Node000011_Node000002" title=" " alt="" coords="252,143,286,161,313,185,337,220,354,259,366,300,373,342,377,418,373,475,368,473,371,418,368,342,361,301,349,261,332,223,309,188,283,165,254,148"/>
+<area shape="poly" id="edge14_Node000011_Node000003" title=" " alt="" coords="117,150,83,179,46,218,19,263,11,287,8,313,8,497,13,528,26,555,47,579,72,600,131,632,189,655,183,656,128,637,69,604,43,583,22,558,8,530,3,498,3,313,6,286,14,261,42,214,79,176,120,145"/>
+<area shape="rect" id="Node000012" href="$d4/d66/sqlite_2include_2userver_2storages_2sqlite_2cursor__result__set_8hpp.html" title=" " alt="" coords="145,195,298,237"/>
+<area shape="poly" id="edge16_Node000011_Node000012" title=" " alt="" coords="184,149,212,194,207,195,184,154"/>
+<area shape="poly" id="edge25_Node000011_Node000013" title=" " alt="" coords="142,155,136,175,130,198,128,222,134,244,155,271,182,292,177,294,151,274,130,247,123,222,124,197,131,173,144,150"/>
+<area shape="poly" id="edge26_Node000011_Node000014" title=" " alt="" coords="137,154,123,188,112,241,110,296,113,346,119,384,113,383,108,346,104,296,106,241,117,186,139,149"/>
+<area shape="poly" id="edge17_Node000012_Node000002" title=" " alt="" coords="266,244,292,266,313,292,337,340,354,391,369,475,364,473,348,392,332,342,308,295,288,270,266,250"/>
+<area shape="poly" id="edge18_Node000012_Node000013" title=" " alt="" coords="222,250,224,294,219,292,221,255"/>
+<area shape="poly" id="edge24_Node000012_Node000014" title=" " alt="" coords="173,249,153,269,134,295,126,317,121,341,121,384,115,383,116,340,121,315,130,292,149,266,176,244"/>
+<area shape="poly" id="edge20_Node000013_Node000002" title=" " alt="" coords="249,345,354,474,349,475,247,350"/>
+<area shape="poly" id="edge19_Node000013_Node000003" title=" " alt="" coords="225,351,237,656,232,655,220,353"/>
+<area shape="poly" id="edge21_Node000013_Node000014" title=" " alt="" coords="185,348,146,385,142,382,188,344"/>
+<area shape="poly" id="edge23_Node000014_Node000002" title=" " alt="" coords="193,430,312,473,307,475,193,435"/>
+<area shape="poly" id="edge22_Node000014_Node000003" title=" " alt="" coords="137,439,232,655,227,656,133,443"/>
+</map>
